@@ -1,0 +1,13 @@
+home_type,home_type_label,month_issued,permits_n,median_days,p25_days,p75_days,share_within_30_days,share_over_90_days,same_day_share,too_few_under_10
+house,new single-family house,2026-08,508,19,14,35,0.687,0.033,0.0,false
+house,new single-family house,2026-09,449,20,16,61,0.659,0.102,0.0,false
+house,new single-family house,2026-10,263,19,13,31,0.745,0.133,0.0,false
+house,new single-family house,2026-11,253,21,17,31,0.743,0.043,0.0,false
+townhouse,new townhouse,2026-08,18,23,20,196,0.722,0.278,0.0,false
+townhouse,new townhouse,2026-09,0,,,,,,,true
+townhouse,new townhouse,2026-10,6,,,,,,,true
+townhouse,new townhouse,2026-11,16,40,34,46,0.188,0.0,0.0,false
+duplex,new duplex (2 units),2026-08,7,,,,,,,true
+duplex,new duplex (2 units),2026-09,5,,,,,,,true
+duplex,new duplex (2 units),2026-10,11,80,30,150,0.273,0.273,0.0,false
+duplex,new duplex (2 units),2026-11,13,92,54,105,0.0,0.538,0.0,false

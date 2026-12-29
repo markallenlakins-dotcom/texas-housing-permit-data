@@ -1,0 +1,34 @@
+project_type,project_type_label,segment,projects_last_12_months,projects_matched_to_plan_review,projects_n,median_days,p25_days,p75_days,same_day_share,too_few_under_10
+house,new single-family house,application_to_plan_review_approval,1761,1660,1660,34,19,61,0.0,false
+house,new single-family house,plan_review_approval_to_first_permit,1761,1660,1660,3,1,6,0.105,false
+house,new single-family house,application_to_first_permit,1761,1660,1660,41,22,78,0.0,false
+adu,new adu (secondary apartment),application_to_plan_review_approval,2,2,,,,,,true
+adu,new adu (secondary apartment),plan_review_approval_to_first_permit,2,2,,,,,,true
+adu,new adu (secondary apartment),application_to_first_permit,2,2,,,,,,true
+duplex,new duplex,application_to_plan_review_approval,88,65,65,90,58,140,0.0,false
+duplex,new duplex,plan_review_approval_to_first_permit,88,65,65,24,3,174,0.015,false
+duplex,new duplex,application_to_first_permit,88,65,65,154,85,361,0.0,false
+plex,new 3- or 4-unit building,application_to_plan_review_approval,4,2,,,,,,true
+plex,new 3- or 4-unit building,plan_review_approval_to_first_permit,4,2,,,,,,true
+plex,new 3- or 4-unit building,application_to_first_permit,4,2,,,,,,true
+apartments,new apartment building (5+ units),application_to_plan_review_approval,28,18,18,290,205,563,0.0,false
+apartments,new apartment building (5+ units),plan_review_approval_to_first_permit,28,18,18,8,1,159,0.111,false
+apartments,new apartment building (5+ units),application_to_first_permit,28,18,18,368,290,694,0.0,false
+mixed,new mixed-use building,application_to_plan_review_approval,4,4,,,,,,true
+mixed,new mixed-use building,plan_review_approval_to_first_permit,4,4,,,,,,true
+mixed,new mixed-use building,application_to_first_permit,4,4,,,,,,true
+commercial,new commercial building,application_to_plan_review_approval,118,86,86,134,85,309,0.0,false
+commercial,new commercial building,plan_review_approval_to_first_permit,118,86,86,8,1,82,0.174,false
+commercial,new commercial building,application_to_first_permit,118,86,86,192,98,398,0.0,false
+addition,addition to a house,application_to_plan_review_approval,1110,978,978,52,27,89,0.0,false
+addition,addition to a house,plan_review_approval_to_first_permit,1110,978,978,6,2,20,0.067,false
+addition,addition to a house,application_to_first_permit,1110,978,978,65,35,121,0.0,false
+remodel,house remodel or repair (no addition),application_to_plan_review_approval,2720,2718,2718,0,0,0,0.85,false
+remodel,house remodel or repair (no addition),plan_review_approval_to_first_permit,2720,2718,2718,2,0,7,0.31,false
+remodel,house remodel or repair (no addition),application_to_first_permit,2720,2718,2718,3,0,8,0.257,false
+com_remodel,commercial remodel or tenant finish-out,application_to_plan_review_approval,2156,1887,1887,23,4,56,0.169,false
+com_remodel,commercial remodel or tenant finish-out,plan_review_approval_to_first_permit,2156,1887,1887,5,2,19,0.109,false
+com_remodel,commercial remodel or tenant finish-out,application_to_first_permit,2156,1887,1887,38,13,79,0.036,false
+com_addition,commercial addition,application_to_plan_review_approval,61,32,32,72,46,148,0.0,false
+com_addition,commercial addition,plan_review_approval_to_first_permit,61,32,32,9,2,67,0.219,false
+com_addition,commercial addition,application_to_first_permit,61,32,32,148,80,188,0.0,false

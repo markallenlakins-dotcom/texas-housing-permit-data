@@ -1,0 +1,1453 @@
+project_type,project_type_label,council_district,quarter_start_month,quarter_end_month,projects_n,median_days,p25_days,p75_days,same_day_share,too_few_under_10
+house,new single-family house,all,2023-12,2024-02,335,51,22,122,0.0,false
+house,new single-family house,all,2024-03,2024-05,433,27,17,64,0.0,false
+house,new single-family house,all,2024-06,2024-08,270,52,22,95,0.0,false
+house,new single-family house,all,2024-09,2024-11,363,53,27,107,0.0,false
+house,new single-family house,all,2024-12,2025-02,394,40,26,85,0.0,false
+house,new single-family house,all,2025-03,2025-05,497,31,22,89,0.0,false
+house,new single-family house,all,2025-06,2025-08,411,47,25,88,0.0,false
+house,new single-family house,all,2025-09,2025-11,231,67,30,154,0.004,false
+house,new single-family house,all,2025-12,2026-02,339,69,34,125,0.0,false
+house,new single-family house,all,2026-03,2026-05,505,31,21,60,0.0,false
+house,new single-family house,all,2026-06,2026-08,527,42,25,62,0.0,false
+house,new single-family house,all,2026-09,2026-11,390,35,19,79,0.0,false
+house,new single-family house,1,2023-12,2024-02,66,48,21,102,0.0,false
+house,new single-family house,1,2024-03,2024-05,101,13,11,21,0.0,false
+house,new single-family house,1,2024-06,2024-08,60,14,13,40,0.0,false
+house,new single-family house,1,2024-09,2024-11,58,70,36,134,0.0,false
+house,new single-family house,1,2024-12,2025-02,40,62,37,124,0.0,false
+house,new single-family house,1,2025-03,2025-05,78,78,26,96,0.0,false
+house,new single-family house,1,2025-06,2025-08,76,64,30,83,0.0,false
+house,new single-family house,1,2025-09,2025-11,37,105,29,403,0.0,false
+house,new single-family house,1,2025-12,2026-02,54,89,56,125,0.0,false
+house,new single-family house,1,2026-03,2026-05,101,41,28,60,0.0,false
+house,new single-family house,1,2026-06,2026-08,145,44,27,58,0.0,false
+house,new single-family house,1,2026-09,2026-11,76,35,22,68,0.0,false
+house,new single-family house,2,2023-12,2024-02,92,24,15,40,0.0,false
+house,new single-family house,2,2024-03,2024-05,188,28,22,51,0.0,false
+house,new single-family house,2,2024-06,2024-08,90,45,23,68,0.0,false
+house,new single-family house,2,2024-09,2024-11,101,27,20,60,0.0,false
+house,new single-family house,2,2024-12,2025-02,168,28,25,41,0.0,false
+house,new single-family house,2,2025-03,2025-05,186,26,19,28,0.0,false
+house,new single-family house,2,2025-06,2025-08,154,26,18,38,0.0,false
+house,new single-family house,2,2025-09,2025-11,64,31,22,50,0.0,false
+house,new single-family house,2,2025-12,2026-02,110,46,24,71,0.0,false
+house,new single-family house,2,2026-03,2026-05,214,24,20,37,0.0,false
+house,new single-family house,2,2026-06,2026-08,213,29,21,50,0.0,false
+house,new single-family house,2,2026-09,2026-11,101,21,17,48,0.0,false
+house,new single-family house,3,2023-12,2024-02,34,155,67,1458,0.0,false
+house,new single-family house,3,2024-03,2024-05,18,230,93,501,0.0,false
+house,new single-family house,3,2024-06,2024-08,18,100,81,149,0.0,false
+house,new single-family house,3,2024-09,2024-11,30,122,56,266,0.0,false
+house,new single-family house,3,2024-12,2025-02,17,103,57,154,0.0,false
+house,new single-family house,3,2025-03,2025-05,24,110,80,346,0.0,false
+house,new single-family house,3,2025-06,2025-08,37,157,98,346,0.0,false
+house,new single-family house,3,2025-09,2025-11,23,119,85,212,0.0,false
+house,new single-family house,3,2025-12,2026-02,22,134,75,277,0.0,false
+house,new single-family house,3,2026-03,2026-05,25,106,62,190,0.0,false
+house,new single-family house,3,2026-06,2026-08,13,112,85,177,0.0,false
+house,new single-family house,3,2026-09,2026-11,24,246,70,358,0.0,false
+house,new single-family house,4,2023-12,2024-02,5,,,,,true
+house,new single-family house,4,2024-03,2024-05,5,,,,,true
+house,new single-family house,4,2024-06,2024-08,14,64,42,86,0.0,false
+house,new single-family house,4,2024-09,2024-11,43,35,33,41,0.0,false
+house,new single-family house,4,2024-12,2025-02,5,,,,,true
+house,new single-family house,4,2025-03,2025-05,15,124,56,264,0.0,false
+house,new single-family house,4,2025-06,2025-08,6,,,,,true
+house,new single-family house,4,2025-09,2025-11,4,,,,,true
+house,new single-family house,4,2025-12,2026-02,9,,,,,true
+house,new single-family house,4,2026-03,2026-05,9,,,,,true
+house,new single-family house,4,2026-06,2026-08,15,93,46,173,0.0,false
+house,new single-family house,4,2026-09,2026-11,11,140,44,204,0.0,false
+house,new single-family house,5,2023-12,2024-02,50,55,13,200,0.0,false
+house,new single-family house,5,2024-03,2024-05,60,22,14,126,0.0,false
+house,new single-family house,5,2024-06,2024-08,27,28,22,82,0.0,false
+house,new single-family house,5,2024-09,2024-11,52,47,34,87,0.0,false
+house,new single-family house,5,2024-12,2025-02,64,32,18,48,0.0,false
+house,new single-family house,5,2025-03,2025-05,101,21,17,55,0.0,false
+house,new single-family house,5,2025-06,2025-08,58,29,14,97,0.0,false
+house,new single-family house,5,2025-09,2025-11,34,34,17,130,0.0,false
+house,new single-family house,5,2025-12,2026-02,58,48,16,93,0.0,false
+house,new single-family house,5,2026-03,2026-05,77,16,13,50,0.0,false
+house,new single-family house,5,2026-06,2026-08,54,28,15,57,0.0,false
+house,new single-family house,5,2026-09,2026-11,91,21,15,34,0.0,false
+house,new single-family house,6,2023-12,2024-02,3,,,,,true
+house,new single-family house,6,2024-03,2024-05,0,,,,,true
+house,new single-family house,6,2024-06,2024-08,1,,,,,true
+house,new single-family house,6,2024-09,2024-11,1,,,,,true
+house,new single-family house,6,2024-12,2025-02,1,,,,,true
+house,new single-family house,6,2025-03,2025-05,1,,,,,true
+house,new single-family house,6,2025-06,2025-08,3,,,,,true
+house,new single-family house,6,2025-09,2025-11,1,,,,,true
+house,new single-family house,6,2025-12,2026-02,3,,,,,true
+house,new single-family house,6,2026-03,2026-05,3,,,,,true
+house,new single-family house,6,2026-06,2026-08,1,,,,,true
+house,new single-family house,6,2026-09,2026-11,12,12,9,33,0.0,false
+house,new single-family house,7,2023-12,2024-02,27,74,52,102,0.0,false
+house,new single-family house,7,2024-03,2024-05,16,76,37,136,0.0,false
+house,new single-family house,7,2024-06,2024-08,19,64,37,106,0.0,false
+house,new single-family house,7,2024-09,2024-11,24,76,46,144,0.0,false
+house,new single-family house,7,2024-12,2025-02,42,72,19,112,0.0,false
+house,new single-family house,7,2025-03,2025-05,33,60,45,98,0.0,false
+house,new single-family house,7,2025-06,2025-08,36,62,41,88,0.0,false
+house,new single-family house,7,2025-09,2025-11,20,68,44,195,0.0,false
+house,new single-family house,7,2025-12,2026-02,32,72,56,106,0.0,false
+house,new single-family house,7,2026-03,2026-05,20,44,34,90,0.0,false
+house,new single-family house,7,2026-06,2026-08,38,47,29,55,0.0,false
+house,new single-family house,7,2026-09,2026-11,23,48,36,83,0.0,false
+house,new single-family house,8,2023-12,2024-02,18,50,33,550,0.0,false
+house,new single-family house,8,2024-03,2024-05,10,72,45,76,0.0,false
+house,new single-family house,8,2024-06,2024-08,7,,,,,true
+house,new single-family house,8,2024-09,2024-11,6,,,,,true
+house,new single-family house,8,2024-12,2025-02,6,,,,,true
+house,new single-family house,8,2025-03,2025-05,8,,,,,true
+house,new single-family house,8,2025-06,2025-08,10,138,86,219,0.0,false
+house,new single-family house,8,2025-09,2025-11,7,,,,,true
+house,new single-family house,8,2025-12,2026-02,5,,,,,true
+house,new single-family house,8,2026-03,2026-05,13,33,26,34,0.0,false
+house,new single-family house,8,2026-06,2026-08,7,,,,,true
+house,new single-family house,8,2026-09,2026-11,11,86,47,198,0.0,false
+house,new single-family house,9,2023-12,2024-02,5,,,,,true
+house,new single-family house,9,2024-03,2024-05,15,221,118,338,0.0,false
+house,new single-family house,9,2024-06,2024-08,12,140,100,182,0.0,false
+house,new single-family house,9,2024-09,2024-11,23,95,76,162,0.0,false
+house,new single-family house,9,2024-12,2025-02,15,221,51,862,0.0,false
+house,new single-family house,9,2025-03,2025-05,17,195,81,362,0.0,false
+house,new single-family house,9,2025-06,2025-08,5,,,,,true
+house,new single-family house,9,2025-09,2025-11,19,98,60,180,0.053,false
+house,new single-family house,9,2025-12,2026-02,14,106,84,173,0.0,false
+house,new single-family house,9,2026-03,2026-05,15,85,64,156,0.0,false
+house,new single-family house,9,2026-06,2026-08,15,95,72,127,0.0,false
+house,new single-family house,9,2026-09,2026-11,8,,,,,true
+house,new single-family house,10,2023-12,2024-02,35,90,62,164,0.0,false
+house,new single-family house,10,2024-03,2024-05,19,92,70,183,0.0,false
+house,new single-family house,10,2024-06,2024-08,22,106,74,189,0.0,false
+house,new single-family house,10,2024-09,2024-11,25,62,49,104,0.0,false
+house,new single-family house,10,2024-12,2025-02,35,96,66,155,0.0,false
+house,new single-family house,10,2025-03,2025-05,34,80,40,145,0.0,false
+house,new single-family house,10,2025-06,2025-08,25,86,54,143,0.0,false
+house,new single-family house,10,2025-09,2025-11,22,89,57,179,0.0,false
+house,new single-family house,10,2025-12,2026-02,31,85,54,150,0.0,false
+house,new single-family house,10,2026-03,2026-05,28,94,59,216,0.0,false
+house,new single-family house,10,2026-06,2026-08,26,90,55,275,0.0,false
+house,new single-family house,10,2026-09,2026-11,33,82,41,164,0.0,false
+adu,new adu (secondary apartment),all,2023-12,2024-02,16,291,170,781,0.0,false
+adu,new adu (secondary apartment),all,2024-03,2024-05,14,220,178,343,0.0,false
+adu,new adu (secondary apartment),all,2024-06,2024-08,10,260,183,614,0.0,false
+adu,new adu (secondary apartment),all,2024-09,2024-11,6,,,,,true
+adu,new adu (secondary apartment),all,2024-12,2025-02,1,,,,,true
+adu,new adu (secondary apartment),all,2025-03,2025-05,3,,,,,true
+adu,new adu (secondary apartment),all,2025-06,2025-08,0,,,,,true
+adu,new adu (secondary apartment),all,2025-09,2025-11,0,,,,,true
+adu,new adu (secondary apartment),all,2025-12,2026-02,1,,,,,true
+adu,new adu (secondary apartment),all,2026-03,2026-05,0,,,,,true
+adu,new adu (secondary apartment),all,2026-06,2026-08,1,,,,,true
+adu,new adu (secondary apartment),all,2026-09,2026-11,0,,,,,true
+adu,new adu (secondary apartment),1,2023-12,2024-02,2,,,,,true
+adu,new adu (secondary apartment),1,2024-03,2024-05,1,,,,,true
+adu,new adu (secondary apartment),1,2024-06,2024-08,1,,,,,true
+adu,new adu (secondary apartment),1,2024-09,2024-11,2,,,,,true
+adu,new adu (secondary apartment),1,2024-12,2025-02,1,,,,,true
+adu,new adu (secondary apartment),1,2025-03,2025-05,0,,,,,true
+adu,new adu (secondary apartment),1,2025-06,2025-08,0,,,,,true
+adu,new adu (secondary apartment),1,2025-09,2025-11,0,,,,,true
+adu,new adu (secondary apartment),1,2025-12,2026-02,0,,,,,true
+adu,new adu (secondary apartment),1,2026-03,2026-05,0,,,,,true
+adu,new adu (secondary apartment),1,2026-06,2026-08,0,,,,,true
+adu,new adu (secondary apartment),1,2026-09,2026-11,0,,,,,true
+adu,new adu (secondary apartment),2,2023-12,2024-02,1,,,,,true
+adu,new adu (secondary apartment),2,2024-03,2024-05,0,,,,,true
+adu,new adu (secondary apartment),2,2024-06,2024-08,1,,,,,true
+adu,new adu (secondary apartment),2,2024-09,2024-11,0,,,,,true
+adu,new adu (secondary apartment),2,2024-12,2025-02,0,,,,,true
+adu,new adu (secondary apartment),2,2025-03,2025-05,0,,,,,true
+adu,new adu (secondary apartment),2,2025-06,2025-08,0,,,,,true
+adu,new adu (secondary apartment),2,2025-09,2025-11,0,,,,,true
+adu,new adu (secondary apartment),2,2025-12,2026-02,0,,,,,true
+adu,new adu (secondary apartment),2,2026-03,2026-05,0,,,,,true
+adu,new adu (secondary apartment),2,2026-06,2026-08,0,,,,,true
+adu,new adu (secondary apartment),2,2026-09,2026-11,0,,,,,true
+adu,new adu (secondary apartment),3,2023-12,2024-02,2,,,,,true
+adu,new adu (secondary apartment),3,2024-03,2024-05,2,,,,,true
+adu,new adu (secondary apartment),3,2024-06,2024-08,1,,,,,true
+adu,new adu (secondary apartment),3,2024-09,2024-11,1,,,,,true
+adu,new adu (secondary apartment),3,2024-12,2025-02,0,,,,,true
+adu,new adu (secondary apartment),3,2025-03,2025-05,1,,,,,true
+adu,new adu (secondary apartment),3,2025-06,2025-08,0,,,,,true
+adu,new adu (secondary apartment),3,2025-09,2025-11,0,,,,,true
+adu,new adu (secondary apartment),3,2025-12,2026-02,0,,,,,true
+adu,new adu (secondary apartment),3,2026-03,2026-05,0,,,,,true
+adu,new adu (secondary apartment),3,2026-06,2026-08,0,,,,,true
+adu,new adu (secondary apartment),3,2026-09,2026-11,0,,,,,true
+adu,new adu (secondary apartment),4,2023-12,2024-02,3,,,,,true
+adu,new adu (secondary apartment),4,2024-03,2024-05,1,,,,,true
+adu,new adu (secondary apartment),4,2024-06,2024-08,0,,,,,true
+adu,new adu (secondary apartment),4,2024-09,2024-11,1,,,,,true
+adu,new adu (secondary apartment),4,2024-12,2025-02,0,,,,,true
+adu,new adu (secondary apartment),4,2025-03,2025-05,1,,,,,true
+adu,new adu (secondary apartment),4,2025-06,2025-08,0,,,,,true
+adu,new adu (secondary apartment),4,2025-09,2025-11,0,,,,,true
+adu,new adu (secondary apartment),4,2025-12,2026-02,0,,,,,true
+adu,new adu (secondary apartment),4,2026-03,2026-05,0,,,,,true
+adu,new adu (secondary apartment),4,2026-06,2026-08,1,,,,,true
+adu,new adu (secondary apartment),4,2026-09,2026-11,0,,,,,true
+adu,new adu (secondary apartment),5,2023-12,2024-02,1,,,,,true
+adu,new adu (secondary apartment),5,2024-03,2024-05,4,,,,,true
+adu,new adu (secondary apartment),5,2024-06,2024-08,0,,,,,true
+adu,new adu (secondary apartment),5,2024-09,2024-11,0,,,,,true
+adu,new adu (secondary apartment),5,2024-12,2025-02,0,,,,,true
+adu,new adu (secondary apartment),5,2025-03,2025-05,0,,,,,true
+adu,new adu (secondary apartment),5,2025-06,2025-08,0,,,,,true
+adu,new adu (secondary apartment),5,2025-09,2025-11,0,,,,,true
+adu,new adu (secondary apartment),5,2025-12,2026-02,0,,,,,true
+adu,new adu (secondary apartment),5,2026-03,2026-05,0,,,,,true
+adu,new adu (secondary apartment),5,2026-06,2026-08,0,,,,,true
+adu,new adu (secondary apartment),5,2026-09,2026-11,0,,,,,true
+adu,new adu (secondary apartment),6,2023-12,2024-02,0,,,,,true
+adu,new adu (secondary apartment),6,2024-03,2024-05,0,,,,,true
+adu,new adu (secondary apartment),6,2024-06,2024-08,0,,,,,true
+adu,new adu (secondary apartment),6,2024-09,2024-11,0,,,,,true
+adu,new adu (secondary apartment),6,2024-12,2025-02,0,,,,,true
+adu,new adu (secondary apartment),6,2025-03,2025-05,0,,,,,true
+adu,new adu (secondary apartment),6,2025-06,2025-08,0,,,,,true
+adu,new adu (secondary apartment),6,2025-09,2025-11,0,,,,,true
+adu,new adu (secondary apartment),6,2025-12,2026-02,0,,,,,true
+adu,new adu (secondary apartment),6,2026-03,2026-05,0,,,,,true
+adu,new adu (secondary apartment),6,2026-06,2026-08,0,,,,,true
+adu,new adu (secondary apartment),6,2026-09,2026-11,0,,,,,true
+adu,new adu (secondary apartment),7,2023-12,2024-02,2,,,,,true
+adu,new adu (secondary apartment),7,2024-03,2024-05,2,,,,,true
+adu,new adu (secondary apartment),7,2024-06,2024-08,3,,,,,true
+adu,new adu (secondary apartment),7,2024-09,2024-11,0,,,,,true
+adu,new adu (secondary apartment),7,2024-12,2025-02,0,,,,,true
+adu,new adu (secondary apartment),7,2025-03,2025-05,1,,,,,true
+adu,new adu (secondary apartment),7,2025-06,2025-08,0,,,,,true
+adu,new adu (secondary apartment),7,2025-09,2025-11,0,,,,,true
+adu,new adu (secondary apartment),7,2025-12,2026-02,0,,,,,true
+adu,new adu (secondary apartment),7,2026-03,2026-05,0,,,,,true
+adu,new adu (secondary apartment),7,2026-06,2026-08,0,,,,,true
+adu,new adu (secondary apartment),7,2026-09,2026-11,0,,,,,true
+adu,new adu (secondary apartment),8,2023-12,2024-02,0,,,,,true
+adu,new adu (secondary apartment),8,2024-03,2024-05,1,,,,,true
+adu,new adu (secondary apartment),8,2024-06,2024-08,1,,,,,true
+adu,new adu (secondary apartment),8,2024-09,2024-11,0,,,,,true
+adu,new adu (secondary apartment),8,2024-12,2025-02,0,,,,,true
+adu,new adu (secondary apartment),8,2025-03,2025-05,0,,,,,true
+adu,new adu (secondary apartment),8,2025-06,2025-08,0,,,,,true
+adu,new adu (secondary apartment),8,2025-09,2025-11,0,,,,,true
+adu,new adu (secondary apartment),8,2025-12,2026-02,0,,,,,true
+adu,new adu (secondary apartment),8,2026-03,2026-05,0,,,,,true
+adu,new adu (secondary apartment),8,2026-06,2026-08,0,,,,,true
+adu,new adu (secondary apartment),8,2026-09,2026-11,0,,,,,true
+adu,new adu (secondary apartment),9,2023-12,2024-02,5,,,,,true
+adu,new adu (secondary apartment),9,2024-03,2024-05,2,,,,,true
+adu,new adu (secondary apartment),9,2024-06,2024-08,2,,,,,true
+adu,new adu (secondary apartment),9,2024-09,2024-11,2,,,,,true
+adu,new adu (secondary apartment),9,2024-12,2025-02,0,,,,,true
+adu,new adu (secondary apartment),9,2025-03,2025-05,0,,,,,true
+adu,new adu (secondary apartment),9,2025-06,2025-08,0,,,,,true
+adu,new adu (secondary apartment),9,2025-09,2025-11,0,,,,,true
+adu,new adu (secondary apartment),9,2025-12,2026-02,1,,,,,true
+adu,new adu (secondary apartment),9,2026-03,2026-05,0,,,,,true
+adu,new adu (secondary apartment),9,2026-06,2026-08,0,,,,,true
+adu,new adu (secondary apartment),9,2026-09,2026-11,0,,,,,true
+adu,new adu (secondary apartment),10,2023-12,2024-02,0,,,,,true
+adu,new adu (secondary apartment),10,2024-03,2024-05,1,,,,,true
+adu,new adu (secondary apartment),10,2024-06,2024-08,1,,,,,true
+adu,new adu (secondary apartment),10,2024-09,2024-11,0,,,,,true
+adu,new adu (secondary apartment),10,2024-12,2025-02,0,,,,,true
+adu,new adu (secondary apartment),10,2025-03,2025-05,0,,,,,true
+adu,new adu (secondary apartment),10,2025-06,2025-08,0,,,,,true
+adu,new adu (secondary apartment),10,2025-09,2025-11,0,,,,,true
+adu,new adu (secondary apartment),10,2025-12,2026-02,0,,,,,true
+adu,new adu (secondary apartment),10,2026-03,2026-05,0,,,,,true
+adu,new adu (secondary apartment),10,2026-06,2026-08,0,,,,,true
+adu,new adu (secondary apartment),10,2026-09,2026-11,0,,,,,true
+duplex,new duplex,all,2023-12,2024-02,25,144,29,493,0.0,false
+duplex,new duplex,all,2024-03,2024-05,10,214,180,732,0.0,false
+duplex,new duplex,all,2024-06,2024-08,13,117,77,266,0.0,false
+duplex,new duplex,all,2024-09,2024-11,23,179,25,188,0.0,false
+duplex,new duplex,all,2024-12,2025-02,10,104,64,147,0.0,false
+duplex,new duplex,all,2025-03,2025-05,123,20,13,36,0.0,false
+duplex,new duplex,all,2025-06,2025-08,23,71,44,127,0.0,false
+duplex,new duplex,all,2025-09,2025-11,20,112,70,167,0.0,false
+duplex,new duplex,all,2025-12,2026-02,33,312,154,361,0.0,false
+duplex,new duplex,all,2026-03,2026-05,26,52,34,112,0.0,false
+duplex,new duplex,all,2026-06,2026-08,15,112,79,216,0.0,false
+duplex,new duplex,all,2026-09,2026-11,14,158,86,342,0.0,false
+duplex,new duplex,1,2023-12,2024-02,0,,,,,true
+duplex,new duplex,1,2024-03,2024-05,0,,,,,true
+duplex,new duplex,1,2024-06,2024-08,0,,,,,true
+duplex,new duplex,1,2024-09,2024-11,8,,,,,true
+duplex,new duplex,1,2024-12,2025-02,1,,,,,true
+duplex,new duplex,1,2025-03,2025-05,107,20,13,25,0.0,false
+duplex,new duplex,1,2025-06,2025-08,8,,,,,true
+duplex,new duplex,1,2025-09,2025-11,1,,,,,true
+duplex,new duplex,1,2025-12,2026-02,0,,,,,true
+duplex,new duplex,1,2026-03,2026-05,2,,,,,true
+duplex,new duplex,1,2026-06,2026-08,1,,,,,true
+duplex,new duplex,1,2026-09,2026-11,1,,,,,true
+duplex,new duplex,2,2023-12,2024-02,19,154,26,496,0.0,false
+duplex,new duplex,2,2024-03,2024-05,1,,,,,true
+duplex,new duplex,2,2024-06,2024-08,5,,,,,true
+duplex,new duplex,2,2024-09,2024-11,0,,,,,true
+duplex,new duplex,2,2024-12,2025-02,1,,,,,true
+duplex,new duplex,2,2025-03,2025-05,1,,,,,true
+duplex,new duplex,2,2025-06,2025-08,5,,,,,true
+duplex,new duplex,2,2025-09,2025-11,2,,,,,true
+duplex,new duplex,2,2025-12,2026-02,1,,,,,true
+duplex,new duplex,2,2026-03,2026-05,2,,,,,true
+duplex,new duplex,2,2026-06,2026-08,4,,,,,true
+duplex,new duplex,2,2026-09,2026-11,1,,,,,true
+duplex,new duplex,3,2023-12,2024-02,2,,,,,true
+duplex,new duplex,3,2024-03,2024-05,6,,,,,true
+duplex,new duplex,3,2024-06,2024-08,3,,,,,true
+duplex,new duplex,3,2024-09,2024-11,1,,,,,true
+duplex,new duplex,3,2024-12,2025-02,0,,,,,true
+duplex,new duplex,3,2025-03,2025-05,6,,,,,true
+duplex,new duplex,3,2025-06,2025-08,2,,,,,true
+duplex,new duplex,3,2025-09,2025-11,5,,,,,true
+duplex,new duplex,3,2025-12,2026-02,13,361,361,362,0.0,false
+duplex,new duplex,3,2026-03,2026-05,1,,,,,true
+duplex,new duplex,3,2026-06,2026-08,4,,,,,true
+duplex,new duplex,3,2026-09,2026-11,5,,,,,true
+duplex,new duplex,4,2023-12,2024-02,1,,,,,true
+duplex,new duplex,4,2024-03,2024-05,0,,,,,true
+duplex,new duplex,4,2024-06,2024-08,3,,,,,true
+duplex,new duplex,4,2024-09,2024-11,10,25,25,25,0.0,false
+duplex,new duplex,4,2024-12,2025-02,1,,,,,true
+duplex,new duplex,4,2025-03,2025-05,0,,,,,true
+duplex,new duplex,4,2025-06,2025-08,1,,,,,true
+duplex,new duplex,4,2025-09,2025-11,3,,,,,true
+duplex,new duplex,4,2025-12,2026-02,0,,,,,true
+duplex,new duplex,4,2026-03,2026-05,0,,,,,true
+duplex,new duplex,4,2026-06,2026-08,0,,,,,true
+duplex,new duplex,4,2026-09,2026-11,0,,,,,true
+duplex,new duplex,5,2023-12,2024-02,0,,,,,true
+duplex,new duplex,5,2024-03,2024-05,1,,,,,true
+duplex,new duplex,5,2024-06,2024-08,0,,,,,true
+duplex,new duplex,5,2024-09,2024-11,1,,,,,true
+duplex,new duplex,5,2024-12,2025-02,1,,,,,true
+duplex,new duplex,5,2025-03,2025-05,1,,,,,true
+duplex,new duplex,5,2025-06,2025-08,2,,,,,true
+duplex,new duplex,5,2025-09,2025-11,4,,,,,true
+duplex,new duplex,5,2025-12,2026-02,8,,,,,true
+duplex,new duplex,5,2026-03,2026-05,16,41,26,49,0.0,false
+duplex,new duplex,5,2026-06,2026-08,0,,,,,true
+duplex,new duplex,5,2026-09,2026-11,1,,,,,true
+duplex,new duplex,6,2023-12,2024-02,3,,,,,true
+duplex,new duplex,6,2024-03,2024-05,0,,,,,true
+duplex,new duplex,6,2024-06,2024-08,0,,,,,true
+duplex,new duplex,6,2024-09,2024-11,0,,,,,true
+duplex,new duplex,6,2024-12,2025-02,0,,,,,true
+duplex,new duplex,6,2025-03,2025-05,0,,,,,true
+duplex,new duplex,6,2025-06,2025-08,0,,,,,true
+duplex,new duplex,6,2025-09,2025-11,0,,,,,true
+duplex,new duplex,6,2025-12,2026-02,0,,,,,true
+duplex,new duplex,6,2026-03,2026-05,0,,,,,true
+duplex,new duplex,6,2026-06,2026-08,0,,,,,true
+duplex,new duplex,6,2026-09,2026-11,2,,,,,true
+duplex,new duplex,7,2023-12,2024-02,0,,,,,true
+duplex,new duplex,7,2024-03,2024-05,1,,,,,true
+duplex,new duplex,7,2024-06,2024-08,0,,,,,true
+duplex,new duplex,7,2024-09,2024-11,0,,,,,true
+duplex,new duplex,7,2024-12,2025-02,1,,,,,true
+duplex,new duplex,7,2025-03,2025-05,4,,,,,true
+duplex,new duplex,7,2025-06,2025-08,1,,,,,true
+duplex,new duplex,7,2025-09,2025-11,0,,,,,true
+duplex,new duplex,7,2025-12,2026-02,1,,,,,true
+duplex,new duplex,7,2026-03,2026-05,1,,,,,true
+duplex,new duplex,7,2026-06,2026-08,3,,,,,true
+duplex,new duplex,7,2026-09,2026-11,0,,,,,true
+duplex,new duplex,8,2023-12,2024-02,0,,,,,true
+duplex,new duplex,8,2024-03,2024-05,0,,,,,true
+duplex,new duplex,8,2024-06,2024-08,0,,,,,true
+duplex,new duplex,8,2024-09,2024-11,0,,,,,true
+duplex,new duplex,8,2024-12,2025-02,0,,,,,true
+duplex,new duplex,8,2025-03,2025-05,0,,,,,true
+duplex,new duplex,8,2025-06,2025-08,0,,,,,true
+duplex,new duplex,8,2025-09,2025-11,0,,,,,true
+duplex,new duplex,8,2025-12,2026-02,0,,,,,true
+duplex,new duplex,8,2026-03,2026-05,1,,,,,true
+duplex,new duplex,8,2026-06,2026-08,0,,,,,true
+duplex,new duplex,8,2026-09,2026-11,0,,,,,true
+duplex,new duplex,9,2023-12,2024-02,0,,,,,true
+duplex,new duplex,9,2024-03,2024-05,1,,,,,true
+duplex,new duplex,9,2024-06,2024-08,2,,,,,true
+duplex,new duplex,9,2024-09,2024-11,0,,,,,true
+duplex,new duplex,9,2024-12,2025-02,3,,,,,true
+duplex,new duplex,9,2025-03,2025-05,0,,,,,true
+duplex,new duplex,9,2025-06,2025-08,1,,,,,true
+duplex,new duplex,9,2025-09,2025-11,2,,,,,true
+duplex,new duplex,9,2025-12,2026-02,1,,,,,true
+duplex,new duplex,9,2026-03,2026-05,0,,,,,true
+duplex,new duplex,9,2026-06,2026-08,1,,,,,true
+duplex,new duplex,9,2026-09,2026-11,3,,,,,true
+duplex,new duplex,10,2023-12,2024-02,0,,,,,true
+duplex,new duplex,10,2024-03,2024-05,0,,,,,true
+duplex,new duplex,10,2024-06,2024-08,0,,,,,true
+duplex,new duplex,10,2024-09,2024-11,3,,,,,true
+duplex,new duplex,10,2024-12,2025-02,2,,,,,true
+duplex,new duplex,10,2025-03,2025-05,4,,,,,true
+duplex,new duplex,10,2025-06,2025-08,3,,,,,true
+duplex,new duplex,10,2025-09,2025-11,3,,,,,true
+duplex,new duplex,10,2025-12,2026-02,9,,,,,true
+duplex,new duplex,10,2026-03,2026-05,3,,,,,true
+duplex,new duplex,10,2026-06,2026-08,2,,,,,true
+duplex,new duplex,10,2026-09,2026-11,1,,,,,true
+plex,new 3- or 4-unit building,all,2023-12,2024-02,0,,,,,true
+plex,new 3- or 4-unit building,all,2024-03,2024-05,0,,,,,true
+plex,new 3- or 4-unit building,all,2024-06,2024-08,0,,,,,true
+plex,new 3- or 4-unit building,all,2024-09,2024-11,1,,,,,true
+plex,new 3- or 4-unit building,all,2024-12,2025-02,0,,,,,true
+plex,new 3- or 4-unit building,all,2025-03,2025-05,0,,,,,true
+plex,new 3- or 4-unit building,all,2025-06,2025-08,0,,,,,true
+plex,new 3- or 4-unit building,all,2025-09,2025-11,0,,,,,true
+plex,new 3- or 4-unit building,all,2025-12,2026-02,0,,,,,true
+plex,new 3- or 4-unit building,all,2026-03,2026-05,4,,,,,true
+plex,new 3- or 4-unit building,all,2026-06,2026-08,0,,,,,true
+plex,new 3- or 4-unit building,all,2026-09,2026-11,0,,,,,true
+plex,new 3- or 4-unit building,1,2023-12,2024-02,0,,,,,true
+plex,new 3- or 4-unit building,1,2024-03,2024-05,0,,,,,true
+plex,new 3- or 4-unit building,1,2024-06,2024-08,0,,,,,true
+plex,new 3- or 4-unit building,1,2024-09,2024-11,0,,,,,true
+plex,new 3- or 4-unit building,1,2024-12,2025-02,0,,,,,true
+plex,new 3- or 4-unit building,1,2025-03,2025-05,0,,,,,true
+plex,new 3- or 4-unit building,1,2025-06,2025-08,0,,,,,true
+plex,new 3- or 4-unit building,1,2025-09,2025-11,0,,,,,true
+plex,new 3- or 4-unit building,1,2025-12,2026-02,0,,,,,true
+plex,new 3- or 4-unit building,1,2026-03,2026-05,0,,,,,true
+plex,new 3- or 4-unit building,1,2026-06,2026-08,0,,,,,true
+plex,new 3- or 4-unit building,1,2026-09,2026-11,0,,,,,true
+plex,new 3- or 4-unit building,2,2023-12,2024-02,0,,,,,true
+plex,new 3- or 4-unit building,2,2024-03,2024-05,0,,,,,true
+plex,new 3- or 4-unit building,2,2024-06,2024-08,0,,,,,true
+plex,new 3- or 4-unit building,2,2024-09,2024-11,0,,,,,true
+plex,new 3- or 4-unit building,2,2024-12,2025-02,0,,,,,true
+plex,new 3- or 4-unit building,2,2025-03,2025-05,0,,,,,true
+plex,new 3- or 4-unit building,2,2025-06,2025-08,0,,,,,true
+plex,new 3- or 4-unit building,2,2025-09,2025-11,0,,,,,true
+plex,new 3- or 4-unit building,2,2025-12,2026-02,0,,,,,true
+plex,new 3- or 4-unit building,2,2026-03,2026-05,2,,,,,true
+plex,new 3- or 4-unit building,2,2026-06,2026-08,0,,,,,true
+plex,new 3- or 4-unit building,2,2026-09,2026-11,0,,,,,true
+plex,new 3- or 4-unit building,3,2023-12,2024-02,0,,,,,true
+plex,new 3- or 4-unit building,3,2024-03,2024-05,0,,,,,true
+plex,new 3- or 4-unit building,3,2024-06,2024-08,0,,,,,true
+plex,new 3- or 4-unit building,3,2024-09,2024-11,0,,,,,true
+plex,new 3- or 4-unit building,3,2024-12,2025-02,0,,,,,true
+plex,new 3- or 4-unit building,3,2025-03,2025-05,0,,,,,true
+plex,new 3- or 4-unit building,3,2025-06,2025-08,0,,,,,true
+plex,new 3- or 4-unit building,3,2025-09,2025-11,0,,,,,true
+plex,new 3- or 4-unit building,3,2025-12,2026-02,0,,,,,true
+plex,new 3- or 4-unit building,3,2026-03,2026-05,0,,,,,true
+plex,new 3- or 4-unit building,3,2026-06,2026-08,0,,,,,true
+plex,new 3- or 4-unit building,3,2026-09,2026-11,0,,,,,true
+plex,new 3- or 4-unit building,4,2023-12,2024-02,0,,,,,true
+plex,new 3- or 4-unit building,4,2024-03,2024-05,0,,,,,true
+plex,new 3- or 4-unit building,4,2024-06,2024-08,0,,,,,true
+plex,new 3- or 4-unit building,4,2024-09,2024-11,0,,,,,true
+plex,new 3- or 4-unit building,4,2024-12,2025-02,0,,,,,true
+plex,new 3- or 4-unit building,4,2025-03,2025-05,0,,,,,true
+plex,new 3- or 4-unit building,4,2025-06,2025-08,0,,,,,true
+plex,new 3- or 4-unit building,4,2025-09,2025-11,0,,,,,true
+plex,new 3- or 4-unit building,4,2025-12,2026-02,0,,,,,true
+plex,new 3- or 4-unit building,4,2026-03,2026-05,0,,,,,true
+plex,new 3- or 4-unit building,4,2026-06,2026-08,0,,,,,true
+plex,new 3- or 4-unit building,4,2026-09,2026-11,0,,,,,true
+plex,new 3- or 4-unit building,5,2023-12,2024-02,0,,,,,true
+plex,new 3- or 4-unit building,5,2024-03,2024-05,0,,,,,true
+plex,new 3- or 4-unit building,5,2024-06,2024-08,0,,,,,true
+plex,new 3- or 4-unit building,5,2024-09,2024-11,0,,,,,true
+plex,new 3- or 4-unit building,5,2024-12,2025-02,0,,,,,true
+plex,new 3- or 4-unit building,5,2025-03,2025-05,0,,,,,true
+plex,new 3- or 4-unit building,5,2025-06,2025-08,0,,,,,true
+plex,new 3- or 4-unit building,5,2025-09,2025-11,0,,,,,true
+plex,new 3- or 4-unit building,5,2025-12,2026-02,0,,,,,true
+plex,new 3- or 4-unit building,5,2026-03,2026-05,0,,,,,true
+plex,new 3- or 4-unit building,5,2026-06,2026-08,0,,,,,true
+plex,new 3- or 4-unit building,5,2026-09,2026-11,0,,,,,true
+plex,new 3- or 4-unit building,6,2023-12,2024-02,0,,,,,true
+plex,new 3- or 4-unit building,6,2024-03,2024-05,0,,,,,true
+plex,new 3- or 4-unit building,6,2024-06,2024-08,0,,,,,true
+plex,new 3- or 4-unit building,6,2024-09,2024-11,0,,,,,true
+plex,new 3- or 4-unit building,6,2024-12,2025-02,0,,,,,true
+plex,new 3- or 4-unit building,6,2025-03,2025-05,0,,,,,true
+plex,new 3- or 4-unit building,6,2025-06,2025-08,0,,,,,true
+plex,new 3- or 4-unit building,6,2025-09,2025-11,0,,,,,true
+plex,new 3- or 4-unit building,6,2025-12,2026-02,0,,,,,true
+plex,new 3- or 4-unit building,6,2026-03,2026-05,0,,,,,true
+plex,new 3- or 4-unit building,6,2026-06,2026-08,0,,,,,true
+plex,new 3- or 4-unit building,6,2026-09,2026-11,0,,,,,true
+plex,new 3- or 4-unit building,7,2023-12,2024-02,0,,,,,true
+plex,new 3- or 4-unit building,7,2024-03,2024-05,0,,,,,true
+plex,new 3- or 4-unit building,7,2024-06,2024-08,0,,,,,true
+plex,new 3- or 4-unit building,7,2024-09,2024-11,0,,,,,true
+plex,new 3- or 4-unit building,7,2024-12,2025-02,0,,,,,true
+plex,new 3- or 4-unit building,7,2025-03,2025-05,0,,,,,true
+plex,new 3- or 4-unit building,7,2025-06,2025-08,0,,,,,true
+plex,new 3- or 4-unit building,7,2025-09,2025-11,0,,,,,true
+plex,new 3- or 4-unit building,7,2025-12,2026-02,0,,,,,true
+plex,new 3- or 4-unit building,7,2026-03,2026-05,0,,,,,true
+plex,new 3- or 4-unit building,7,2026-06,2026-08,0,,,,,true
+plex,new 3- or 4-unit building,7,2026-09,2026-11,0,,,,,true
+plex,new 3- or 4-unit building,8,2023-12,2024-02,0,,,,,true
+plex,new 3- or 4-unit building,8,2024-03,2024-05,0,,,,,true
+plex,new 3- or 4-unit building,8,2024-06,2024-08,0,,,,,true
+plex,new 3- or 4-unit building,8,2024-09,2024-11,0,,,,,true
+plex,new 3- or 4-unit building,8,2024-12,2025-02,0,,,,,true
+plex,new 3- or 4-unit building,8,2025-03,2025-05,0,,,,,true
+plex,new 3- or 4-unit building,8,2025-06,2025-08,0,,,,,true
+plex,new 3- or 4-unit building,8,2025-09,2025-11,0,,,,,true
+plex,new 3- or 4-unit building,8,2025-12,2026-02,0,,,,,true
+plex,new 3- or 4-unit building,8,2026-03,2026-05,0,,,,,true
+plex,new 3- or 4-unit building,8,2026-06,2026-08,0,,,,,true
+plex,new 3- or 4-unit building,8,2026-09,2026-11,0,,,,,true
+plex,new 3- or 4-unit building,9,2023-12,2024-02,0,,,,,true
+plex,new 3- or 4-unit building,9,2024-03,2024-05,0,,,,,true
+plex,new 3- or 4-unit building,9,2024-06,2024-08,0,,,,,true
+plex,new 3- or 4-unit building,9,2024-09,2024-11,1,,,,,true
+plex,new 3- or 4-unit building,9,2024-12,2025-02,0,,,,,true
+plex,new 3- or 4-unit building,9,2025-03,2025-05,0,,,,,true
+plex,new 3- or 4-unit building,9,2025-06,2025-08,0,,,,,true
+plex,new 3- or 4-unit building,9,2025-09,2025-11,0,,,,,true
+plex,new 3- or 4-unit building,9,2025-12,2026-02,0,,,,,true
+plex,new 3- or 4-unit building,9,2026-03,2026-05,1,,,,,true
+plex,new 3- or 4-unit building,9,2026-06,2026-08,0,,,,,true
+plex,new 3- or 4-unit building,9,2026-09,2026-11,0,,,,,true
+plex,new 3- or 4-unit building,10,2023-12,2024-02,0,,,,,true
+plex,new 3- or 4-unit building,10,2024-03,2024-05,0,,,,,true
+plex,new 3- or 4-unit building,10,2024-06,2024-08,0,,,,,true
+plex,new 3- or 4-unit building,10,2024-09,2024-11,0,,,,,true
+plex,new 3- or 4-unit building,10,2024-12,2025-02,0,,,,,true
+plex,new 3- or 4-unit building,10,2025-03,2025-05,0,,,,,true
+plex,new 3- or 4-unit building,10,2025-06,2025-08,0,,,,,true
+plex,new 3- or 4-unit building,10,2025-09,2025-11,0,,,,,true
+plex,new 3- or 4-unit building,10,2025-12,2026-02,0,,,,,true
+plex,new 3- or 4-unit building,10,2026-03,2026-05,1,,,,,true
+plex,new 3- or 4-unit building,10,2026-06,2026-08,0,,,,,true
+plex,new 3- or 4-unit building,10,2026-09,2026-11,0,,,,,true
+apartments,new apartment building (5+ units),all,2023-12,2024-02,13,284,163,380,0.077,false
+apartments,new apartment building (5+ units),all,2024-03,2024-05,8,,,,,true
+apartments,new apartment building (5+ units),all,2024-06,2024-08,12,274,161,556,0.0,false
+apartments,new apartment building (5+ units),all,2024-09,2024-11,9,,,,,true
+apartments,new apartment building (5+ units),all,2024-12,2025-02,5,,,,,true
+apartments,new apartment building (5+ units),all,2025-03,2025-05,6,,,,,true
+apartments,new apartment building (5+ units),all,2025-06,2025-08,6,,,,,true
+apartments,new apartment building (5+ units),all,2025-09,2025-11,10,181,88,262,0.0,false
+apartments,new apartment building (5+ units),all,2025-12,2026-02,7,,,,,true
+apartments,new apartment building (5+ units),all,2026-03,2026-05,5,,,,,true
+apartments,new apartment building (5+ units),all,2026-06,2026-08,8,,,,,true
+apartments,new apartment building (5+ units),all,2026-09,2026-11,8,,,,,true
+apartments,new apartment building (5+ units),1,2023-12,2024-02,3,,,,,true
+apartments,new apartment building (5+ units),1,2024-03,2024-05,1,,,,,true
+apartments,new apartment building (5+ units),1,2024-06,2024-08,0,,,,,true
+apartments,new apartment building (5+ units),1,2024-09,2024-11,1,,,,,true
+apartments,new apartment building (5+ units),1,2024-12,2025-02,1,,,,,true
+apartments,new apartment building (5+ units),1,2025-03,2025-05,1,,,,,true
+apartments,new apartment building (5+ units),1,2025-06,2025-08,0,,,,,true
+apartments,new apartment building (5+ units),1,2025-09,2025-11,0,,,,,true
+apartments,new apartment building (5+ units),1,2025-12,2026-02,1,,,,,true
+apartments,new apartment building (5+ units),1,2026-03,2026-05,0,,,,,true
+apartments,new apartment building (5+ units),1,2026-06,2026-08,0,,,,,true
+apartments,new apartment building (5+ units),1,2026-09,2026-11,2,,,,,true
+apartments,new apartment building (5+ units),2,2023-12,2024-02,4,,,,,true
+apartments,new apartment building (5+ units),2,2024-03,2024-05,0,,,,,true
+apartments,new apartment building (5+ units),2,2024-06,2024-08,0,,,,,true
+apartments,new apartment building (5+ units),2,2024-09,2024-11,1,,,,,true
+apartments,new apartment building (5+ units),2,2024-12,2025-02,1,,,,,true
+apartments,new apartment building (5+ units),2,2025-03,2025-05,1,,,,,true
+apartments,new apartment building (5+ units),2,2025-06,2025-08,0,,,,,true
+apartments,new apartment building (5+ units),2,2025-09,2025-11,2,,,,,true
+apartments,new apartment building (5+ units),2,2025-12,2026-02,2,,,,,true
+apartments,new apartment building (5+ units),2,2026-03,2026-05,0,,,,,true
+apartments,new apartment building (5+ units),2,2026-06,2026-08,1,,,,,true
+apartments,new apartment building (5+ units),2,2026-09,2026-11,1,,,,,true
+apartments,new apartment building (5+ units),3,2023-12,2024-02,1,,,,,true
+apartments,new apartment building (5+ units),3,2024-03,2024-05,1,,,,,true
+apartments,new apartment building (5+ units),3,2024-06,2024-08,4,,,,,true
+apartments,new apartment building (5+ units),3,2024-09,2024-11,1,,,,,true
+apartments,new apartment building (5+ units),3,2024-12,2025-02,2,,,,,true
+apartments,new apartment building (5+ units),3,2025-03,2025-05,0,,,,,true
+apartments,new apartment building (5+ units),3,2025-06,2025-08,1,,,,,true
+apartments,new apartment building (5+ units),3,2025-09,2025-11,4,,,,,true
+apartments,new apartment building (5+ units),3,2025-12,2026-02,2,,,,,true
+apartments,new apartment building (5+ units),3,2026-03,2026-05,1,,,,,true
+apartments,new apartment building (5+ units),3,2026-06,2026-08,0,,,,,true
+apartments,new apartment building (5+ units),3,2026-09,2026-11,2,,,,,true
+apartments,new apartment building (5+ units),4,2023-12,2024-02,0,,,,,true
+apartments,new apartment building (5+ units),4,2024-03,2024-05,0,,,,,true
+apartments,new apartment building (5+ units),4,2024-06,2024-08,2,,,,,true
+apartments,new apartment building (5+ units),4,2024-09,2024-11,0,,,,,true
+apartments,new apartment building (5+ units),4,2024-12,2025-02,0,,,,,true
+apartments,new apartment building (5+ units),4,2025-03,2025-05,0,,,,,true
+apartments,new apartment building (5+ units),4,2025-06,2025-08,0,,,,,true
+apartments,new apartment building (5+ units),4,2025-09,2025-11,2,,,,,true
+apartments,new apartment building (5+ units),4,2025-12,2026-02,1,,,,,true
+apartments,new apartment building (5+ units),4,2026-03,2026-05,1,,,,,true
+apartments,new apartment building (5+ units),4,2026-06,2026-08,2,,,,,true
+apartments,new apartment building (5+ units),4,2026-09,2026-11,0,,,,,true
+apartments,new apartment building (5+ units),5,2023-12,2024-02,1,,,,,true
+apartments,new apartment building (5+ units),5,2024-03,2024-05,0,,,,,true
+apartments,new apartment building (5+ units),5,2024-06,2024-08,2,,,,,true
+apartments,new apartment building (5+ units),5,2024-09,2024-11,0,,,,,true
+apartments,new apartment building (5+ units),5,2024-12,2025-02,0,,,,,true
+apartments,new apartment building (5+ units),5,2025-03,2025-05,2,,,,,true
+apartments,new apartment building (5+ units),5,2025-06,2025-08,0,,,,,true
+apartments,new apartment building (5+ units),5,2025-09,2025-11,0,,,,,true
+apartments,new apartment building (5+ units),5,2025-12,2026-02,0,,,,,true
+apartments,new apartment building (5+ units),5,2026-03,2026-05,0,,,,,true
+apartments,new apartment building (5+ units),5,2026-06,2026-08,1,,,,,true
+apartments,new apartment building (5+ units),5,2026-09,2026-11,0,,,,,true
+apartments,new apartment building (5+ units),6,2023-12,2024-02,1,,,,,true
+apartments,new apartment building (5+ units),6,2024-03,2024-05,1,,,,,true
+apartments,new apartment building (5+ units),6,2024-06,2024-08,1,,,,,true
+apartments,new apartment building (5+ units),6,2024-09,2024-11,0,,,,,true
+apartments,new apartment building (5+ units),6,2024-12,2025-02,0,,,,,true
+apartments,new apartment building (5+ units),6,2025-03,2025-05,0,,,,,true
+apartments,new apartment building (5+ units),6,2025-06,2025-08,0,,,,,true
+apartments,new apartment building (5+ units),6,2025-09,2025-11,0,,,,,true
+apartments,new apartment building (5+ units),6,2025-12,2026-02,0,,,,,true
+apartments,new apartment building (5+ units),6,2026-03,2026-05,0,,,,,true
+apartments,new apartment building (5+ units),6,2026-06,2026-08,0,,,,,true
+apartments,new apartment building (5+ units),6,2026-09,2026-11,0,,,,,true
+apartments,new apartment building (5+ units),7,2023-12,2024-02,2,,,,,true
+apartments,new apartment building (5+ units),7,2024-03,2024-05,0,,,,,true
+apartments,new apartment building (5+ units),7,2024-06,2024-08,0,,,,,true
+apartments,new apartment building (5+ units),7,2024-09,2024-11,1,,,,,true
+apartments,new apartment building (5+ units),7,2024-12,2025-02,0,,,,,true
+apartments,new apartment building (5+ units),7,2025-03,2025-05,2,,,,,true
+apartments,new apartment building (5+ units),7,2025-06,2025-08,0,,,,,true
+apartments,new apartment building (5+ units),7,2025-09,2025-11,1,,,,,true
+apartments,new apartment building (5+ units),7,2025-12,2026-02,0,,,,,true
+apartments,new apartment building (5+ units),7,2026-03,2026-05,1,,,,,true
+apartments,new apartment building (5+ units),7,2026-06,2026-08,2,,,,,true
+apartments,new apartment building (5+ units),7,2026-09,2026-11,1,,,,,true
+apartments,new apartment building (5+ units),8,2023-12,2024-02,0,,,,,true
+apartments,new apartment building (5+ units),8,2024-03,2024-05,0,,,,,true
+apartments,new apartment building (5+ units),8,2024-06,2024-08,1,,,,,true
+apartments,new apartment building (5+ units),8,2024-09,2024-11,0,,,,,true
+apartments,new apartment building (5+ units),8,2024-12,2025-02,0,,,,,true
+apartments,new apartment building (5+ units),8,2025-03,2025-05,0,,,,,true
+apartments,new apartment building (5+ units),8,2025-06,2025-08,0,,,,,true
+apartments,new apartment building (5+ units),8,2025-09,2025-11,1,,,,,true
+apartments,new apartment building (5+ units),8,2025-12,2026-02,1,,,,,true
+apartments,new apartment building (5+ units),8,2026-03,2026-05,0,,,,,true
+apartments,new apartment building (5+ units),8,2026-06,2026-08,0,,,,,true
+apartments,new apartment building (5+ units),8,2026-09,2026-11,1,,,,,true
+apartments,new apartment building (5+ units),9,2023-12,2024-02,0,,,,,true
+apartments,new apartment building (5+ units),9,2024-03,2024-05,4,,,,,true
+apartments,new apartment building (5+ units),9,2024-06,2024-08,1,,,,,true
+apartments,new apartment building (5+ units),9,2024-09,2024-11,3,,,,,true
+apartments,new apartment building (5+ units),9,2024-12,2025-02,0,,,,,true
+apartments,new apartment building (5+ units),9,2025-03,2025-05,0,,,,,true
+apartments,new apartment building (5+ units),9,2025-06,2025-08,3,,,,,true
+apartments,new apartment building (5+ units),9,2025-09,2025-11,0,,,,,true
+apartments,new apartment building (5+ units),9,2025-12,2026-02,0,,,,,true
+apartments,new apartment building (5+ units),9,2026-03,2026-05,2,,,,,true
+apartments,new apartment building (5+ units),9,2026-06,2026-08,1,,,,,true
+apartments,new apartment building (5+ units),9,2026-09,2026-11,1,,,,,true
+apartments,new apartment building (5+ units),10,2023-12,2024-02,1,,,,,true
+apartments,new apartment building (5+ units),10,2024-03,2024-05,1,,,,,true
+apartments,new apartment building (5+ units),10,2024-06,2024-08,1,,,,,true
+apartments,new apartment building (5+ units),10,2024-09,2024-11,2,,,,,true
+apartments,new apartment building (5+ units),10,2024-12,2025-02,0,,,,,true
+apartments,new apartment building (5+ units),10,2025-03,2025-05,0,,,,,true
+apartments,new apartment building (5+ units),10,2025-06,2025-08,2,,,,,true
+apartments,new apartment building (5+ units),10,2025-09,2025-11,0,,,,,true
+apartments,new apartment building (5+ units),10,2025-12,2026-02,0,,,,,true
+apartments,new apartment building (5+ units),10,2026-03,2026-05,0,,,,,true
+apartments,new apartment building (5+ units),10,2026-06,2026-08,1,,,,,true
+apartments,new apartment building (5+ units),10,2026-09,2026-11,0,,,,,true
+mixed,new mixed-use building,all,2023-12,2024-02,0,,,,,true
+mixed,new mixed-use building,all,2024-03,2024-05,0,,,,,true
+mixed,new mixed-use building,all,2024-06,2024-08,1,,,,,true
+mixed,new mixed-use building,all,2024-09,2024-11,0,,,,,true
+mixed,new mixed-use building,all,2024-12,2025-02,1,,,,,true
+mixed,new mixed-use building,all,2025-03,2025-05,0,,,,,true
+mixed,new mixed-use building,all,2025-06,2025-08,0,,,,,true
+mixed,new mixed-use building,all,2025-09,2025-11,1,,,,,true
+mixed,new mixed-use building,all,2025-12,2026-02,0,,,,,true
+mixed,new mixed-use building,all,2026-03,2026-05,2,,,,,true
+mixed,new mixed-use building,all,2026-06,2026-08,0,,,,,true
+mixed,new mixed-use building,all,2026-09,2026-11,2,,,,,true
+mixed,new mixed-use building,1,2023-12,2024-02,0,,,,,true
+mixed,new mixed-use building,1,2024-03,2024-05,0,,,,,true
+mixed,new mixed-use building,1,2024-06,2024-08,0,,,,,true
+mixed,new mixed-use building,1,2024-09,2024-11,0,,,,,true
+mixed,new mixed-use building,1,2024-12,2025-02,0,,,,,true
+mixed,new mixed-use building,1,2025-03,2025-05,0,,,,,true
+mixed,new mixed-use building,1,2025-06,2025-08,0,,,,,true
+mixed,new mixed-use building,1,2025-09,2025-11,1,,,,,true
+mixed,new mixed-use building,1,2025-12,2026-02,0,,,,,true
+mixed,new mixed-use building,1,2026-03,2026-05,0,,,,,true
+mixed,new mixed-use building,1,2026-06,2026-08,0,,,,,true
+mixed,new mixed-use building,1,2026-09,2026-11,0,,,,,true
+mixed,new mixed-use building,2,2023-12,2024-02,0,,,,,true
+mixed,new mixed-use building,2,2024-03,2024-05,0,,,,,true
+mixed,new mixed-use building,2,2024-06,2024-08,0,,,,,true
+mixed,new mixed-use building,2,2024-09,2024-11,0,,,,,true
+mixed,new mixed-use building,2,2024-12,2025-02,0,,,,,true
+mixed,new mixed-use building,2,2025-03,2025-05,0,,,,,true
+mixed,new mixed-use building,2,2025-06,2025-08,0,,,,,true
+mixed,new mixed-use building,2,2025-09,2025-11,0,,,,,true
+mixed,new mixed-use building,2,2025-12,2026-02,0,,,,,true
+mixed,new mixed-use building,2,2026-03,2026-05,0,,,,,true
+mixed,new mixed-use building,2,2026-06,2026-08,0,,,,,true
+mixed,new mixed-use building,2,2026-09,2026-11,0,,,,,true
+mixed,new mixed-use building,3,2023-12,2024-02,0,,,,,true
+mixed,new mixed-use building,3,2024-03,2024-05,0,,,,,true
+mixed,new mixed-use building,3,2024-06,2024-08,0,,,,,true
+mixed,new mixed-use building,3,2024-09,2024-11,0,,,,,true
+mixed,new mixed-use building,3,2024-12,2025-02,0,,,,,true
+mixed,new mixed-use building,3,2025-03,2025-05,0,,,,,true
+mixed,new mixed-use building,3,2025-06,2025-08,0,,,,,true
+mixed,new mixed-use building,3,2025-09,2025-11,0,,,,,true
+mixed,new mixed-use building,3,2025-12,2026-02,0,,,,,true
+mixed,new mixed-use building,3,2026-03,2026-05,1,,,,,true
+mixed,new mixed-use building,3,2026-06,2026-08,0,,,,,true
+mixed,new mixed-use building,3,2026-09,2026-11,2,,,,,true
+mixed,new mixed-use building,4,2023-12,2024-02,0,,,,,true
+mixed,new mixed-use building,4,2024-03,2024-05,0,,,,,true
+mixed,new mixed-use building,4,2024-06,2024-08,0,,,,,true
+mixed,new mixed-use building,4,2024-09,2024-11,0,,,,,true
+mixed,new mixed-use building,4,2024-12,2025-02,0,,,,,true
+mixed,new mixed-use building,4,2025-03,2025-05,0,,,,,true
+mixed,new mixed-use building,4,2025-06,2025-08,0,,,,,true
+mixed,new mixed-use building,4,2025-09,2025-11,0,,,,,true
+mixed,new mixed-use building,4,2025-12,2026-02,0,,,,,true
+mixed,new mixed-use building,4,2026-03,2026-05,0,,,,,true
+mixed,new mixed-use building,4,2026-06,2026-08,0,,,,,true
+mixed,new mixed-use building,4,2026-09,2026-11,0,,,,,true
+mixed,new mixed-use building,5,2023-12,2024-02,0,,,,,true
+mixed,new mixed-use building,5,2024-03,2024-05,0,,,,,true
+mixed,new mixed-use building,5,2024-06,2024-08,0,,,,,true
+mixed,new mixed-use building,5,2024-09,2024-11,0,,,,,true
+mixed,new mixed-use building,5,2024-12,2025-02,0,,,,,true
+mixed,new mixed-use building,5,2025-03,2025-05,0,,,,,true
+mixed,new mixed-use building,5,2025-06,2025-08,0,,,,,true
+mixed,new mixed-use building,5,2025-09,2025-11,0,,,,,true
+mixed,new mixed-use building,5,2025-12,2026-02,0,,,,,true
+mixed,new mixed-use building,5,2026-03,2026-05,0,,,,,true
+mixed,new mixed-use building,5,2026-06,2026-08,0,,,,,true
+mixed,new mixed-use building,5,2026-09,2026-11,0,,,,,true
+mixed,new mixed-use building,6,2023-12,2024-02,0,,,,,true
+mixed,new mixed-use building,6,2024-03,2024-05,0,,,,,true
+mixed,new mixed-use building,6,2024-06,2024-08,0,,,,,true
+mixed,new mixed-use building,6,2024-09,2024-11,0,,,,,true
+mixed,new mixed-use building,6,2024-12,2025-02,0,,,,,true
+mixed,new mixed-use building,6,2025-03,2025-05,0,,,,,true
+mixed,new mixed-use building,6,2025-06,2025-08,0,,,,,true
+mixed,new mixed-use building,6,2025-09,2025-11,0,,,,,true
+mixed,new mixed-use building,6,2025-12,2026-02,0,,,,,true
+mixed,new mixed-use building,6,2026-03,2026-05,0,,,,,true
+mixed,new mixed-use building,6,2026-06,2026-08,0,,,,,true
+mixed,new mixed-use building,6,2026-09,2026-11,0,,,,,true
+mixed,new mixed-use building,7,2023-12,2024-02,0,,,,,true
+mixed,new mixed-use building,7,2024-03,2024-05,0,,,,,true
+mixed,new mixed-use building,7,2024-06,2024-08,0,,,,,true
+mixed,new mixed-use building,7,2024-09,2024-11,0,,,,,true
+mixed,new mixed-use building,7,2024-12,2025-02,1,,,,,true
+mixed,new mixed-use building,7,2025-03,2025-05,0,,,,,true
+mixed,new mixed-use building,7,2025-06,2025-08,0,,,,,true
+mixed,new mixed-use building,7,2025-09,2025-11,0,,,,,true
+mixed,new mixed-use building,7,2025-12,2026-02,0,,,,,true
+mixed,new mixed-use building,7,2026-03,2026-05,0,,,,,true
+mixed,new mixed-use building,7,2026-06,2026-08,0,,,,,true
+mixed,new mixed-use building,7,2026-09,2026-11,0,,,,,true
+mixed,new mixed-use building,8,2023-12,2024-02,0,,,,,true
+mixed,new mixed-use building,8,2024-03,2024-05,0,,,,,true
+mixed,new mixed-use building,8,2024-06,2024-08,1,,,,,true
+mixed,new mixed-use building,8,2024-09,2024-11,0,,,,,true
+mixed,new mixed-use building,8,2024-12,2025-02,0,,,,,true
+mixed,new mixed-use building,8,2025-03,2025-05,0,,,,,true
+mixed,new mixed-use building,8,2025-06,2025-08,0,,,,,true
+mixed,new mixed-use building,8,2025-09,2025-11,0,,,,,true
+mixed,new mixed-use building,8,2025-12,2026-02,0,,,,,true
+mixed,new mixed-use building,8,2026-03,2026-05,0,,,,,true
+mixed,new mixed-use building,8,2026-06,2026-08,0,,,,,true
+mixed,new mixed-use building,8,2026-09,2026-11,0,,,,,true
+mixed,new mixed-use building,9,2023-12,2024-02,0,,,,,true
+mixed,new mixed-use building,9,2024-03,2024-05,0,,,,,true
+mixed,new mixed-use building,9,2024-06,2024-08,0,,,,,true
+mixed,new mixed-use building,9,2024-09,2024-11,0,,,,,true
+mixed,new mixed-use building,9,2024-12,2025-02,0,,,,,true
+mixed,new mixed-use building,9,2025-03,2025-05,0,,,,,true
+mixed,new mixed-use building,9,2025-06,2025-08,0,,,,,true
+mixed,new mixed-use building,9,2025-09,2025-11,0,,,,,true
+mixed,new mixed-use building,9,2025-12,2026-02,0,,,,,true
+mixed,new mixed-use building,9,2026-03,2026-05,1,,,,,true
+mixed,new mixed-use building,9,2026-06,2026-08,0,,,,,true
+mixed,new mixed-use building,9,2026-09,2026-11,0,,,,,true
+mixed,new mixed-use building,10,2023-12,2024-02,0,,,,,true
+mixed,new mixed-use building,10,2024-03,2024-05,0,,,,,true
+mixed,new mixed-use building,10,2024-06,2024-08,0,,,,,true
+mixed,new mixed-use building,10,2024-09,2024-11,0,,,,,true
+mixed,new mixed-use building,10,2024-12,2025-02,0,,,,,true
+mixed,new mixed-use building,10,2025-03,2025-05,0,,,,,true
+mixed,new mixed-use building,10,2025-06,2025-08,0,,,,,true
+mixed,new mixed-use building,10,2025-09,2025-11,0,,,,,true
+mixed,new mixed-use building,10,2025-12,2026-02,0,,,,,true
+mixed,new mixed-use building,10,2026-03,2026-05,0,,,,,true
+mixed,new mixed-use building,10,2026-06,2026-08,0,,,,,true
+mixed,new mixed-use building,10,2026-09,2026-11,0,,,,,true
+commercial,new commercial building,all,2023-12,2024-02,34,274,116,382,0.0,false
+commercial,new commercial building,all,2024-03,2024-05,37,110,89,344,0.027,false
+commercial,new commercial building,all,2024-06,2024-08,31,208,152,497,0.0,false
+commercial,new commercial building,all,2024-09,2024-11,37,203,112,390,0.0,false
+commercial,new commercial building,all,2024-12,2025-02,25,172,119,447,0.0,false
+commercial,new commercial building,all,2025-03,2025-05,31,191,86,357,0.0,false
+commercial,new commercial building,all,2025-06,2025-08,21,148,84,589,0.0,false
+commercial,new commercial building,all,2025-09,2025-11,19,196,130,415,0.0,false
+commercial,new commercial building,all,2025-12,2026-02,26,218,124,384,0.0,false
+commercial,new commercial building,all,2026-03,2026-05,29,163,91,294,0.0,false
+commercial,new commercial building,all,2026-06,2026-08,25,225,87,406,0.0,false
+commercial,new commercial building,all,2026-09,2026-11,38,304,146,849,0.0,false
+commercial,new commercial building,1,2023-12,2024-02,14,360,108,385,0.0,false
+commercial,new commercial building,1,2024-03,2024-05,5,,,,,true
+commercial,new commercial building,1,2024-06,2024-08,9,,,,,true
+commercial,new commercial building,1,2024-09,2024-11,16,171,100,226,0.0,false
+commercial,new commercial building,1,2024-12,2025-02,4,,,,,true
+commercial,new commercial building,1,2025-03,2025-05,8,,,,,true
+commercial,new commercial building,1,2025-06,2025-08,3,,,,,true
+commercial,new commercial building,1,2025-09,2025-11,5,,,,,true
+commercial,new commercial building,1,2025-12,2026-02,5,,,,,true
+commercial,new commercial building,1,2026-03,2026-05,7,,,,,true
+commercial,new commercial building,1,2026-06,2026-08,7,,,,,true
+commercial,new commercial building,1,2026-09,2026-11,9,,,,,true
+commercial,new commercial building,2,2023-12,2024-02,4,,,,,true
+commercial,new commercial building,2,2024-03,2024-05,9,,,,,true
+commercial,new commercial building,2,2024-06,2024-08,6,,,,,true
+commercial,new commercial building,2,2024-09,2024-11,5,,,,,true
+commercial,new commercial building,2,2024-12,2025-02,7,,,,,true
+commercial,new commercial building,2,2025-03,2025-05,10,266,207,360,0.0,false
+commercial,new commercial building,2,2025-06,2025-08,5,,,,,true
+commercial,new commercial building,2,2025-09,2025-11,2,,,,,true
+commercial,new commercial building,2,2025-12,2026-02,9,,,,,true
+commercial,new commercial building,2,2026-03,2026-05,8,,,,,true
+commercial,new commercial building,2,2026-06,2026-08,4,,,,,true
+commercial,new commercial building,2,2026-09,2026-11,8,,,,,true
+commercial,new commercial building,3,2023-12,2024-02,3,,,,,true
+commercial,new commercial building,3,2024-03,2024-05,3,,,,,true
+commercial,new commercial building,3,2024-06,2024-08,2,,,,,true
+commercial,new commercial building,3,2024-09,2024-11,4,,,,,true
+commercial,new commercial building,3,2024-12,2025-02,2,,,,,true
+commercial,new commercial building,3,2025-03,2025-05,6,,,,,true
+commercial,new commercial building,3,2025-06,2025-08,3,,,,,true
+commercial,new commercial building,3,2025-09,2025-11,4,,,,,true
+commercial,new commercial building,3,2025-12,2026-02,2,,,,,true
+commercial,new commercial building,3,2026-03,2026-05,1,,,,,true
+commercial,new commercial building,3,2026-06,2026-08,3,,,,,true
+commercial,new commercial building,3,2026-09,2026-11,3,,,,,true
+commercial,new commercial building,4,2023-12,2024-02,2,,,,,true
+commercial,new commercial building,4,2024-03,2024-05,10,90,81,101,0.0,false
+commercial,new commercial building,4,2024-06,2024-08,6,,,,,true
+commercial,new commercial building,4,2024-09,2024-11,2,,,,,true
+commercial,new commercial building,4,2024-12,2025-02,2,,,,,true
+commercial,new commercial building,4,2025-03,2025-05,1,,,,,true
+commercial,new commercial building,4,2025-06,2025-08,1,,,,,true
+commercial,new commercial building,4,2025-09,2025-11,1,,,,,true
+commercial,new commercial building,4,2025-12,2026-02,1,,,,,true
+commercial,new commercial building,4,2026-03,2026-05,3,,,,,true
+commercial,new commercial building,4,2026-06,2026-08,2,,,,,true
+commercial,new commercial building,4,2026-09,2026-11,1,,,,,true
+commercial,new commercial building,5,2023-12,2024-02,1,,,,,true
+commercial,new commercial building,5,2024-03,2024-05,2,,,,,true
+commercial,new commercial building,5,2024-06,2024-08,2,,,,,true
+commercial,new commercial building,5,2024-09,2024-11,2,,,,,true
+commercial,new commercial building,5,2024-12,2025-02,1,,,,,true
+commercial,new commercial building,5,2025-03,2025-05,2,,,,,true
+commercial,new commercial building,5,2025-06,2025-08,0,,,,,true
+commercial,new commercial building,5,2025-09,2025-11,1,,,,,true
+commercial,new commercial building,5,2025-12,2026-02,2,,,,,true
+commercial,new commercial building,5,2026-03,2026-05,0,,,,,true
+commercial,new commercial building,5,2026-06,2026-08,5,,,,,true
+commercial,new commercial building,5,2026-09,2026-11,1,,,,,true
+commercial,new commercial building,6,2023-12,2024-02,1,,,,,true
+commercial,new commercial building,6,2024-03,2024-05,1,,,,,true
+commercial,new commercial building,6,2024-06,2024-08,0,,,,,true
+commercial,new commercial building,6,2024-09,2024-11,0,,,,,true
+commercial,new commercial building,6,2024-12,2025-02,1,,,,,true
+commercial,new commercial building,6,2025-03,2025-05,0,,,,,true
+commercial,new commercial building,6,2025-06,2025-08,0,,,,,true
+commercial,new commercial building,6,2025-09,2025-11,0,,,,,true
+commercial,new commercial building,6,2025-12,2026-02,2,,,,,true
+commercial,new commercial building,6,2026-03,2026-05,2,,,,,true
+commercial,new commercial building,6,2026-06,2026-08,0,,,,,true
+commercial,new commercial building,6,2026-09,2026-11,1,,,,,true
+commercial,new commercial building,7,2023-12,2024-02,2,,,,,true
+commercial,new commercial building,7,2024-03,2024-05,4,,,,,true
+commercial,new commercial building,7,2024-06,2024-08,1,,,,,true
+commercial,new commercial building,7,2024-09,2024-11,3,,,,,true
+commercial,new commercial building,7,2024-12,2025-02,6,,,,,true
+commercial,new commercial building,7,2025-03,2025-05,0,,,,,true
+commercial,new commercial building,7,2025-06,2025-08,4,,,,,true
+commercial,new commercial building,7,2025-09,2025-11,4,,,,,true
+commercial,new commercial building,7,2025-12,2026-02,3,,,,,true
+commercial,new commercial building,7,2026-03,2026-05,3,,,,,true
+commercial,new commercial building,7,2026-06,2026-08,0,,,,,true
+commercial,new commercial building,7,2026-09,2026-11,8,,,,,true
+commercial,new commercial building,8,2023-12,2024-02,2,,,,,true
+commercial,new commercial building,8,2024-03,2024-05,1,,,,,true
+commercial,new commercial building,8,2024-06,2024-08,3,,,,,true
+commercial,new commercial building,8,2024-09,2024-11,2,,,,,true
+commercial,new commercial building,8,2024-12,2025-02,1,,,,,true
+commercial,new commercial building,8,2025-03,2025-05,2,,,,,true
+commercial,new commercial building,8,2025-06,2025-08,1,,,,,true
+commercial,new commercial building,8,2025-09,2025-11,0,,,,,true
+commercial,new commercial building,8,2025-12,2026-02,1,,,,,true
+commercial,new commercial building,8,2026-03,2026-05,2,,,,,true
+commercial,new commercial building,8,2026-06,2026-08,1,,,,,true
+commercial,new commercial building,8,2026-09,2026-11,1,,,,,true
+commercial,new commercial building,9,2023-12,2024-02,2,,,,,true
+commercial,new commercial building,9,2024-03,2024-05,0,,,,,true
+commercial,new commercial building,9,2024-06,2024-08,1,,,,,true
+commercial,new commercial building,9,2024-09,2024-11,1,,,,,true
+commercial,new commercial building,9,2024-12,2025-02,1,,,,,true
+commercial,new commercial building,9,2025-03,2025-05,1,,,,,true
+commercial,new commercial building,9,2025-06,2025-08,1,,,,,true
+commercial,new commercial building,9,2025-09,2025-11,1,,,,,true
+commercial,new commercial building,9,2025-12,2026-02,1,,,,,true
+commercial,new commercial building,9,2026-03,2026-05,0,,,,,true
+commercial,new commercial building,9,2026-06,2026-08,3,,,,,true
+commercial,new commercial building,9,2026-09,2026-11,2,,,,,true
+commercial,new commercial building,10,2023-12,2024-02,2,,,,,true
+commercial,new commercial building,10,2024-03,2024-05,2,,,,,true
+commercial,new commercial building,10,2024-06,2024-08,0,,,,,true
+commercial,new commercial building,10,2024-09,2024-11,2,,,,,true
+commercial,new commercial building,10,2024-12,2025-02,0,,,,,true
+commercial,new commercial building,10,2025-03,2025-05,1,,,,,true
+commercial,new commercial building,10,2025-06,2025-08,3,,,,,true
+commercial,new commercial building,10,2025-09,2025-11,1,,,,,true
+commercial,new commercial building,10,2025-12,2026-02,0,,,,,true
+commercial,new commercial building,10,2026-03,2026-05,3,,,,,true
+commercial,new commercial building,10,2026-06,2026-08,0,,,,,true
+commercial,new commercial building,10,2026-09,2026-11,4,,,,,true
+addition,addition to a house,all,2023-12,2024-02,273,77,41,142,0.0,false
+addition,addition to a house,all,2024-03,2024-05,309,75,35,155,0.0,false
+addition,addition to a house,all,2024-06,2024-08,313,65,40,127,0.0,false
+addition,addition to a house,all,2024-09,2024-11,243,80,42,148,0.0,false
+addition,addition to a house,all,2024-12,2025-02,277,78,43,162,0.0,false
+addition,addition to a house,all,2025-03,2025-05,280,71,39,149,0.0,false
+addition,addition to a house,all,2025-06,2025-08,322,72,39,133,0.0,false
+addition,addition to a house,all,2025-09,2025-11,239,83,47,170,0.0,false
+addition,addition to a house,all,2025-12,2026-02,233,81,49,143,0.0,false
+addition,addition to a house,all,2026-03,2026-05,302,59,34,113,0.0,false
+addition,addition to a house,all,2026-06,2026-08,289,62,34,127,0.0,false
+addition,addition to a house,all,2026-09,2026-11,286,60,32,102,0.0,false
+addition,addition to a house,1,2023-12,2024-02,27,72,30,170,0.0,false
+addition,addition to a house,1,2024-03,2024-05,20,108,50,196,0.0,false
+addition,addition to a house,1,2024-06,2024-08,18,58,40,82,0.0,false
+addition,addition to a house,1,2024-09,2024-11,19,72,54,94,0.0,false
+addition,addition to a house,1,2024-12,2025-02,25,57,43,96,0.0,false
+addition,addition to a house,1,2025-03,2025-05,26,79,39,158,0.0,false
+addition,addition to a house,1,2025-06,2025-08,23,119,58,308,0.0,false
+addition,addition to a house,1,2025-09,2025-11,12,70,53,132,0.0,false
+addition,addition to a house,1,2025-12,2026-02,18,71,38,130,0.0,false
+addition,addition to a house,1,2026-03,2026-05,24,54,31,134,0.0,false
+addition,addition to a house,1,2026-06,2026-08,21,79,53,134,0.0,false
+addition,addition to a house,1,2026-09,2026-11,23,41,28,102,0.0,false
+addition,addition to a house,2,2023-12,2024-02,6,,,,,true
+addition,addition to a house,2,2024-03,2024-05,7,,,,,true
+addition,addition to a house,2,2024-06,2024-08,8,,,,,true
+addition,addition to a house,2,2024-09,2024-11,9,,,,,true
+addition,addition to a house,2,2024-12,2025-02,12,101,62,309,0.0,false
+addition,addition to a house,2,2025-03,2025-05,12,86,62,333,0.0,false
+addition,addition to a house,2,2025-06,2025-08,13,71,36,205,0.0,false
+addition,addition to a house,2,2025-09,2025-11,12,80,59,174,0.0,false
+addition,addition to a house,2,2025-12,2026-02,8,,,,,true
+addition,addition to a house,2,2026-03,2026-05,9,,,,,true
+addition,addition to a house,2,2026-06,2026-08,10,103,56,179,0.0,false
+addition,addition to a house,2,2026-09,2026-11,9,,,,,true
+addition,addition to a house,3,2023-12,2024-02,16,67,30,150,0.0,false
+addition,addition to a house,3,2024-03,2024-05,16,104,61,150,0.0,false
+addition,addition to a house,3,2024-06,2024-08,25,63,45,85,0.0,false
+addition,addition to a house,3,2024-09,2024-11,18,74,46,125,0.0,false
+addition,addition to a house,3,2024-12,2025-02,17,63,38,139,0.0,false
+addition,addition to a house,3,2025-03,2025-05,18,72,52,102,0.0,false
+addition,addition to a house,3,2025-06,2025-08,22,114,92,356,0.0,false
+addition,addition to a house,3,2025-09,2025-11,13,110,81,188,0.0,false
+addition,addition to a house,3,2025-12,2026-02,20,78,65,189,0.0,false
+addition,addition to a house,3,2026-03,2026-05,11,125,65,199,0.0,false
+addition,addition to a house,3,2026-06,2026-08,13,63,33,74,0.0,false
+addition,addition to a house,3,2026-09,2026-11,18,46,28,66,0.0,false
+addition,addition to a house,4,2023-12,2024-02,22,40,21,193,0.0,false
+addition,addition to a house,4,2024-03,2024-05,21,50,33,94,0.0,false
+addition,addition to a house,4,2024-06,2024-08,24,59,50,130,0.0,false
+addition,addition to a house,4,2024-09,2024-11,15,65,37,158,0.0,false
+addition,addition to a house,4,2024-12,2025-02,14,68,57,437,0.0,false
+addition,addition to a house,4,2025-03,2025-05,18,51,31,84,0.0,false
+addition,addition to a house,4,2025-06,2025-08,28,78,58,113,0.0,false
+addition,addition to a house,4,2025-09,2025-11,27,64,40,140,0.0,false
+addition,addition to a house,4,2025-12,2026-02,13,64,28,135,0.0,false
+addition,addition to a house,4,2026-03,2026-05,18,48,35,68,0.0,false
+addition,addition to a house,4,2026-06,2026-08,15,62,30,112,0.0,false
+addition,addition to a house,4,2026-09,2026-11,15,64,48,78,0.0,false
+addition,addition to a house,5,2023-12,2024-02,19,94,58,153,0.0,false
+addition,addition to a house,5,2024-03,2024-05,20,95,30,172,0.0,false
+addition,addition to a house,5,2024-06,2024-08,27,66,48,196,0.0,false
+addition,addition to a house,5,2024-09,2024-11,29,74,42,208,0.0,false
+addition,addition to a house,5,2024-12,2025-02,33,114,70,195,0.0,false
+addition,addition to a house,5,2025-03,2025-05,24,51,35,104,0.0,false
+addition,addition to a house,5,2025-06,2025-08,25,49,30,55,0.0,false
+addition,addition to a house,5,2025-09,2025-11,24,76,50,214,0.0,false
+addition,addition to a house,5,2025-12,2026-02,22,73,52,99,0.0,false
+addition,addition to a house,5,2026-03,2026-05,31,65,32,130,0.0,false
+addition,addition to a house,5,2026-06,2026-08,34,56,33,101,0.0,false
+addition,addition to a house,5,2026-09,2026-11,31,77,33,122,0.0,false
+addition,addition to a house,6,2023-12,2024-02,12,50,35,90,0.0,false
+addition,addition to a house,6,2024-03,2024-05,22,55,25,122,0.0,false
+addition,addition to a house,6,2024-06,2024-08,20,60,47,76,0.0,false
+addition,addition to a house,6,2024-09,2024-11,17,70,42,121,0.0,false
+addition,addition to a house,6,2024-12,2025-02,26,67,33,153,0.0,false
+addition,addition to a house,6,2025-03,2025-05,19,49,30,96,0.0,false
+addition,addition to a house,6,2025-06,2025-08,25,69,49,112,0.0,false
+addition,addition to a house,6,2025-09,2025-11,23,70,41,186,0.0,false
+addition,addition to a house,6,2025-12,2026-02,19,81,48,84,0.0,false
+addition,addition to a house,6,2026-03,2026-05,22,50,30,99,0.0,false
+addition,addition to a house,6,2026-06,2026-08,23,77,55,154,0.0,false
+addition,addition to a house,6,2026-09,2026-11,23,38,22,90,0.0,false
+addition,addition to a house,7,2023-12,2024-02,41,66,36,100,0.0,false
+addition,addition to a house,7,2024-03,2024-05,37,96,33,272,0.0,false
+addition,addition to a house,7,2024-06,2024-08,39,62,36,100,0.0,false
+addition,addition to a house,7,2024-09,2024-11,23,94,30,148,0.0,false
+addition,addition to a house,7,2024-12,2025-02,32,67,37,87,0.0,false
+addition,addition to a house,7,2025-03,2025-05,34,76,40,158,0.0,false
+addition,addition to a house,7,2025-06,2025-08,35,85,36,117,0.0,false
+addition,addition to a house,7,2025-09,2025-11,23,58,36,88,0.0,false
+addition,addition to a house,7,2025-12,2026-02,19,92,46,156,0.0,false
+addition,addition to a house,7,2026-03,2026-05,39,58,38,108,0.0,false
+addition,addition to a house,7,2026-06,2026-08,31,75,52,117,0.0,false
+addition,addition to a house,7,2026-09,2026-11,36,51,38,106,0.0,false
+addition,addition to a house,8,2023-12,2024-02,27,66,56,88,0.0,false
+addition,addition to a house,8,2024-03,2024-05,40,76,41,180,0.0,false
+addition,addition to a house,8,2024-06,2024-08,42,74,35,128,0.0,false
+addition,addition to a house,8,2024-09,2024-11,30,85,40,123,0.0,false
+addition,addition to a house,8,2024-12,2025-02,30,106,56,155,0.0,false
+addition,addition to a house,8,2025-03,2025-05,30,70,49,117,0.0,false
+addition,addition to a house,8,2025-06,2025-08,37,72,31,123,0.0,false
+addition,addition to a house,8,2025-09,2025-11,18,87,39,144,0.0,false
+addition,addition to a house,8,2025-12,2026-02,24,78,61,118,0.0,false
+addition,addition to a house,8,2026-03,2026-05,37,59,36,78,0.0,false
+addition,addition to a house,8,2026-06,2026-08,34,57,32,158,0.0,false
+addition,addition to a house,8,2026-09,2026-11,37,48,27,71,0.0,false
+addition,addition to a house,9,2023-12,2024-02,25,125,105,212,0.0,false
+addition,addition to a house,9,2024-03,2024-05,28,104,48,272,0.0,false
+addition,addition to a house,9,2024-06,2024-08,34,64,43,98,0.0,false
+addition,addition to a house,9,2024-09,2024-11,24,74,46,206,0.0,false
+addition,addition to a house,9,2024-12,2025-02,29,75,53,118,0.0,false
+addition,addition to a house,9,2025-03,2025-05,34,110,45,243,0.0,false
+addition,addition to a house,9,2025-06,2025-08,43,63,43,112,0.0,false
+addition,addition to a house,9,2025-09,2025-11,27,92,47,200,0.0,false
+addition,addition to a house,9,2025-12,2026-02,28,110,71,231,0.0,false
+addition,addition to a house,9,2026-03,2026-05,31,84,41,142,0.0,false
+addition,addition to a house,9,2026-06,2026-08,25,56,33,83,0.0,false
+addition,addition to a house,9,2026-09,2026-11,25,113,54,197,0.0,false
+addition,addition to a house,10,2023-12,2024-02,78,73,42,130,0.0,false
+addition,addition to a house,10,2024-03,2024-05,97,63,27,133,0.0,false
+addition,addition to a house,10,2024-06,2024-08,76,70,36,169,0.0,false
+addition,addition to a house,10,2024-09,2024-11,59,101,52,164,0.0,false
+addition,addition to a house,10,2024-12,2025-02,59,93,40,168,0.0,false
+addition,addition to a house,10,2025-03,2025-05,65,75,39,175,0.0,false
+addition,addition to a house,10,2025-06,2025-08,71,60,36,152,0.0,false
+addition,addition to a house,10,2025-09,2025-11,59,92,54,194,0.0,false
+addition,addition to a house,10,2025-12,2026-02,62,81,36,146,0.0,false
+addition,addition to a house,10,2026-03,2026-05,80,58,29,104,0.0,false
+addition,addition to a house,10,2026-06,2026-08,83,53,32,122,0.0,false
+addition,addition to a house,10,2026-09,2026-11,68,72,35,102,0.0,false
+remodel,house remodel or repair (no addition),all,2023-12,2024-02,544,2,0,8,0.347,false
+remodel,house remodel or repair (no addition),all,2024-03,2024-05,613,1,0,6,0.321,false
+remodel,house remodel or repair (no addition),all,2024-06,2024-08,538,2,0,9,0.309,false
+remodel,house remodel or repair (no addition),all,2024-09,2024-11,491,3,0,11,0.295,false
+remodel,house remodel or repair (no addition),all,2024-12,2025-02,534,3,0,21,0.27,false
+remodel,house remodel or repair (no addition),all,2025-03,2025-05,665,3,1,14,0.241,false
+remodel,house remodel or repair (no addition),all,2025-06,2025-08,531,3,0,12,0.26,false
+remodel,house remodel or repair (no addition),all,2025-09,2025-11,688,3,0,11,0.273,false
+remodel,house remodel or repair (no addition),all,2025-12,2026-02,610,3,0,11,0.254,false
+remodel,house remodel or repair (no addition),all,2026-03,2026-05,730,3,1,7,0.248,false
+remodel,house remodel or repair (no addition),all,2026-06,2026-08,697,3,0,9,0.258,false
+remodel,house remodel or repair (no addition),all,2026-09,2026-11,683,3,0,8,0.268,false
+remodel,house remodel or repair (no addition),1,2023-12,2024-02,68,2,0,7,0.353,false
+remodel,house remodel or repair (no addition),1,2024-03,2024-05,88,1,0,5,0.409,false
+remodel,house remodel or repair (no addition),1,2024-06,2024-08,79,1,0,6,0.278,false
+remodel,house remodel or repair (no addition),1,2024-09,2024-11,77,3,0,9,0.286,false
+remodel,house remodel or repair (no addition),1,2024-12,2025-02,99,2,0,8,0.354,false
+remodel,house remodel or repair (no addition),1,2025-03,2025-05,96,1,0,8,0.323,false
+remodel,house remodel or repair (no addition),1,2025-06,2025-08,102,2,0,7,0.284,false
+remodel,house remodel or repair (no addition),1,2025-09,2025-11,111,3,0,8,0.288,false
+remodel,house remodel or repair (no addition),1,2025-12,2026-02,105,3,1,6,0.248,false
+remodel,house remodel or repair (no addition),1,2026-03,2026-05,114,2,0,6,0.281,false
+remodel,house remodel or repair (no addition),1,2026-06,2026-08,101,2,0,6,0.327,false
+remodel,house remodel or repair (no addition),1,2026-09,2026-11,108,1,0,5,0.287,false
+remodel,house remodel or repair (no addition),2,2023-12,2024-02,55,2,0,10,0.364,false
+remodel,house remodel or repair (no addition),2,2024-03,2024-05,65,1,0,4,0.369,false
+remodel,house remodel or repair (no addition),2,2024-06,2024-08,57,2,0,7,0.281,false
+remodel,house remodel or repair (no addition),2,2024-09,2024-11,44,2,0,7,0.386,false
+remodel,house remodel or repair (no addition),2,2024-12,2025-02,59,1,0,7,0.288,false
+remodel,house remodel or repair (no addition),2,2025-03,2025-05,84,2,0,7,0.345,false
+remodel,house remodel or repair (no addition),2,2025-06,2025-08,57,3,1,7,0.246,false
+remodel,house remodel or repair (no addition),2,2025-09,2025-11,81,2,0,7,0.358,false
+remodel,house remodel or repair (no addition),2,2025-12,2026-02,74,2,0,8,0.27,false
+remodel,house remodel or repair (no addition),2,2026-03,2026-05,96,2,0,6,0.333,false
+remodel,house remodel or repair (no addition),2,2026-06,2026-08,81,1,0,6,0.296,false
+remodel,house remodel or repair (no addition),2,2026-09,2026-11,87,2,0,6,0.333,false
+remodel,house remodel or repair (no addition),3,2023-12,2024-02,27,1,0,3,0.444,false
+remodel,house remodel or repair (no addition),3,2024-03,2024-05,37,3,1,12,0.243,false
+remodel,house remodel or repair (no addition),3,2024-06,2024-08,31,2,0,9,0.355,false
+remodel,house remodel or repair (no addition),3,2024-09,2024-11,27,4,0,10,0.259,false
+remodel,house remodel or repair (no addition),3,2024-12,2025-02,29,3,1,9,0.241,false
+remodel,house remodel or repair (no addition),3,2025-03,2025-05,44,4,1,8,0.182,false
+remodel,house remodel or repair (no addition),3,2025-06,2025-08,39,6,1,12,0.179,false
+remodel,house remodel or repair (no addition),3,2025-09,2025-11,41,6,0,9,0.268,false
+remodel,house remodel or repair (no addition),3,2025-12,2026-02,34,4,1,11,0.206,false
+remodel,house remodel or repair (no addition),3,2026-03,2026-05,52,4,1,9,0.231,false
+remodel,house remodel or repair (no addition),3,2026-06,2026-08,40,6,1,9,0.2,false
+remodel,house remodel or repair (no addition),3,2026-09,2026-11,52,3,1,6,0.192,false
+remodel,house remodel or repair (no addition),4,2023-12,2024-02,49,2,0,8,0.388,false
+remodel,house remodel or repair (no addition),4,2024-03,2024-05,57,3,0,10,0.298,false
+remodel,house remodel or repair (no addition),4,2024-06,2024-08,28,0,0,4,0.5,false
+remodel,house remodel or repair (no addition),4,2024-09,2024-11,22,1,0,7,0.409,false
+remodel,house remodel or repair (no addition),4,2024-12,2025-02,30,2,0,6,0.4,false
+remodel,house remodel or repair (no addition),4,2025-03,2025-05,53,6,1,20,0.208,false
+remodel,house remodel or repair (no addition),4,2025-06,2025-08,22,5,1,15,0.227,false
+remodel,house remodel or repair (no addition),4,2025-09,2025-11,46,8,2,14,0.13,false
+remodel,house remodel or repair (no addition),4,2025-12,2026-02,22,4,0,12,0.364,false
+remodel,house remodel or repair (no addition),4,2026-03,2026-05,52,2,1,7,0.231,false
+remodel,house remodel or repair (no addition),4,2026-06,2026-08,50,4,1,8,0.24,false
+remodel,house remodel or repair (no addition),4,2026-09,2026-11,35,3,1,6,0.2,false
+remodel,house remodel or repair (no addition),5,2023-12,2024-02,73,2,0,6,0.329,false
+remodel,house remodel or repair (no addition),5,2024-03,2024-05,84,2,0,5,0.321,false
+remodel,house remodel or repair (no addition),5,2024-06,2024-08,73,2,0,8,0.315,false
+remodel,house remodel or repair (no addition),5,2024-09,2024-11,63,3,0,10,0.254,false
+remodel,house remodel or repair (no addition),5,2024-12,2025-02,76,2,0,9,0.289,false
+remodel,house remodel or repair (no addition),5,2025-03,2025-05,64,3,1,9,0.219,false
+remodel,house remodel or repair (no addition),5,2025-06,2025-08,64,2,0,14,0.375,false
+remodel,house remodel or repair (no addition),5,2025-09,2025-11,88,2,0,7,0.284,false
+remodel,house remodel or repair (no addition),5,2025-12,2026-02,82,5,0,14,0.256,false
+remodel,house remodel or repair (no addition),5,2026-03,2026-05,114,2,1,8,0.228,false
+remodel,house remodel or repair (no addition),5,2026-06,2026-08,106,5,0,11,0.255,false
+remodel,house remodel or repair (no addition),5,2026-09,2026-11,83,3,0,11,0.253,false
+remodel,house remodel or repair (no addition),6,2023-12,2024-02,42,2,0,8,0.381,false
+remodel,house remodel or repair (no addition),6,2024-03,2024-05,40,2,1,6,0.175,false
+remodel,house remodel or repair (no addition),6,2024-06,2024-08,48,1,0,6,0.312,false
+remodel,house remodel or repair (no addition),6,2024-09,2024-11,38,3,0,17,0.263,false
+remodel,house remodel or repair (no addition),6,2024-12,2025-02,32,8,0,36,0.312,false
+remodel,house remodel or repair (no addition),6,2025-03,2025-05,48,4,0,28,0.312,false
+remodel,house remodel or repair (no addition),6,2025-06,2025-08,35,4,0,14,0.257,false
+remodel,house remodel or repair (no addition),6,2025-09,2025-11,43,3,1,12,0.186,false
+remodel,house remodel or repair (no addition),6,2025-12,2026-02,46,2,1,14,0.196,false
+remodel,house remodel or repair (no addition),6,2026-03,2026-05,47,2,1,7,0.191,false
+remodel,house remodel or repair (no addition),6,2026-06,2026-08,54,4,1,8,0.185,false
+remodel,house remodel or repair (no addition),6,2026-09,2026-11,48,2,0,10,0.292,false
+remodel,house remodel or repair (no addition),7,2023-12,2024-02,53,4,0,12,0.358,false
+remodel,house remodel or repair (no addition),7,2024-03,2024-05,48,1,0,3,0.479,false
+remodel,house remodel or repair (no addition),7,2024-06,2024-08,72,6,1,20,0.153,false
+remodel,house remodel or repair (no addition),7,2024-09,2024-11,85,1,0,6,0.4,false
+remodel,house remodel or repair (no addition),7,2024-12,2025-02,57,5,1,28,0.14,false
+remodel,house remodel or repair (no addition),7,2025-03,2025-05,75,7,1,22,0.133,false
+remodel,house remodel or repair (no addition),7,2025-06,2025-08,44,2,0,27,0.318,false
+remodel,house remodel or repair (no addition),7,2025-09,2025-11,72,12,2,289,0.167,false
+remodel,house remodel or repair (no addition),7,2025-12,2026-02,54,4,0,11,0.259,false
+remodel,house remodel or repair (no addition),7,2026-03,2026-05,62,3,0,8,0.306,false
+remodel,house remodel or repair (no addition),7,2026-06,2026-08,61,3,1,7,0.18,false
+remodel,house remodel or repair (no addition),7,2026-09,2026-11,67,4,1,8,0.209,false
+remodel,house remodel or repair (no addition),8,2023-12,2024-02,61,1,0,4,0.393,false
+remodel,house remodel or repair (no addition),8,2024-03,2024-05,67,1,0,4,0.373,false
+remodel,house remodel or repair (no addition),8,2024-06,2024-08,58,2,0,17,0.31,false
+remodel,house remodel or repair (no addition),8,2024-09,2024-11,54,6,1,28,0.167,false
+remodel,house remodel or repair (no addition),8,2024-12,2025-02,68,8,1,49,0.221,false
+remodel,house remodel or repair (no addition),8,2025-03,2025-05,76,4,1,15,0.211,false
+remodel,house remodel or repair (no addition),8,2025-06,2025-08,53,4,1,15,0.189,false
+remodel,house remodel or repair (no addition),8,2025-09,2025-11,74,1,0,8,0.338,false
+remodel,house remodel or repair (no addition),8,2025-12,2026-02,82,2,0,8,0.256,false
+remodel,house remodel or repair (no addition),8,2026-03,2026-05,90,3,1,7,0.178,false
+remodel,house remodel or repair (no addition),8,2026-06,2026-08,75,3,1,20,0.227,false
+remodel,house remodel or repair (no addition),8,2026-09,2026-11,83,1,0,5,0.301,false
+remodel,house remodel or repair (no addition),9,2023-12,2024-02,49,5,1,20,0.163,false
+remodel,house remodel or repair (no addition),9,2024-03,2024-05,51,5,2,9,0.118,false
+remodel,house remodel or repair (no addition),9,2024-06,2024-08,34,1,0,8,0.353,false
+remodel,house remodel or repair (no addition),9,2024-09,2024-11,28,4,0,14,0.286,false
+remodel,house remodel or repair (no addition),9,2024-12,2025-02,32,16,1,96,0.219,false
+remodel,house remodel or repair (no addition),9,2025-03,2025-05,30,4,1,11,0.133,false
+remodel,house remodel or repair (no addition),9,2025-06,2025-08,36,4,1,12,0.167,false
+remodel,house remodel or repair (no addition),9,2025-09,2025-11,32,4,1,7,0.219,false
+remodel,house remodel or repair (no addition),9,2025-12,2026-02,33,1,0,9,0.394,false
+remodel,house remodel or repair (no addition),9,2026-03,2026-05,32,1,0,6,0.344,false
+remodel,house remodel or repair (no addition),9,2026-06,2026-08,44,3,1,14,0.182,false
+remodel,house remodel or repair (no addition),9,2026-09,2026-11,40,1,0,6,0.375,false
+remodel,house remodel or repair (no addition),10,2023-12,2024-02,66,1,0,5,0.333,false
+remodel,house remodel or repair (no addition),10,2024-03,2024-05,72,2,0,7,0.292,false
+remodel,house remodel or repair (no addition),10,2024-06,2024-08,57,2,0,20,0.404,false
+remodel,house remodel or repair (no addition),10,2024-09,2024-11,53,4,1,23,0.245,false
+remodel,house remodel or repair (no addition),10,2024-12,2025-02,52,11,1,41,0.212,false
+remodel,house remodel or repair (no addition),10,2025-03,2025-05,95,4,1,28,0.232,false
+remodel,house remodel or repair (no addition),10,2025-06,2025-08,78,4,1,17,0.244,false
+remodel,house remodel or repair (no addition),10,2025-09,2025-11,100,3,0,10,0.33,false
+remodel,house remodel or repair (no addition),10,2025-12,2026-02,77,6,1,26,0.208,false
+remodel,house remodel or repair (no addition),10,2026-03,2026-05,71,4,1,9,0.169,false
+remodel,house remodel or repair (no addition),10,2026-06,2026-08,85,2,0,13,0.353,false
+remodel,house remodel or repair (no addition),10,2026-09,2026-11,78,6,1,22,0.218,false
+com_remodel,commercial remodel or tenant finish-out,all,2023-12,2024-02,558,72,31,195,0.002,false
+com_remodel,commercial remodel or tenant finish-out,all,2024-03,2024-05,633,46,13,113,0.005,false
+com_remodel,commercial remodel or tenant finish-out,all,2024-06,2024-08,603,53,18,113,0.02,false
+com_remodel,commercial remodel or tenant finish-out,all,2024-09,2024-11,550,44,21,97,0.002,false
+com_remodel,commercial remodel or tenant finish-out,all,2024-12,2025-02,502,48,23,97,0.004,false
+com_remodel,commercial remodel or tenant finish-out,all,2025-03,2025-05,789,36,12,77,0.051,false
+com_remodel,commercial remodel or tenant finish-out,all,2025-06,2025-08,589,48,21,99,0.0,false
+com_remodel,commercial remodel or tenant finish-out,all,2025-09,2025-11,485,46,21,87,0.002,false
+com_remodel,commercial remodel or tenant finish-out,all,2025-12,2026-02,438,56,29,93,0.014,false
+com_remodel,commercial remodel or tenant finish-out,all,2026-03,2026-05,553,42,11,81,0.047,false
+com_remodel,commercial remodel or tenant finish-out,all,2026-06,2026-08,599,46,16,90,0.043,false
+com_remodel,commercial remodel or tenant finish-out,all,2026-09,2026-11,566,36,13,73,0.018,false
+com_remodel,commercial remodel or tenant finish-out,1,2023-12,2024-02,32,92,18,342,0.031,false
+com_remodel,commercial remodel or tenant finish-out,1,2024-03,2024-05,33,75,41,98,0.0,false
+com_remodel,commercial remodel or tenant finish-out,1,2024-06,2024-08,50,60,33,110,0.0,false
+com_remodel,commercial remodel or tenant finish-out,1,2024-09,2024-11,49,77,29,129,0.02,false
+com_remodel,commercial remodel or tenant finish-out,1,2024-12,2025-02,36,62,34,97,0.0,false
+com_remodel,commercial remodel or tenant finish-out,1,2025-03,2025-05,61,36,15,69,0.0,false
+com_remodel,commercial remodel or tenant finish-out,1,2025-06,2025-08,50,57,19,188,0.0,false
+com_remodel,commercial remodel or tenant finish-out,1,2025-09,2025-11,40,46,18,80,0.025,false
+com_remodel,commercial remodel or tenant finish-out,1,2025-12,2026-02,42,62,38,104,0.0,false
+com_remodel,commercial remodel or tenant finish-out,1,2026-03,2026-05,47,55,28,126,0.0,false
+com_remodel,commercial remodel or tenant finish-out,1,2026-06,2026-08,41,63,34,131,0.0,false
+com_remodel,commercial remodel or tenant finish-out,1,2026-09,2026-11,44,42,12,86,0.023,false
+com_remodel,commercial remodel or tenant finish-out,2,2023-12,2024-02,52,74,71,121,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,2024-03,2024-05,37,34,17,74,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,2024-06,2024-08,34,92,58,114,0.029,false
+com_remodel,commercial remodel or tenant finish-out,2,2024-09,2024-11,37,70,39,82,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,2024-12,2025-02,26,76,46,170,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,2025-03,2025-05,70,40,13,104,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,2025-06,2025-08,56,40,12,91,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,2025-09,2025-11,37,34,17,95,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,2025-12,2026-02,39,64,18,113,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,2026-03,2026-05,39,62,27,90,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,2026-06,2026-08,49,43,21,77,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,2026-09,2026-11,38,30,13,55,0.0,false
+com_remodel,commercial remodel or tenant finish-out,3,2023-12,2024-02,75,71,20,146,0.0,false
+com_remodel,commercial remodel or tenant finish-out,3,2024-03,2024-05,71,26,7,108,0.0,false
+com_remodel,commercial remodel or tenant finish-out,3,2024-06,2024-08,66,54,6,92,0.136,false
+com_remodel,commercial remodel or tenant finish-out,3,2024-09,2024-11,70,32,7,115,0.0,false
+com_remodel,commercial remodel or tenant finish-out,3,2024-12,2025-02,46,58,34,111,0.0,false
+com_remodel,commercial remodel or tenant finish-out,3,2025-03,2025-05,56,51,27,119,0.0,false
+com_remodel,commercial remodel or tenant finish-out,3,2025-06,2025-08,70,54,15,89,0.0,false
+com_remodel,commercial remodel or tenant finish-out,3,2025-09,2025-11,42,52,30,90,0.0,false
+com_remodel,commercial remodel or tenant finish-out,3,2025-12,2026-02,59,70,36,134,0.0,false
+com_remodel,commercial remodel or tenant finish-out,3,2026-03,2026-05,42,43,21,92,0.048,false
+com_remodel,commercial remodel or tenant finish-out,3,2026-06,2026-08,44,38,21,96,0.023,false
+com_remodel,commercial remodel or tenant finish-out,3,2026-09,2026-11,54,41,12,90,0.0,false
+com_remodel,commercial remodel or tenant finish-out,4,2023-12,2024-02,58,76,13,188,0.0,false
+com_remodel,commercial remodel or tenant finish-out,4,2024-03,2024-05,93,9,6,84,0.011,false
+com_remodel,commercial remodel or tenant finish-out,4,2024-06,2024-08,64,17,16,90,0.031,false
+com_remodel,commercial remodel or tenant finish-out,4,2024-09,2024-11,61,28,18,49,0.0,false
+com_remodel,commercial remodel or tenant finish-out,4,2024-12,2025-02,74,34,13,55,0.0,false
+com_remodel,commercial remodel or tenant finish-out,4,2025-03,2025-05,64,20,9,55,0.0,false
+com_remodel,commercial remodel or tenant finish-out,4,2025-06,2025-08,94,27,5,54,0.0,false
+com_remodel,commercial remodel or tenant finish-out,4,2025-09,2025-11,43,40,26,124,0.0,false
+com_remodel,commercial remodel or tenant finish-out,4,2025-12,2026-02,39,51,22,84,0.026,false
+com_remodel,commercial remodel or tenant finish-out,4,2026-03,2026-05,75,16,0,70,0.267,false
+com_remodel,commercial remodel or tenant finish-out,4,2026-06,2026-08,44,90,43,194,0.0,false
+com_remodel,commercial remodel or tenant finish-out,4,2026-09,2026-11,54,46,19,82,0.037,false
+com_remodel,commercial remodel or tenant finish-out,5,2023-12,2024-02,29,48,11,120,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,2024-03,2024-05,25,29,4,67,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,2024-06,2024-08,41,33,31,57,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,2024-09,2024-11,27,119,51,160,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,2024-12,2025-02,22,80,56,132,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,2025-03,2025-05,72,17,11,64,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,2025-06,2025-08,27,72,35,128,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,2025-09,2025-11,28,51,26,114,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,2025-12,2026-02,21,41,20,70,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,2026-03,2026-05,27,56,35,115,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,2026-06,2026-08,32,47,11,84,0.062,false
+com_remodel,commercial remodel or tenant finish-out,5,2026-09,2026-11,38,12,4,67,0.0,false
+com_remodel,commercial remodel or tenant finish-out,6,2023-12,2024-02,31,65,35,232,0.0,false
+com_remodel,commercial remodel or tenant finish-out,6,2024-03,2024-05,36,56,14,147,0.056,false
+com_remodel,commercial remodel or tenant finish-out,6,2024-06,2024-08,29,43,28,76,0.0,false
+com_remodel,commercial remodel or tenant finish-out,6,2024-09,2024-11,46,34,30,44,0.0,false
+com_remodel,commercial remodel or tenant finish-out,6,2024-12,2025-02,26,52,33,111,0.0,false
+com_remodel,commercial remodel or tenant finish-out,6,2025-03,2025-05,46,50,32,67,0.0,false
+com_remodel,commercial remodel or tenant finish-out,6,2025-06,2025-08,33,67,45,95,0.0,false
+com_remodel,commercial remodel or tenant finish-out,6,2025-09,2025-11,28,41,25,113,0.0,false
+com_remodel,commercial remodel or tenant finish-out,6,2025-12,2026-02,29,60,35,103,0.034,false
+com_remodel,commercial remodel or tenant finish-out,6,2026-03,2026-05,25,18,6,63,0.0,false
+com_remodel,commercial remodel or tenant finish-out,6,2026-06,2026-08,75,17,0,48,0.28,false
+com_remodel,commercial remodel or tenant finish-out,6,2026-09,2026-11,32,5,5,44,0.125,false
+com_remodel,commercial remodel or tenant finish-out,7,2023-12,2024-02,61,84,51,214,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,2024-03,2024-05,76,49,21,119,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,2024-06,2024-08,84,50,22,105,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,2024-09,2024-11,59,49,21,95,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,2024-12,2025-02,64,62,32,108,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,2025-03,2025-05,84,51,29,97,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,2025-06,2025-08,69,51,34,97,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,2025-09,2025-11,62,48,26,80,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,2025-12,2026-02,62,63,33,93,0.032,false
+com_remodel,commercial remodel or tenant finish-out,7,2026-03,2026-05,78,48,13,80,0.051,false
+com_remodel,commercial remodel or tenant finish-out,7,2026-06,2026-08,96,43,18,70,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,2026-09,2026-11,61,38,27,90,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,2023-12,2024-02,38,64,36,144,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,2024-03,2024-05,44,52,27,144,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,2024-06,2024-08,37,58,33,101,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,2024-09,2024-11,25,62,22,152,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,2024-12,2025-02,39,46,30,109,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,2025-03,2025-05,50,50,33,151,0.02,false
+com_remodel,commercial remodel or tenant finish-out,8,2025-06,2025-08,45,60,24,97,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,2025-09,2025-11,53,31,11,56,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,2025-12,2026-02,28,56,35,88,0.036,false
+com_remodel,commercial remodel or tenant finish-out,8,2026-03,2026-05,41,42,25,72,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,2026-06,2026-08,61,51,27,96,0.016,false
+com_remodel,commercial remodel or tenant finish-out,8,2026-09,2026-11,53,42,20,62,0.057,false
+com_remodel,commercial remodel or tenant finish-out,9,2023-12,2024-02,122,63,29,166,0.0,false
+com_remodel,commercial remodel or tenant finish-out,9,2024-03,2024-05,166,48,27,112,0.0,false
+com_remodel,commercial remodel or tenant finish-out,9,2024-06,2024-08,111,46,22,105,0.0,false
+com_remodel,commercial remodel or tenant finish-out,9,2024-09,2024-11,133,48,23,81,0.0,false
+com_remodel,commercial remodel or tenant finish-out,9,2024-12,2025-02,113,41,21,70,0.018,false
+com_remodel,commercial remodel or tenant finish-out,9,2025-03,2025-05,139,50,22,84,0.0,false
+com_remodel,commercial remodel or tenant finish-out,9,2025-06,2025-08,114,52,27,110,0.0,false
+com_remodel,commercial remodel or tenant finish-out,9,2025-09,2025-11,110,50,15,78,0.0,false
+com_remodel,commercial remodel or tenant finish-out,9,2025-12,2026-02,85,42,26,75,0.012,false
+com_remodel,commercial remodel or tenant finish-out,9,2026-03,2026-05,107,48,20,88,0.0,false
+com_remodel,commercial remodel or tenant finish-out,9,2026-06,2026-08,107,48,20,92,0.009,false
+com_remodel,commercial remodel or tenant finish-out,9,2026-09,2026-11,116,44,25,93,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,2023-12,2024-02,57,69,30,219,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,2024-03,2024-05,52,53,32,115,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,2024-06,2024-08,86,64,15,2382,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,2024-09,2024-11,42,42,8,81,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,2024-12,2025-02,54,43,17,99,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,2025-03,2025-05,147,3,0,32,0.265,false
+com_remodel,commercial remodel or tenant finish-out,10,2025-06,2025-08,30,40,19,94,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,2025-09,2025-11,41,47,24,98,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,2025-12,2026-02,33,46,28,77,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,2026-03,2026-05,71,8,3,42,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,2026-06,2026-08,49,38,8,59,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,2026-09,2026-11,76,22,7,57,0.0,false
+com_addition,commercial addition,all,2023-12,2024-02,10,314,149,996,0.1,false
+com_addition,commercial addition,all,2024-03,2024-05,12,101,51,165,0.083,false
+com_addition,commercial addition,all,2024-06,2024-08,9,,,,,true
+com_addition,commercial addition,all,2024-09,2024-11,10,72,9,96,0.3,false
+com_addition,commercial addition,all,2024-12,2025-02,11,233,143,292,0.0,false
+com_addition,commercial addition,all,2025-03,2025-05,14,74,50,340,0.0,false
+com_addition,commercial addition,all,2025-06,2025-08,10,122,77,229,0.1,false
+com_addition,commercial addition,all,2025-09,2025-11,15,110,38,220,0.067,false
+com_addition,commercial addition,all,2025-12,2026-02,15,4,2,120,0.133,false
+com_addition,commercial addition,all,2026-03,2026-05,16,121,3,160,0.0,false
+com_addition,commercial addition,all,2026-06,2026-08,13,73,42,102,0.0,false
+com_addition,commercial addition,all,2026-09,2026-11,17,170,58,194,0.059,false
+com_addition,commercial addition,1,2023-12,2024-02,1,,,,,true
+com_addition,commercial addition,1,2024-03,2024-05,0,,,,,true
+com_addition,commercial addition,1,2024-06,2024-08,0,,,,,true
+com_addition,commercial addition,1,2024-09,2024-11,1,,,,,true
+com_addition,commercial addition,1,2024-12,2025-02,0,,,,,true
+com_addition,commercial addition,1,2025-03,2025-05,0,,,,,true
+com_addition,commercial addition,1,2025-06,2025-08,1,,,,,true
+com_addition,commercial addition,1,2025-09,2025-11,2,,,,,true
+com_addition,commercial addition,1,2025-12,2026-02,0,,,,,true
+com_addition,commercial addition,1,2026-03,2026-05,1,,,,,true
+com_addition,commercial addition,1,2026-06,2026-08,1,,,,,true
+com_addition,commercial addition,1,2026-09,2026-11,5,,,,,true
+com_addition,commercial addition,2,2023-12,2024-02,2,,,,,true
+com_addition,commercial addition,2,2024-03,2024-05,2,,,,,true
+com_addition,commercial addition,2,2024-06,2024-08,2,,,,,true
+com_addition,commercial addition,2,2024-09,2024-11,2,,,,,true
+com_addition,commercial addition,2,2024-12,2025-02,3,,,,,true
+com_addition,commercial addition,2,2025-03,2025-05,2,,,,,true
+com_addition,commercial addition,2,2025-06,2025-08,1,,,,,true
+com_addition,commercial addition,2,2025-09,2025-11,4,,,,,true
+com_addition,commercial addition,2,2025-12,2026-02,7,,,,,true
+com_addition,commercial addition,2,2026-03,2026-05,4,,,,,true
+com_addition,commercial addition,2,2026-06,2026-08,2,,,,,true
+com_addition,commercial addition,2,2026-09,2026-11,1,,,,,true
+com_addition,commercial addition,3,2023-12,2024-02,2,,,,,true
+com_addition,commercial addition,3,2024-03,2024-05,1,,,,,true
+com_addition,commercial addition,3,2024-06,2024-08,2,,,,,true
+com_addition,commercial addition,3,2024-09,2024-11,0,,,,,true
+com_addition,commercial addition,3,2024-12,2025-02,4,,,,,true
+com_addition,commercial addition,3,2025-03,2025-05,1,,,,,true
+com_addition,commercial addition,3,2025-06,2025-08,1,,,,,true
+com_addition,commercial addition,3,2025-09,2025-11,2,,,,,true
+com_addition,commercial addition,3,2025-12,2026-02,2,,,,,true
+com_addition,commercial addition,3,2026-03,2026-05,2,,,,,true
+com_addition,commercial addition,3,2026-06,2026-08,1,,,,,true
+com_addition,commercial addition,3,2026-09,2026-11,1,,,,,true
+com_addition,commercial addition,4,2023-12,2024-02,0,,,,,true
+com_addition,commercial addition,4,2024-03,2024-05,1,,,,,true
+com_addition,commercial addition,4,2024-06,2024-08,0,,,,,true
+com_addition,commercial addition,4,2024-09,2024-11,2,,,,,true
+com_addition,commercial addition,4,2024-12,2025-02,1,,,,,true
+com_addition,commercial addition,4,2025-03,2025-05,1,,,,,true
+com_addition,commercial addition,4,2025-06,2025-08,0,,,,,true
+com_addition,commercial addition,4,2025-09,2025-11,0,,,,,true
+com_addition,commercial addition,4,2025-12,2026-02,0,,,,,true
+com_addition,commercial addition,4,2026-03,2026-05,2,,,,,true
+com_addition,commercial addition,4,2026-06,2026-08,1,,,,,true
+com_addition,commercial addition,4,2026-09,2026-11,1,,,,,true
+com_addition,commercial addition,5,2023-12,2024-02,1,,,,,true
+com_addition,commercial addition,5,2024-03,2024-05,1,,,,,true
+com_addition,commercial addition,5,2024-06,2024-08,1,,,,,true
+com_addition,commercial addition,5,2024-09,2024-11,0,,,,,true
+com_addition,commercial addition,5,2024-12,2025-02,0,,,,,true
+com_addition,commercial addition,5,2025-03,2025-05,1,,,,,true
+com_addition,commercial addition,5,2025-06,2025-08,0,,,,,true
+com_addition,commercial addition,5,2025-09,2025-11,0,,,,,true
+com_addition,commercial addition,5,2025-12,2026-02,1,,,,,true
+com_addition,commercial addition,5,2026-03,2026-05,0,,,,,true
+com_addition,commercial addition,5,2026-06,2026-08,0,,,,,true
+com_addition,commercial addition,5,2026-09,2026-11,1,,,,,true
+com_addition,commercial addition,6,2023-12,2024-02,0,,,,,true
+com_addition,commercial addition,6,2024-03,2024-05,1,,,,,true
+com_addition,commercial addition,6,2024-06,2024-08,0,,,,,true
+com_addition,commercial addition,6,2024-09,2024-11,0,,,,,true
+com_addition,commercial addition,6,2024-12,2025-02,0,,,,,true
+com_addition,commercial addition,6,2025-03,2025-05,0,,,,,true
+com_addition,commercial addition,6,2025-06,2025-08,0,,,,,true
+com_addition,commercial addition,6,2025-09,2025-11,0,,,,,true
+com_addition,commercial addition,6,2025-12,2026-02,0,,,,,true
+com_addition,commercial addition,6,2026-03,2026-05,0,,,,,true
+com_addition,commercial addition,6,2026-06,2026-08,0,,,,,true
+com_addition,commercial addition,6,2026-09,2026-11,0,,,,,true
+com_addition,commercial addition,7,2023-12,2024-02,1,,,,,true
+com_addition,commercial addition,7,2024-03,2024-05,1,,,,,true
+com_addition,commercial addition,7,2024-06,2024-08,0,,,,,true
+com_addition,commercial addition,7,2024-09,2024-11,2,,,,,true
+com_addition,commercial addition,7,2024-12,2025-02,0,,,,,true
+com_addition,commercial addition,7,2025-03,2025-05,3,,,,,true
+com_addition,commercial addition,7,2025-06,2025-08,3,,,,,true
+com_addition,commercial addition,7,2025-09,2025-11,3,,,,,true
+com_addition,commercial addition,7,2025-12,2026-02,2,,,,,true
+com_addition,commercial addition,7,2026-03,2026-05,1,,,,,true
+com_addition,commercial addition,7,2026-06,2026-08,1,,,,,true
+com_addition,commercial addition,7,2026-09,2026-11,1,,,,,true
+com_addition,commercial addition,8,2023-12,2024-02,0,,,,,true
+com_addition,commercial addition,8,2024-03,2024-05,0,,,,,true
+com_addition,commercial addition,8,2024-06,2024-08,0,,,,,true
+com_addition,commercial addition,8,2024-09,2024-11,0,,,,,true
+com_addition,commercial addition,8,2024-12,2025-02,1,,,,,true
+com_addition,commercial addition,8,2025-03,2025-05,1,,,,,true
+com_addition,commercial addition,8,2025-06,2025-08,1,,,,,true
+com_addition,commercial addition,8,2025-09,2025-11,1,,,,,true
+com_addition,commercial addition,8,2025-12,2026-02,1,,,,,true
+com_addition,commercial addition,8,2026-03,2026-05,1,,,,,true
+com_addition,commercial addition,8,2026-06,2026-08,2,,,,,true
+com_addition,commercial addition,8,2026-09,2026-11,0,,,,,true
+com_addition,commercial addition,9,2023-12,2024-02,2,,,,,true
+com_addition,commercial addition,9,2024-03,2024-05,2,,,,,true
+com_addition,commercial addition,9,2024-06,2024-08,1,,,,,true
+com_addition,commercial addition,9,2024-09,2024-11,2,,,,,true
+com_addition,commercial addition,9,2024-12,2025-02,2,,,,,true
+com_addition,commercial addition,9,2025-03,2025-05,4,,,,,true
+com_addition,commercial addition,9,2025-06,2025-08,1,,,,,true
+com_addition,commercial addition,9,2025-09,2025-11,2,,,,,true
+com_addition,commercial addition,9,2025-12,2026-02,0,,,,,true
+com_addition,commercial addition,9,2026-03,2026-05,5,,,,,true
+com_addition,commercial addition,9,2026-06,2026-08,2,,,,,true
+com_addition,commercial addition,9,2026-09,2026-11,7,,,,,true
+com_addition,commercial addition,10,2023-12,2024-02,1,,,,,true
+com_addition,commercial addition,10,2024-03,2024-05,2,,,,,true
+com_addition,commercial addition,10,2024-06,2024-08,3,,,,,true
+com_addition,commercial addition,10,2024-09,2024-11,1,,,,,true
+com_addition,commercial addition,10,2024-12,2025-02,0,,,,,true
+com_addition,commercial addition,10,2025-03,2025-05,1,,,,,true
+com_addition,commercial addition,10,2025-06,2025-08,2,,,,,true
+com_addition,commercial addition,10,2025-09,2025-11,1,,,,,true
+com_addition,commercial addition,10,2025-12,2026-02,2,,,,,true
+com_addition,commercial addition,10,2026-03,2026-05,0,,,,,true
+com_addition,commercial addition,10,2026-06,2026-08,3,,,,,true
+com_addition,commercial addition,10,2026-09,2026-11,0,,,,,true

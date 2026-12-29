@@ -1,0 +1,1387 @@
+project_type,project_type_label,council_district,size_band,size_band_label,window,window_start_month,window_end_month,projects_n,building_permits_n,median_days,p25_days,p75_days,same_day_share,too_few_under_10
+house,new single-family house,all,any,any size,last_12_months,2025-12,2026-11,1761,2134,42,22,79,0.0,false
+house,new single-family house,all,any,any size,prior_12_months,2024-12,2025-11,1533,1994,43,24,95,0.001,false
+house,new single-family house,all,any,any size,two_years_before,2023-12,2024-11,1401,1776,42,21,92,0.0,false
+house,new single-family house,all,0,"under 2,000 sf per house",last_12_months,2025-12,2026-11,230,366,86,49,193,0.0,false
+house,new single-family house,all,0,"under 2,000 sf per house",prior_12_months,2024-12,2025-11,301,506,84,34,177,0.003,false
+house,new single-family house,all,0,"under 2,000 sf per house",two_years_before,2023-12,2024-11,158,242,73,30,136,0.0,false
+house,new single-family house,all,1,"2,000 - 3,499 sf per house",last_12_months,2025-12,2026-11,1155,1374,31,20,56,0.0,false
+house,new single-family house,all,1,"2,000 - 3,499 sf per house",prior_12_months,2024-12,2025-11,889,1135,28,20,70,0.0,false
+house,new single-family house,all,1,"2,000 - 3,499 sf per house",two_years_before,2023-12,2024-11,863,1130,30,16,69,0.0,false
+house,new single-family house,all,2,"3,500 sf and up per house",last_12_months,2025-12,2026-11,376,394,53,30,105,0.0,false
+house,new single-family house,all,2,"3,500 sf and up per house",prior_12_months,2024-12,2025-11,343,353,52,30,100,0.0,false
+house,new single-family house,all,2,"3,500 sf and up per house",two_years_before,2023-12,2024-11,380,404,65,30,143,0.0,false
+house,new single-family house,all,h1,one house on the plan review,last_12_months,2025-12,2026-11,1549,1566,35,21,63,0.0,false
+house,new single-family house,all,h1,one house on the plan review,prior_12_months,2024-12,2025-11,1325,1347,34,23,82,0.001,false
+house,new single-family house,all,h1,one house on the plan review,two_years_before,2023-12,2024-11,1238,1295,36,20,90,0.0,false
+house,new single-family house,all,h2,two or more houses on one plan review,last_12_months,2025-12,2026-11,212,568,101,64,206,0.0,false
+house,new single-family house,all,h2,two or more houses on one plan review,prior_12_months,2024-12,2025-11,208,647,98,65,170,0.0,false
+house,new single-family house,all,h2,two or more houses on one plan review,two_years_before,2023-12,2024-11,163,481,69,50,106,0.0,false
+house,new single-family house,1,any,any size,last_12_months,2025-12,2026-11,376,437,45,28,70,0.0,false
+house,new single-family house,1,any,any size,prior_12_months,2024-12,2025-11,231,305,70,29,98,0.0,false
+house,new single-family house,1,any,any size,two_years_before,2023-12,2024-11,285,348,21,13,62,0.0,false
+house,new single-family house,1,0,"under 2,000 sf per house",last_12_months,2025-12,2026-11,49,69,92,59,193,0.0,false
+house,new single-family house,1,0,"under 2,000 sf per house",prior_12_months,2024-12,2025-11,101,144,77,32,174,0.0,false
+house,new single-family house,1,0,"under 2,000 sf per house",two_years_before,2023-12,2024-11,40,57,45,20,119,0.0,false
+house,new single-family house,1,1,"2,000 - 3,499 sf per house",last_12_months,2025-12,2026-11,306,345,41,26,61,0.0,false
+house,new single-family house,1,1,"2,000 - 3,499 sf per house",prior_12_months,2024-12,2025-11,124,155,61,28,95,0.0,false
+house,new single-family house,1,1,"2,000 - 3,499 sf per house",two_years_before,2023-12,2024-11,227,271,19,12,59,0.0,false
+house,new single-family house,1,2,"3,500 sf and up per house",last_12_months,2025-12,2026-11,21,23,46,35,56,0.0,false
+house,new single-family house,1,2,"3,500 sf and up per house",prior_12_months,2024-12,2025-11,6,6,,,,,true
+house,new single-family house,1,2,"3,500 sf and up per house",two_years_before,2023-12,2024-11,18,20,30,19,54,0.0,false
+house,new single-family house,1,h1,one house on the plan review,last_12_months,2025-12,2026-11,332,332,41,26,60,0.0,false
+house,new single-family house,1,h1,one house on the plan review,prior_12_months,2024-12,2025-11,183,183,67,28,95,0.0,false
+house,new single-family house,1,h1,one house on the plan review,two_years_before,2023-12,2024-11,261,274,19,12,51,0.0,false
+house,new single-family house,1,h2,two or more houses on one plan review,last_12_months,2025-12,2026-11,44,105,148,70,343,0.0,false
+house,new single-family house,1,h2,two or more houses on one plan review,prior_12_months,2024-12,2025-11,48,122,83,50,157,0.0,false
+house,new single-family house,1,h2,two or more houses on one plan review,two_years_before,2023-12,2024-11,24,74,122,87,259,0.0,false
+house,new single-family house,2,any,any size,last_12_months,2025-12,2026-11,638,669,27,20,49,0.0,false
+house,new single-family house,2,any,any size,prior_12_months,2024-12,2025-11,572,593,27,21,37,0.0,false
+house,new single-family house,2,any,any size,two_years_before,2023-12,2024-11,471,594,27,21,56,0.0,false
+house,new single-family house,2,0,"under 2,000 sf per house",last_12_months,2025-12,2026-11,54,71,39,24,71,0.0,false
+house,new single-family house,2,0,"under 2,000 sf per house",prior_12_months,2024-12,2025-11,48,52,28,24,34,0.0,false
+house,new single-family house,2,0,"under 2,000 sf per house",two_years_before,2023-12,2024-11,41,41,32,24,67,0.0,false
+house,new single-family house,2,1,"2,000 - 3,499 sf per house",last_12_months,2025-12,2026-11,461,475,25,19,48,0.0,false
+house,new single-family house,2,1,"2,000 - 3,499 sf per house",prior_12_months,2024-12,2025-11,405,422,26,18,33,0.0,false
+house,new single-family house,2,1,"2,000 - 3,499 sf per house",two_years_before,2023-12,2024-11,315,433,26,20,55,0.0,false
+house,new single-family house,2,2,"3,500 sf and up per house",last_12_months,2025-12,2026-11,123,123,30,23,51,0.0,false
+house,new single-family house,2,2,"3,500 sf and up per house",prior_12_months,2024-12,2025-11,119,119,28,24,46,0.0,false
+house,new single-family house,2,2,"3,500 sf and up per house",two_years_before,2023-12,2024-11,115,120,29,22,53,0.0,false
+house,new single-family house,2,h1,one house on the plan review,last_12_months,2025-12,2026-11,626,626,26,20,49,0.0,false
+house,new single-family house,2,h1,one house on the plan review,prior_12_months,2024-12,2025-11,562,562,27,21,35,0.0,false
+house,new single-family house,2,h1,one house on the plan review,two_years_before,2023-12,2024-11,426,427,26,20,48,0.0,false
+house,new single-family house,2,h2,two or more houses on one plan review,last_12_months,2025-12,2026-11,12,43,287,106,317,0.0,false
+house,new single-family house,2,h2,two or more houses on one plan review,prior_12_months,2024-12,2025-11,10,31,168,89,293,0.0,false
+house,new single-family house,2,h2,two or more houses on one plan review,two_years_before,2023-12,2024-11,45,167,64,56,69,0.0,false
+house,new single-family house,3,any,any size,last_12_months,2025-12,2026-11,84,161,128,70,296,0.0,false
+house,new single-family house,3,any,any size,prior_12_months,2024-12,2025-11,101,191,134,78,266,0.0,false
+house,new single-family house,3,any,any size,two_years_before,2023-12,2024-11,100,156,130,78,366,0.0,false
+house,new single-family house,3,0,"under 2,000 sf per house",last_12_months,2025-12,2026-11,33,66,172,94,361,0.0,false
+house,new single-family house,3,0,"under 2,000 sf per house",prior_12_months,2024-12,2025-11,37,73,157,112,243,0.0,false
+house,new single-family house,3,0,"under 2,000 sf per house",two_years_before,2023-12,2024-11,22,38,162,101,465,0.0,false
+house,new single-family house,3,1,"2,000 - 3,499 sf per house",last_12_months,2025-12,2026-11,47,91,90,64,220,0.0,false
+house,new single-family house,3,1,"2,000 - 3,499 sf per house",prior_12_months,2024-12,2025-11,58,112,110,68,245,0.0,false
+house,new single-family house,3,1,"2,000 - 3,499 sf per house",two_years_before,2023-12,2024-11,62,98,107,65,471,0.0,false
+house,new single-family house,3,2,"3,500 sf and up per house",last_12_months,2025-12,2026-11,4,4,,,,,true
+house,new single-family house,3,2,"3,500 sf and up per house",prior_12_months,2024-12,2025-11,6,6,,,,,true
+house,new single-family house,3,2,"3,500 sf and up per house",two_years_before,2023-12,2024-11,16,20,150,74,273,0.0,false
+house,new single-family house,3,h1,one house on the plan review,last_12_months,2025-12,2026-11,34,36,226,88,366,0.0,false
+house,new single-family house,3,h1,one house on the plan review,prior_12_months,2024-12,2025-11,49,51,147,94,364,0.0,false
+house,new single-family house,3,h1,one house on the plan review,two_years_before,2023-12,2024-11,71,86,179,78,540,0.0,false
+house,new single-family house,3,h2,two or more houses on one plan review,last_12_months,2025-12,2026-11,50,125,100,65,170,0.0,false
+house,new single-family house,3,h2,two or more houses on one plan review,prior_12_months,2024-12,2025-11,52,140,118,70,184,0.0,false
+house,new single-family house,3,h2,two or more houses on one plan review,two_years_before,2023-12,2024-11,29,70,91,77,140,0.0,false
+house,new single-family house,4,any,any size,last_12_months,2025-12,2026-11,44,79,92,54,204,0.0,false
+house,new single-family house,4,any,any size,prior_12_months,2024-12,2025-11,30,50,138,89,201,0.0,false
+house,new single-family house,4,any,any size,two_years_before,2023-12,2024-11,67,116,36,34,64,0.0,false
+house,new single-family house,4,0,"under 2,000 sf per house",last_12_months,2025-12,2026-11,21,40,141,68,204,0.0,false
+house,new single-family house,4,0,"under 2,000 sf per house",prior_12_months,2024-12,2025-11,15,28,142,112,186,0.0,false
+house,new single-family house,4,0,"under 2,000 sf per house",two_years_before,2023-12,2024-11,20,50,50,41,66,0.0,false
+house,new single-family house,4,1,"2,000 - 3,499 sf per house",last_12_months,2025-12,2026-11,21,37,84,46,129,0.0,false
+house,new single-family house,4,1,"2,000 - 3,499 sf per house",prior_12_months,2024-12,2025-11,11,18,160,86,272,0.0,false
+house,new single-family house,4,1,"2,000 - 3,499 sf per house",two_years_before,2023-12,2024-11,45,63,35,33,41,0.0,false
+house,new single-family house,4,2,"3,500 sf and up per house",last_12_months,2025-12,2026-11,2,2,,,,,true
+house,new single-family house,4,2,"3,500 sf and up per house",prior_12_months,2024-12,2025-11,4,4,,,,,true
+house,new single-family house,4,2,"3,500 sf and up per house",two_years_before,2023-12,2024-11,2,3,,,,,true
+house,new single-family house,4,h1,one house on the plan review,last_12_months,2025-12,2026-11,23,24,80,44,204,0.0,false
+house,new single-family house,4,h1,one house on the plan review,prior_12_months,2024-12,2025-11,17,20,158,103,328,0.0,false
+house,new single-family house,4,h1,one house on the plan review,two_years_before,2023-12,2024-11,45,53,35,34,70,0.0,false
+house,new single-family house,4,h2,two or more houses on one plan review,last_12_months,2025-12,2026-11,21,55,93,77,183,0.0,false
+house,new single-family house,4,h2,two or more houses on one plan review,prior_12_months,2024-12,2025-11,13,30,120,89,169,0.0,false
+house,new single-family house,4,h2,two or more houses on one plan review,two_years_before,2023-12,2024-11,22,63,41,32,51,0.0,false
+house,new single-family house,5,any,any size,last_12_months,2025-12,2026-11,280,326,22,15,55,0.0,false
+house,new single-family house,5,any,any size,prior_12_months,2024-12,2025-11,257,307,27,17,69,0.0,false
+house,new single-family house,5,any,any size,two_years_before,2023-12,2024-11,189,236,42,15,105,0.0,false
+house,new single-family house,5,0,"under 2,000 sf per house",last_12_months,2025-12,2026-11,23,39,112,14,194,0.0,false
+house,new single-family house,5,0,"under 2,000 sf per house",prior_12_months,2024-12,2025-11,35,66,71,36,130,0.0,false
+house,new single-family house,5,0,"under 2,000 sf per house",two_years_before,2023-12,2024-11,7,10,,,,,true
+house,new single-family house,5,1,"2,000 - 3,499 sf per house",last_12_months,2025-12,2026-11,212,237,18,14,31,0.0,false
+house,new single-family house,5,1,"2,000 - 3,499 sf per house",prior_12_months,2024-12,2025-11,186,202,20,15,35,0.0,false
+house,new single-family house,5,1,"2,000 - 3,499 sf per house",two_years_before,2023-12,2024-11,132,169,21,13,57,0.0,false
+house,new single-family house,5,2,"3,500 sf and up per house",last_12_months,2025-12,2026-11,45,50,60,44,128,0.0,false
+house,new single-family house,5,2,"3,500 sf and up per house",prior_12_months,2024-12,2025-11,36,39,56,36,175,0.0,false
+house,new single-family house,5,2,"3,500 sf and up per house",two_years_before,2023-12,2024-11,50,57,119,58,348,0.0,false
+house,new single-family house,5,h1,one house on the plan review,last_12_months,2025-12,2026-11,252,252,19,14,47,0.0,false
+house,new single-family house,5,h1,one house on the plan review,prior_12_months,2024-12,2025-11,228,232,23,16,48,0.0,false
+house,new single-family house,5,h1,one house on the plan review,two_years_before,2023-12,2024-11,167,177,29,15,104,0.0,false
+house,new single-family house,5,h2,two or more houses on one plan review,last_12_months,2025-12,2026-11,28,74,94,55,178,0.0,false
+house,new single-family house,5,h2,two or more houses on one plan review,prior_12_months,2024-12,2025-11,29,75,119,70,167,0.0,false
+house,new single-family house,5,h2,two or more houses on one plan review,two_years_before,2023-12,2024-11,22,59,69,55,243,0.0,false
+house,new single-family house,6,any,any size,last_12_months,2025-12,2026-11,19,51,79,11,217,0.0,false
+house,new single-family house,6,any,any size,prior_12_months,2024-12,2025-11,6,7,,,,,true
+house,new single-family house,6,any,any size,two_years_before,2023-12,2024-11,5,5,,,,,true
+house,new single-family house,6,0,"under 2,000 sf per house",last_12_months,2025-12,2026-11,2,2,,,,,true
+house,new single-family house,6,0,"under 2,000 sf per house",prior_12_months,2024-12,2025-11,4,5,,,,,true
+house,new single-family house,6,0,"under 2,000 sf per house",two_years_before,2023-12,2024-11,2,2,,,,,true
+house,new single-family house,6,1,"2,000 - 3,499 sf per house",last_12_months,2025-12,2026-11,10,42,11,9,14,0.0,false
+house,new single-family house,6,1,"2,000 - 3,499 sf per house",prior_12_months,2024-12,2025-11,0,,,,,,true
+house,new single-family house,6,1,"2,000 - 3,499 sf per house",two_years_before,2023-12,2024-11,1,1,,,,,true
+house,new single-family house,6,2,"3,500 sf and up per house",last_12_months,2025-12,2026-11,7,7,,,,,true
+house,new single-family house,6,2,"3,500 sf and up per house",prior_12_months,2024-12,2025-11,2,2,,,,,true
+house,new single-family house,6,2,"3,500 sf and up per house",two_years_before,2023-12,2024-11,2,2,,,,,true
+house,new single-family house,6,h1,one house on the plan review,last_12_months,2025-12,2026-11,10,10,217,187,230,0.0,false
+house,new single-family house,6,h1,one house on the plan review,prior_12_months,2024-12,2025-11,6,7,,,,,true
+house,new single-family house,6,h1,one house on the plan review,two_years_before,2023-12,2024-11,5,5,,,,,true
+house,new single-family house,6,h2,two or more houses on one plan review,last_12_months,2025-12,2026-11,9,41,,,,,true
+house,new single-family house,6,h2,two or more houses on one plan review,prior_12_months,2024-12,2025-11,0,,,,,,true
+house,new single-family house,6,h2,two or more houses on one plan review,two_years_before,2023-12,2024-11,0,,,,,,true
+house,new single-family house,7,any,any size,last_12_months,2025-12,2026-11,113,131,52,35,83,0.0,false
+house,new single-family house,7,any,any size,prior_12_months,2024-12,2025-11,131,163,66,40,99,0.0,false
+house,new single-family house,7,any,any size,two_years_before,2023-12,2024-11,86,92,73,43,124,0.0,false
+house,new single-family house,7,0,"under 2,000 sf per house",last_12_months,2025-12,2026-11,15,21,78,58,112,0.0,false
+house,new single-family house,7,0,"under 2,000 sf per house",prior_12_months,2024-12,2025-11,16,22,78,63,152,0.0,false
+house,new single-family house,7,0,"under 2,000 sf per house",two_years_before,2023-12,2024-11,7,10,,,,,true
+house,new single-family house,7,1,"2,000 - 3,499 sf per house",last_12_months,2025-12,2026-11,36,46,42,28,58,0.0,false
+house,new single-family house,7,1,"2,000 - 3,499 sf per house",prior_12_months,2024-12,2025-11,50,74,66,28,96,0.0,false
+house,new single-family house,7,1,"2,000 - 3,499 sf per house",two_years_before,2023-12,2024-11,16,19,62,36,94,0.0,false
+house,new single-family house,7,2,"3,500 sf and up per house",last_12_months,2025-12,2026-11,62,64,54,41,80,0.0,false
+house,new single-family house,7,2,"3,500 sf and up per house",prior_12_months,2024-12,2025-11,65,67,58,40,100,0.0,false
+house,new single-family house,7,2,"3,500 sf and up per house",two_years_before,2023-12,2024-11,63,63,74,44,147,0.0,false
+house,new single-family house,7,h1,one house on the plan review,last_12_months,2025-12,2026-11,102,105,49,35,79,0.0,false
+house,new single-family house,7,h1,one house on the plan review,prior_12_months,2024-12,2025-11,110,112,60,35,96,0.0,false
+house,new single-family house,7,h1,one house on the plan review,two_years_before,2023-12,2024-11,82,84,72,43,127,0.0,false
+house,new single-family house,7,h2,two or more houses on one plan review,last_12_months,2025-12,2026-11,11,26,83,58,104,0.0,false
+house,new single-family house,7,h2,two or more houses on one plan review,prior_12_months,2024-12,2025-11,21,51,84,63,154,0.0,false
+house,new single-family house,7,h2,two or more houses on one plan review,two_years_before,2023-12,2024-11,4,8,,,,,true
+house,new single-family house,8,any,any size,last_12_months,2025-12,2026-11,36,38,54,29,163,0.0,false
+house,new single-family house,8,any,any size,prior_12_months,2024-12,2025-11,31,156,110,80,210,0.0,false
+house,new single-family house,8,any,any size,two_years_before,2023-12,2024-11,41,41,69,33,161,0.0,false
+house,new single-family house,8,0,"under 2,000 sf per house",last_12_months,2025-12,2026-11,6,6,,,,,true
+house,new single-family house,8,0,"under 2,000 sf per house",prior_12_months,2024-12,2025-11,8,56,,,,,true
+house,new single-family house,8,0,"under 2,000 sf per house",two_years_before,2023-12,2024-11,1,1,,,,,true
+house,new single-family house,8,1,"2,000 - 3,499 sf per house",last_12_months,2025-12,2026-11,0,,,,,,true
+house,new single-family house,8,1,"2,000 - 3,499 sf per house",prior_12_months,2024-12,2025-11,8,85,,,,,true
+house,new single-family house,8,1,"2,000 - 3,499 sf per house",two_years_before,2023-12,2024-11,22,22,40,32,68,0.0,false
+house,new single-family house,8,2,"3,500 sf and up per house",last_12_months,2025-12,2026-11,30,32,34,26,90,0.0,false
+house,new single-family house,8,2,"3,500 sf and up per house",prior_12_months,2024-12,2025-11,15,15,122,58,354,0.0,false
+house,new single-family house,8,2,"3,500 sf and up per house",two_years_before,2023-12,2024-11,18,18,282,72,550,0.0,false
+house,new single-family house,8,h1,one house on the plan review,last_12_months,2025-12,2026-11,35,36,41,28,165,0.0,false
+house,new single-family house,8,h1,one house on the plan review,prior_12_months,2024-12,2025-11,23,23,122,82,278,0.0,false
+house,new single-family house,8,h1,one house on the plan review,two_years_before,2023-12,2024-11,41,41,69,33,161,0.0,false
+house,new single-family house,8,h2,two or more houses on one plan review,last_12_months,2025-12,2026-11,1,2,,,,,true
+house,new single-family house,8,h2,two or more houses on one plan review,prior_12_months,2024-12,2025-11,8,133,,,,,true
+house,new single-family house,8,h2,two or more houses on one plan review,two_years_before,2023-12,2024-11,0,,,,,,true
+house,new single-family house,9,any,any size,last_12_months,2025-12,2026-11,52,94,98,72,172,0.0,false
+house,new single-family house,9,any,any size,prior_12_months,2024-12,2025-11,56,92,136,58,255,0.018,false
+house,new single-family house,9,any,any size,two_years_before,2023-12,2024-11,55,80,126,93,244,0.0,false
+house,new single-family house,9,0,"under 2,000 sf per house",last_12_months,2025-12,2026-11,14,33,86,64,98,0.0,false
+house,new single-family house,9,0,"under 2,000 sf per house",prior_12_months,2024-12,2025-11,20,36,134,61,206,0.05,false
+house,new single-family house,9,0,"under 2,000 sf per house",two_years_before,2023-12,2024-11,14,29,156,109,187,0.0,false
+house,new single-family house,9,1,"2,000 - 3,499 sf per house",last_12_months,2025-12,2026-11,25,46,98,73,171,0.0,false
+house,new single-family house,9,1,"2,000 - 3,499 sf per house",prior_12_months,2024-12,2025-11,25,43,135,56,259,0.0,false
+house,new single-family house,9,1,"2,000 - 3,499 sf per house",two_years_before,2023-12,2024-11,30,38,98,77,210,0.0,false
+house,new single-family house,9,2,"3,500 sf and up per house",last_12_months,2025-12,2026-11,13,15,132,106,176,0.0,false
+house,new single-family house,9,2,"3,500 sf and up per house",prior_12_months,2024-12,2025-11,11,13,172,84,624,0.0,false
+house,new single-family house,9,2,"3,500 sf and up per house",two_years_before,2023-12,2024-11,11,13,221,98,348,0.0,false
+house,new single-family house,9,h1,one house on the plan review,last_12_months,2025-12,2026-11,32,39,98,66,155,0.0,false
+house,new single-family house,9,h1,one house on the plan review,prior_12_months,2024-12,2025-11,35,40,201,85,384,0.029,false
+house,new single-family house,9,h1,one house on the plan review,two_years_before,2023-12,2024-11,43,50,143,95,284,0.0,false
+house,new single-family house,9,h2,two or more houses on one plan review,last_12_months,2025-12,2026-11,20,55,100,77,190,0.0,false
+house,new single-family house,9,h2,two or more houses on one plan review,prior_12_months,2024-12,2025-11,21,52,74,51,148,0.0,false
+house,new single-family house,9,h2,two or more houses on one plan review,two_years_before,2023-12,2024-11,12,30,98,88,131,0.0,false
+house,new single-family house,10,any,any size,last_12_months,2025-12,2026-11,118,147,90,54,202,0.0,false
+house,new single-family house,10,any,any size,prior_12_months,2024-12,2025-11,116,128,86,54,154,0.0,false
+house,new single-family house,10,any,any size,two_years_before,2023-12,2024-11,101,107,90,58,159,0.0,false
+house,new single-family house,10,0,"under 2,000 sf per house",last_12_months,2025-12,2026-11,13,19,80,68,146,0.0,false
+house,new single-family house,10,0,"under 2,000 sf per house",prior_12_months,2024-12,2025-11,16,23,138,101,189,0.0,false
+house,new single-family house,10,0,"under 2,000 sf per house",two_years_before,2023-12,2024-11,4,4,,,,,true
+house,new single-family house,10,1,"2,000 - 3,499 sf per house",last_12_months,2025-12,2026-11,36,54,72,40,122,0.0,false
+house,new single-family house,10,1,"2,000 - 3,499 sf per house",prior_12_months,2024-12,2025-11,22,24,115,44,180,0.0,false
+house,new single-family house,10,1,"2,000 - 3,499 sf per house",two_years_before,2023-12,2024-11,13,16,90,56,200,0.0,false
+house,new single-family house,10,2,"3,500 sf and up per house",last_12_months,2025-12,2026-11,69,74,110,62,257,0.0,false
+house,new single-family house,10,2,"3,500 sf and up per house",prior_12_months,2024-12,2025-11,78,81,77,51,134,0.0,false
+house,new single-family house,10,2,"3,500 sf and up per house",two_years_before,2023-12,2024-11,84,87,86,58,147,0.0,false
+house,new single-family house,10,h1,one house on the plan review,last_12_months,2025-12,2026-11,102,105,86,52,206,0.0,false
+house,new single-family house,10,h1,one house on the plan review,prior_12_months,2024-12,2025-11,110,115,84,51,154,0.0,false
+house,new single-family house,10,h1,one house on the plan review,two_years_before,2023-12,2024-11,96,97,91,60,163,0.0,false
+house,new single-family house,10,h2,two or more houses on one plan review,last_12_months,2025-12,2026-11,16,42,116,79,164,0.0,false
+house,new single-family house,10,h2,two or more houses on one plan review,prior_12_months,2024-12,2025-11,6,13,,,,,true
+house,new single-family house,10,h2,two or more houses on one plan review,two_years_before,2023-12,2024-11,5,10,,,,,true
+adu,new adu (secondary apartment),all,any,any size,last_12_months,2025-12,2026-11,2,2,,,,,true
+adu,new adu (secondary apartment),all,any,any size,prior_12_months,2024-12,2025-11,4,5,,,,,true
+adu,new adu (secondary apartment),all,any,any size,two_years_before,2023-12,2024-11,46,56,250,180,526,0.0,false
+adu,new adu (secondary apartment),all,0,under 600 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),all,0,under 600 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),all,0,under 600 sf,two_years_before,2023-12,2024-11,4,5,,,,,true
+adu,new adu (secondary apartment),all,1,600 - 899 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),all,1,600 - 899 sf,prior_12_months,2024-12,2025-11,1,1,,,,,true
+adu,new adu (secondary apartment),all,1,600 - 899 sf,two_years_before,2023-12,2024-11,5,5,,,,,true
+adu,new adu (secondary apartment),all,2,900 sf and up,last_12_months,2025-12,2026-11,2,2,,,,,true
+adu,new adu (secondary apartment),all,2,900 sf and up,prior_12_months,2024-12,2025-11,3,4,,,,,true
+adu,new adu (secondary apartment),all,2,900 sf and up,two_years_before,2023-12,2024-11,37,46,263,180,678,0.0,false
+adu,new adu (secondary apartment),1,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),1,any,any size,prior_12_months,2024-12,2025-11,1,2,,,,,true
+adu,new adu (secondary apartment),1,any,any size,two_years_before,2023-12,2024-11,6,7,,,,,true
+adu,new adu (secondary apartment),1,0,under 600 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),1,0,under 600 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),1,0,under 600 sf,two_years_before,2023-12,2024-11,0,,,,,,true
+adu,new adu (secondary apartment),1,1,600 - 899 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),1,1,600 - 899 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),1,1,600 - 899 sf,two_years_before,2023-12,2024-11,0,,,,,,true
+adu,new adu (secondary apartment),1,2,900 sf and up,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),1,2,900 sf and up,prior_12_months,2024-12,2025-11,1,2,,,,,true
+adu,new adu (secondary apartment),1,2,900 sf and up,two_years_before,2023-12,2024-11,6,7,,,,,true
+adu,new adu (secondary apartment),2,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),2,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),2,any,any size,two_years_before,2023-12,2024-11,2,2,,,,,true
+adu,new adu (secondary apartment),2,0,under 600 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),2,0,under 600 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),2,0,under 600 sf,two_years_before,2023-12,2024-11,0,,,,,,true
+adu,new adu (secondary apartment),2,1,600 - 899 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),2,1,600 - 899 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),2,1,600 - 899 sf,two_years_before,2023-12,2024-11,0,,,,,,true
+adu,new adu (secondary apartment),2,2,900 sf and up,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),2,2,900 sf and up,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),2,2,900 sf and up,two_years_before,2023-12,2024-11,2,2,,,,,true
+adu,new adu (secondary apartment),3,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),3,any,any size,prior_12_months,2024-12,2025-11,1,1,,,,,true
+adu,new adu (secondary apartment),3,any,any size,two_years_before,2023-12,2024-11,6,9,,,,,true
+adu,new adu (secondary apartment),3,0,under 600 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),3,0,under 600 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),3,0,under 600 sf,two_years_before,2023-12,2024-11,1,1,,,,,true
+adu,new adu (secondary apartment),3,1,600 - 899 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),3,1,600 - 899 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),3,1,600 - 899 sf,two_years_before,2023-12,2024-11,0,,,,,,true
+adu,new adu (secondary apartment),3,2,900 sf and up,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),3,2,900 sf and up,prior_12_months,2024-12,2025-11,1,1,,,,,true
+adu,new adu (secondary apartment),3,2,900 sf and up,two_years_before,2023-12,2024-11,5,8,,,,,true
+adu,new adu (secondary apartment),4,any,any size,last_12_months,2025-12,2026-11,1,1,,,,,true
+adu,new adu (secondary apartment),4,any,any size,prior_12_months,2024-12,2025-11,1,1,,,,,true
+adu,new adu (secondary apartment),4,any,any size,two_years_before,2023-12,2024-11,5,7,,,,,true
+adu,new adu (secondary apartment),4,0,under 600 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),4,0,under 600 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),4,0,under 600 sf,two_years_before,2023-12,2024-11,1,2,,,,,true
+adu,new adu (secondary apartment),4,1,600 - 899 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),4,1,600 - 899 sf,prior_12_months,2024-12,2025-11,1,1,,,,,true
+adu,new adu (secondary apartment),4,1,600 - 899 sf,two_years_before,2023-12,2024-11,0,,,,,,true
+adu,new adu (secondary apartment),4,2,900 sf and up,last_12_months,2025-12,2026-11,1,1,,,,,true
+adu,new adu (secondary apartment),4,2,900 sf and up,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),4,2,900 sf and up,two_years_before,2023-12,2024-11,4,5,,,,,true
+adu,new adu (secondary apartment),5,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),5,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),5,any,any size,two_years_before,2023-12,2024-11,5,6,,,,,true
+adu,new adu (secondary apartment),5,0,under 600 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),5,0,under 600 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),5,0,under 600 sf,two_years_before,2023-12,2024-11,1,1,,,,,true
+adu,new adu (secondary apartment),5,1,600 - 899 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),5,1,600 - 899 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),5,1,600 - 899 sf,two_years_before,2023-12,2024-11,0,,,,,,true
+adu,new adu (secondary apartment),5,2,900 sf and up,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),5,2,900 sf and up,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),5,2,900 sf and up,two_years_before,2023-12,2024-11,4,5,,,,,true
+adu,new adu (secondary apartment),6,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),6,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),6,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+adu,new adu (secondary apartment),6,0,under 600 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),6,0,under 600 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),6,0,under 600 sf,two_years_before,2023-12,2024-11,0,,,,,,true
+adu,new adu (secondary apartment),6,1,600 - 899 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),6,1,600 - 899 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),6,1,600 - 899 sf,two_years_before,2023-12,2024-11,0,,,,,,true
+adu,new adu (secondary apartment),6,2,900 sf and up,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),6,2,900 sf and up,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),6,2,900 sf and up,two_years_before,2023-12,2024-11,0,,,,,,true
+adu,new adu (secondary apartment),7,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),7,any,any size,prior_12_months,2024-12,2025-11,1,1,,,,,true
+adu,new adu (secondary apartment),7,any,any size,two_years_before,2023-12,2024-11,7,7,,,,,true
+adu,new adu (secondary apartment),7,0,under 600 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),7,0,under 600 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),7,0,under 600 sf,two_years_before,2023-12,2024-11,0,,,,,,true
+adu,new adu (secondary apartment),7,1,600 - 899 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),7,1,600 - 899 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),7,1,600 - 899 sf,two_years_before,2023-12,2024-11,1,1,,,,,true
+adu,new adu (secondary apartment),7,2,900 sf and up,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),7,2,900 sf and up,prior_12_months,2024-12,2025-11,1,1,,,,,true
+adu,new adu (secondary apartment),7,2,900 sf and up,two_years_before,2023-12,2024-11,6,6,,,,,true
+adu,new adu (secondary apartment),8,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),8,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),8,any,any size,two_years_before,2023-12,2024-11,2,2,,,,,true
+adu,new adu (secondary apartment),8,0,under 600 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),8,0,under 600 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),8,0,under 600 sf,two_years_before,2023-12,2024-11,0,,,,,,true
+adu,new adu (secondary apartment),8,1,600 - 899 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),8,1,600 - 899 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),8,1,600 - 899 sf,two_years_before,2023-12,2024-11,2,2,,,,,true
+adu,new adu (secondary apartment),8,2,900 sf and up,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),8,2,900 sf and up,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),8,2,900 sf and up,two_years_before,2023-12,2024-11,0,,,,,,true
+adu,new adu (secondary apartment),9,any,any size,last_12_months,2025-12,2026-11,1,1,,,,,true
+adu,new adu (secondary apartment),9,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),9,any,any size,two_years_before,2023-12,2024-11,11,14,364,202,498,0.0,false
+adu,new adu (secondary apartment),9,0,under 600 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),9,0,under 600 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),9,0,under 600 sf,two_years_before,2023-12,2024-11,1,1,,,,,true
+adu,new adu (secondary apartment),9,1,600 - 899 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),9,1,600 - 899 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),9,1,600 - 899 sf,two_years_before,2023-12,2024-11,2,2,,,,,true
+adu,new adu (secondary apartment),9,2,900 sf and up,last_12_months,2025-12,2026-11,1,1,,,,,true
+adu,new adu (secondary apartment),9,2,900 sf and up,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),9,2,900 sf and up,two_years_before,2023-12,2024-11,8,11,,,,,true
+adu,new adu (secondary apartment),10,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),10,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),10,any,any size,two_years_before,2023-12,2024-11,2,2,,,,,true
+adu,new adu (secondary apartment),10,0,under 600 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),10,0,under 600 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),10,0,under 600 sf,two_years_before,2023-12,2024-11,0,,,,,,true
+adu,new adu (secondary apartment),10,1,600 - 899 sf,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),10,1,600 - 899 sf,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),10,1,600 - 899 sf,two_years_before,2023-12,2024-11,0,,,,,,true
+adu,new adu (secondary apartment),10,2,900 sf and up,last_12_months,2025-12,2026-11,0,,,,,,true
+adu,new adu (secondary apartment),10,2,900 sf and up,prior_12_months,2024-12,2025-11,0,,,,,,true
+adu,new adu (secondary apartment),10,2,900 sf and up,two_years_before,2023-12,2024-11,2,2,,,,,true
+duplex,new duplex,all,any,any size,last_12_months,2025-12,2026-11,88,181,138,68,343,0.0,false
+duplex,new duplex,all,any,any size,prior_12_months,2024-12,2025-11,176,359,26,14,86,0.0,false
+duplex,new duplex,all,any,any size,two_years_before,2023-12,2024-11,71,96,154,29,460,0.0,false
+duplex,new duplex,all,0,"under 3,000 sf",last_12_months,2025-12,2026-11,15,30,151,118,337,0.0,false
+duplex,new duplex,all,0,"under 3,000 sf",prior_12_months,2024-12,2025-11,86,174,20,13,25,0.0,false
+duplex,new duplex,all,0,"under 3,000 sf",two_years_before,2023-12,2024-11,10,12,164,29,257,0.0,false
+duplex,new duplex,all,1,"3,000 - 4,999 sf",last_12_months,2025-12,2026-11,55,114,127,52,357,0.0,false
+duplex,new duplex,all,1,"3,000 - 4,999 sf",prior_12_months,2024-12,2025-11,68,137,64,21,101,0.0,false
+duplex,new duplex,all,1,"3,000 - 4,999 sf",two_years_before,2023-12,2024-11,50,69,162,25,482,0.0,false
+duplex,new duplex,all,2,"5,000 sf and up",last_12_months,2025-12,2026-11,18,37,144,67,206,0.0,false
+duplex,new duplex,all,2,"5,000 sf and up",prior_12_months,2024-12,2025-11,22,48,140,100,203,0.0,false
+duplex,new duplex,all,2,"5,000 sf and up",two_years_before,2023-12,2024-11,11,15,144,100,244,0.0,false
+duplex,new duplex,1,any,any size,last_12_months,2025-12,2026-11,4,9,,,,,true
+duplex,new duplex,1,any,any size,prior_12_months,2024-12,2025-11,117,234,20,13,26,0.0,false
+duplex,new duplex,1,any,any size,two_years_before,2023-12,2024-11,8,15,,,,,true
+duplex,new duplex,1,0,"under 3,000 sf",last_12_months,2025-12,2026-11,1,3,,,,,true
+duplex,new duplex,1,0,"under 3,000 sf",prior_12_months,2024-12,2025-11,82,166,19,13,23,0.0,false
+duplex,new duplex,1,0,"under 3,000 sf",two_years_before,2023-12,2024-11,1,2,,,,,true
+duplex,new duplex,1,1,"3,000 - 4,999 sf",last_12_months,2025-12,2026-11,3,6,,,,,true
+duplex,new duplex,1,1,"3,000 - 4,999 sf",prior_12_months,2024-12,2025-11,33,64,21,13,62,0.0,false
+duplex,new duplex,1,1,"3,000 - 4,999 sf",two_years_before,2023-12,2024-11,7,13,,,,,true
+duplex,new duplex,1,2,"5,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+duplex,new duplex,1,2,"5,000 sf and up",prior_12_months,2024-12,2025-11,2,4,,,,,true
+duplex,new duplex,1,2,"5,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+duplex,new duplex,2,any,any size,last_12_months,2025-12,2026-11,8,15,,,,,true
+duplex,new duplex,2,any,any size,prior_12_months,2024-12,2025-11,9,17,,,,,true
+duplex,new duplex,2,any,any size,two_years_before,2023-12,2024-11,25,26,99,29,486,0.0,false
+duplex,new duplex,2,0,"under 3,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+duplex,new duplex,2,0,"under 3,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+duplex,new duplex,2,0,"under 3,000 sf",two_years_before,2023-12,2024-11,6,6,,,,,true
+duplex,new duplex,2,1,"3,000 - 4,999 sf",last_12_months,2025-12,2026-11,7,13,,,,,true
+duplex,new duplex,2,1,"3,000 - 4,999 sf",prior_12_months,2024-12,2025-11,8,15,,,,,true
+duplex,new duplex,2,1,"3,000 - 4,999 sf",two_years_before,2023-12,2024-11,19,20,101,30,496,0.0,false
+duplex,new duplex,2,2,"5,000 sf and up",last_12_months,2025-12,2026-11,1,2,,,,,true
+duplex,new duplex,2,2,"5,000 sf and up",prior_12_months,2024-12,2025-11,1,2,,,,,true
+duplex,new duplex,2,2,"5,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+duplex,new duplex,3,any,any size,last_12_months,2025-12,2026-11,23,48,361,306,363,0.0,false
+duplex,new duplex,3,any,any size,prior_12_months,2024-12,2025-11,13,34,113,92,185,0.0,false
+duplex,new duplex,3,any,any size,two_years_before,2023-12,2024-11,12,12,362,186,825,0.0,false
+duplex,new duplex,3,0,"under 3,000 sf",last_12_months,2025-12,2026-11,5,12,,,,,true
+duplex,new duplex,3,0,"under 3,000 sf",prior_12_months,2024-12,2025-11,1,3,,,,,true
+duplex,new duplex,3,0,"under 3,000 sf",two_years_before,2023-12,2024-11,1,1,,,,,true
+duplex,new duplex,3,1,"3,000 - 4,999 sf",last_12_months,2025-12,2026-11,14,29,361,359,361,0.0,false
+duplex,new duplex,3,1,"3,000 - 4,999 sf",prior_12_months,2024-12,2025-11,7,17,,,,,true
+duplex,new duplex,3,1,"3,000 - 4,999 sf",two_years_before,2023-12,2024-11,8,8,,,,,true
+duplex,new duplex,3,2,"5,000 sf and up",last_12_months,2025-12,2026-11,4,7,,,,,true
+duplex,new duplex,3,2,"5,000 sf and up",prior_12_months,2024-12,2025-11,5,14,,,,,true
+duplex,new duplex,3,2,"5,000 sf and up",two_years_before,2023-12,2024-11,3,3,,,,,true
+duplex,new duplex,4,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+duplex,new duplex,4,any,any size,prior_12_months,2024-12,2025-11,5,7,,,,,true
+duplex,new duplex,4,any,any size,two_years_before,2023-12,2024-11,14,28,25,25,57,0.0,false
+duplex,new duplex,4,0,"under 3,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+duplex,new duplex,4,0,"under 3,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+duplex,new duplex,4,0,"under 3,000 sf",two_years_before,2023-12,2024-11,1,2,,,,,true
+duplex,new duplex,4,1,"3,000 - 4,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+duplex,new duplex,4,1,"3,000 - 4,999 sf",prior_12_months,2024-12,2025-11,3,4,,,,,true
+duplex,new duplex,4,1,"3,000 - 4,999 sf",two_years_before,2023-12,2024-11,12,24,25,25,25,0.0,false
+duplex,new duplex,4,2,"5,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+duplex,new duplex,4,2,"5,000 sf and up",prior_12_months,2024-12,2025-11,2,3,,,,,true
+duplex,new duplex,4,2,"5,000 sf and up",two_years_before,2023-12,2024-11,1,2,,,,,true
+duplex,new duplex,5,any,any size,last_12_months,2025-12,2026-11,25,51,49,32,127,0.0,false
+duplex,new duplex,5,any,any size,prior_12_months,2024-12,2025-11,8,17,,,,,true
+duplex,new duplex,5,any,any size,two_years_before,2023-12,2024-11,2,2,,,,,true
+duplex,new duplex,5,0,"under 3,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+duplex,new duplex,5,0,"under 3,000 sf",prior_12_months,2024-12,2025-11,1,2,,,,,true
+duplex,new duplex,5,0,"under 3,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+duplex,new duplex,5,1,"3,000 - 4,999 sf",last_12_months,2025-12,2026-11,23,47,48,30,150,0.0,false
+duplex,new duplex,5,1,"3,000 - 4,999 sf",prior_12_months,2024-12,2025-11,6,13,,,,,true
+duplex,new duplex,5,1,"3,000 - 4,999 sf",two_years_before,2023-12,2024-11,2,2,,,,,true
+duplex,new duplex,5,2,"5,000 sf and up",last_12_months,2025-12,2026-11,2,4,,,,,true
+duplex,new duplex,5,2,"5,000 sf and up",prior_12_months,2024-12,2025-11,1,2,,,,,true
+duplex,new duplex,5,2,"5,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+duplex,new duplex,6,any,any size,last_12_months,2025-12,2026-11,2,3,,,,,true
+duplex,new duplex,6,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+duplex,new duplex,6,any,any size,two_years_before,2023-12,2024-11,3,3,,,,,true
+duplex,new duplex,6,0,"under 3,000 sf",last_12_months,2025-12,2026-11,1,1,,,,,true
+duplex,new duplex,6,0,"under 3,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+duplex,new duplex,6,0,"under 3,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+duplex,new duplex,6,1,"3,000 - 4,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+duplex,new duplex,6,1,"3,000 - 4,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+duplex,new duplex,6,1,"3,000 - 4,999 sf",two_years_before,2023-12,2024-11,1,1,,,,,true
+duplex,new duplex,6,2,"5,000 sf and up",last_12_months,2025-12,2026-11,1,2,,,,,true
+duplex,new duplex,6,2,"5,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+duplex,new duplex,6,2,"5,000 sf and up",two_years_before,2023-12,2024-11,2,2,,,,,true
+duplex,new duplex,7,any,any size,last_12_months,2025-12,2026-11,5,12,,,,,true
+duplex,new duplex,7,any,any size,prior_12_months,2024-12,2025-11,6,13,,,,,true
+duplex,new duplex,7,any,any size,two_years_before,2023-12,2024-11,1,1,,,,,true
+duplex,new duplex,7,0,"under 3,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+duplex,new duplex,7,0,"under 3,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+duplex,new duplex,7,0,"under 3,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+duplex,new duplex,7,1,"3,000 - 4,999 sf",last_12_months,2025-12,2026-11,3,8,,,,,true
+duplex,new duplex,7,1,"3,000 - 4,999 sf",prior_12_months,2024-12,2025-11,5,11,,,,,true
+duplex,new duplex,7,1,"3,000 - 4,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+duplex,new duplex,7,2,"5,000 sf and up",last_12_months,2025-12,2026-11,2,4,,,,,true
+duplex,new duplex,7,2,"5,000 sf and up",prior_12_months,2024-12,2025-11,1,2,,,,,true
+duplex,new duplex,7,2,"5,000 sf and up",two_years_before,2023-12,2024-11,1,1,,,,,true
+duplex,new duplex,8,any,any size,last_12_months,2025-12,2026-11,1,2,,,,,true
+duplex,new duplex,8,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+duplex,new duplex,8,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+duplex,new duplex,8,0,"under 3,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+duplex,new duplex,8,0,"under 3,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+duplex,new duplex,8,0,"under 3,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+duplex,new duplex,8,1,"3,000 - 4,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+duplex,new duplex,8,1,"3,000 - 4,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+duplex,new duplex,8,1,"3,000 - 4,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+duplex,new duplex,8,2,"5,000 sf and up",last_12_months,2025-12,2026-11,1,2,,,,,true
+duplex,new duplex,8,2,"5,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+duplex,new duplex,8,2,"5,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+duplex,new duplex,9,any,any size,last_12_months,2025-12,2026-11,5,13,,,,,true
+duplex,new duplex,9,any,any size,prior_12_months,2024-12,2025-11,6,14,,,,,true
+duplex,new duplex,9,any,any size,two_years_before,2023-12,2024-11,3,4,,,,,true
+duplex,new duplex,9,0,"under 3,000 sf",last_12_months,2025-12,2026-11,3,7,,,,,true
+duplex,new duplex,9,0,"under 3,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+duplex,new duplex,9,0,"under 3,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+duplex,new duplex,9,1,"3,000 - 4,999 sf",last_12_months,2025-12,2026-11,1,2,,,,,true
+duplex,new duplex,9,1,"3,000 - 4,999 sf",prior_12_months,2024-12,2025-11,2,5,,,,,true
+duplex,new duplex,9,1,"3,000 - 4,999 sf",two_years_before,2023-12,2024-11,1,1,,,,,true
+duplex,new duplex,9,2,"5,000 sf and up",last_12_months,2025-12,2026-11,1,4,,,,,true
+duplex,new duplex,9,2,"5,000 sf and up",prior_12_months,2024-12,2025-11,4,9,,,,,true
+duplex,new duplex,9,2,"5,000 sf and up",two_years_before,2023-12,2024-11,2,3,,,,,true
+duplex,new duplex,10,any,any size,last_12_months,2025-12,2026-11,15,28,112,92,253,0.0,false
+duplex,new duplex,10,any,any size,prior_12_months,2024-12,2025-11,12,23,116,89,138,0.0,false
+duplex,new duplex,10,any,any size,two_years_before,2023-12,2024-11,3,5,,,,,true
+duplex,new duplex,10,0,"under 3,000 sf",last_12_months,2025-12,2026-11,5,7,,,,,true
+duplex,new duplex,10,0,"under 3,000 sf",prior_12_months,2024-12,2025-11,2,3,,,,,true
+duplex,new duplex,10,0,"under 3,000 sf",two_years_before,2023-12,2024-11,1,1,,,,,true
+duplex,new duplex,10,1,"3,000 - 4,999 sf",last_12_months,2025-12,2026-11,4,9,,,,,true
+duplex,new duplex,10,1,"3,000 - 4,999 sf",prior_12_months,2024-12,2025-11,4,8,,,,,true
+duplex,new duplex,10,1,"3,000 - 4,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+duplex,new duplex,10,2,"5,000 sf and up",last_12_months,2025-12,2026-11,6,12,,,,,true
+duplex,new duplex,10,2,"5,000 sf and up",prior_12_months,2024-12,2025-11,6,12,,,,,true
+duplex,new duplex,10,2,"5,000 sf and up",two_years_before,2023-12,2024-11,2,4,,,,,true
+plex,new 3- or 4-unit building,all,any,any size,last_12_months,2025-12,2026-11,4,6,,,,,true
+plex,new 3- or 4-unit building,all,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,all,any,any size,two_years_before,2023-12,2024-11,1,2,,,,,true
+plex,new 3- or 4-unit building,all,0,"under 4,000 sf",last_12_months,2025-12,2026-11,3,3,,,,,true
+plex,new 3- or 4-unit building,all,0,"under 4,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,all,0,"under 4,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,all,1,"4,000 sf and up",last_12_months,2025-12,2026-11,1,3,,,,,true
+plex,new 3- or 4-unit building,all,1,"4,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,all,1,"4,000 sf and up",two_years_before,2023-12,2024-11,1,2,,,,,true
+plex,new 3- or 4-unit building,1,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,1,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,1,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,1,0,"under 4,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,1,0,"under 4,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,1,0,"under 4,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,1,1,"4,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,1,1,"4,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,1,1,"4,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,2,any,any size,last_12_months,2025-12,2026-11,2,2,,,,,true
+plex,new 3- or 4-unit building,2,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,2,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,2,0,"under 4,000 sf",last_12_months,2025-12,2026-11,2,2,,,,,true
+plex,new 3- or 4-unit building,2,0,"under 4,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,2,0,"under 4,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,2,1,"4,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,2,1,"4,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,2,1,"4,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,3,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,3,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,3,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,3,0,"under 4,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,3,0,"under 4,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,3,0,"under 4,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,3,1,"4,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,3,1,"4,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,3,1,"4,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,4,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,4,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,4,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,4,0,"under 4,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,4,0,"under 4,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,4,0,"under 4,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,4,1,"4,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,4,1,"4,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,4,1,"4,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,5,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,5,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,5,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,5,0,"under 4,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,5,0,"under 4,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,5,0,"under 4,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,5,1,"4,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,5,1,"4,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,5,1,"4,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,6,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,6,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,6,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,6,0,"under 4,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,6,0,"under 4,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,6,0,"under 4,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,6,1,"4,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,6,1,"4,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,6,1,"4,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,7,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,7,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,7,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,7,0,"under 4,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,7,0,"under 4,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,7,0,"under 4,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,7,1,"4,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,7,1,"4,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,7,1,"4,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,8,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,8,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,8,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,8,0,"under 4,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,8,0,"under 4,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,8,0,"under 4,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,8,1,"4,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,8,1,"4,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,8,1,"4,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,9,any,any size,last_12_months,2025-12,2026-11,1,1,,,,,true
+plex,new 3- or 4-unit building,9,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,9,any,any size,two_years_before,2023-12,2024-11,1,2,,,,,true
+plex,new 3- or 4-unit building,9,0,"under 4,000 sf",last_12_months,2025-12,2026-11,1,1,,,,,true
+plex,new 3- or 4-unit building,9,0,"under 4,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,9,0,"under 4,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,9,1,"4,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,9,1,"4,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,9,1,"4,000 sf and up",two_years_before,2023-12,2024-11,1,2,,,,,true
+plex,new 3- or 4-unit building,10,any,any size,last_12_months,2025-12,2026-11,1,3,,,,,true
+plex,new 3- or 4-unit building,10,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,10,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,10,0,"under 4,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+plex,new 3- or 4-unit building,10,0,"under 4,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,10,0,"under 4,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+plex,new 3- or 4-unit building,10,1,"4,000 sf and up",last_12_months,2025-12,2026-11,1,3,,,,,true
+plex,new 3- or 4-unit building,10,1,"4,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+plex,new 3- or 4-unit building,10,1,"4,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+apartments,new apartment building (5+ units),all,any,any size,last_12_months,2025-12,2026-11,28,244,368,288,596,0.0,false
+apartments,new apartment building (5+ units),all,any,any size,prior_12_months,2024-12,2025-11,27,186,357,146,636,0.0,false
+apartments,new apartment building (5+ units),all,any,any size,two_years_before,2023-12,2024-11,42,288,360,183,593,0.024,false
+apartments,new apartment building (5+ units),all,0,"under 25,000 sf",last_12_months,2025-12,2026-11,2,5,,,,,true
+apartments,new apartment building (5+ units),all,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,3,6,,,,,true
+apartments,new apartment building (5+ units),all,0,"under 25,000 sf",two_years_before,2023-12,2024-11,4,13,,,,,true
+apartments,new apartment building (5+ units),all,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,3,3,,,,,true
+apartments,new apartment building (5+ units),all,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,3,4,,,,,true
+apartments,new apartment building (5+ units),all,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,9,18,,,,,true
+apartments,new apartment building (5+ units),all,2,"100,000 sf and up",last_12_months,2025-12,2026-11,21,224,392,299,870,0.0,false
+apartments,new apartment building (5+ units),all,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,21,176,357,113,655,0.0,false
+apartments,new apartment building (5+ units),all,2,"100,000 sf and up",two_years_before,2023-12,2024-11,29,257,380,284,544,0.0,false
+apartments,new apartment building (5+ units),1,any,any size,last_12_months,2025-12,2026-11,3,8,,,,,true
+apartments,new apartment building (5+ units),1,any,any size,prior_12_months,2024-12,2025-11,2,15,,,,,true
+apartments,new apartment building (5+ units),1,any,any size,two_years_before,2023-12,2024-11,5,59,,,,,true
+apartments,new apartment building (5+ units),1,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),1,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,1,3,,,,,true
+apartments,new apartment building (5+ units),1,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+apartments,new apartment building (5+ units),1,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,1,1,,,,,true
+apartments,new apartment building (5+ units),1,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),1,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+apartments,new apartment building (5+ units),1,2,"100,000 sf and up",last_12_months,2025-12,2026-11,2,7,,,,,true
+apartments,new apartment building (5+ units),1,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,1,12,,,,,true
+apartments,new apartment building (5+ units),1,2,"100,000 sf and up",two_years_before,2023-12,2024-11,5,59,,,,,true
+apartments,new apartment building (5+ units),2,any,any size,last_12_months,2025-12,2026-11,4,26,,,,,true
+apartments,new apartment building (5+ units),2,any,any size,prior_12_months,2024-12,2025-11,4,22,,,,,true
+apartments,new apartment building (5+ units),2,any,any size,two_years_before,2023-12,2024-11,5,60,,,,,true
+apartments,new apartment building (5+ units),2,0,"under 25,000 sf",last_12_months,2025-12,2026-11,1,4,,,,,true
+apartments,new apartment building (5+ units),2,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,1,2,,,,,true
+apartments,new apartment building (5+ units),2,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+apartments,new apartment building (5+ units),2,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),2,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,1,1,,,,,true
+apartments,new apartment building (5+ units),2,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+apartments,new apartment building (5+ units),2,2,"100,000 sf and up",last_12_months,2025-12,2026-11,3,22,,,,,true
+apartments,new apartment building (5+ units),2,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,2,19,,,,,true
+apartments,new apartment building (5+ units),2,2,"100,000 sf and up",two_years_before,2023-12,2024-11,5,60,,,,,true
+apartments,new apartment building (5+ units),3,any,any size,last_12_months,2025-12,2026-11,5,20,,,,,true
+apartments,new apartment building (5+ units),3,any,any size,prior_12_months,2024-12,2025-11,7,27,,,,,true
+apartments,new apartment building (5+ units),3,any,any size,two_years_before,2023-12,2024-11,7,29,,,,,true
+apartments,new apartment building (5+ units),3,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),3,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),3,0,"under 25,000 sf",two_years_before,2023-12,2024-11,1,2,,,,,true
+apartments,new apartment building (5+ units),3,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,1,1,,,,,true
+apartments,new apartment building (5+ units),3,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,1,1,,,,,true
+apartments,new apartment building (5+ units),3,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,3,7,,,,,true
+apartments,new apartment building (5+ units),3,2,"100,000 sf and up",last_12_months,2025-12,2026-11,2,7,,,,,true
+apartments,new apartment building (5+ units),3,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,6,26,,,,,true
+apartments,new apartment building (5+ units),3,2,"100,000 sf and up",two_years_before,2023-12,2024-11,3,20,,,,,true
+apartments,new apartment building (5+ units),4,any,any size,last_12_months,2025-12,2026-11,4,27,,,,,true
+apartments,new apartment building (5+ units),4,any,any size,prior_12_months,2024-12,2025-11,2,15,,,,,true
+apartments,new apartment building (5+ units),4,any,any size,two_years_before,2023-12,2024-11,2,7,,,,,true
+apartments,new apartment building (5+ units),4,0,"under 25,000 sf",last_12_months,2025-12,2026-11,1,1,,,,,true
+apartments,new apartment building (5+ units),4,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),4,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+apartments,new apartment building (5+ units),4,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,1,1,,,,,true
+apartments,new apartment building (5+ units),4,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),4,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,1,1,,,,,true
+apartments,new apartment building (5+ units),4,2,"100,000 sf and up",last_12_months,2025-12,2026-11,2,25,,,,,true
+apartments,new apartment building (5+ units),4,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,2,15,,,,,true
+apartments,new apartment building (5+ units),4,2,"100,000 sf and up",two_years_before,2023-12,2024-11,1,6,,,,,true
+apartments,new apartment building (5+ units),5,any,any size,last_12_months,2025-12,2026-11,1,9,,,,,true
+apartments,new apartment building (5+ units),5,any,any size,prior_12_months,2024-12,2025-11,2,14,,,,,true
+apartments,new apartment building (5+ units),5,any,any size,two_years_before,2023-12,2024-11,3,29,,,,,true
+apartments,new apartment building (5+ units),5,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),5,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),5,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+apartments,new apartment building (5+ units),5,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),5,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),5,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+apartments,new apartment building (5+ units),5,2,"100,000 sf and up",last_12_months,2025-12,2026-11,1,9,,,,,true
+apartments,new apartment building (5+ units),5,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,2,14,,,,,true
+apartments,new apartment building (5+ units),5,2,"100,000 sf and up",two_years_before,2023-12,2024-11,3,29,,,,,true
+apartments,new apartment building (5+ units),6,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),6,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),6,any,any size,two_years_before,2023-12,2024-11,3,10,,,,,true
+apartments,new apartment building (5+ units),6,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),6,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),6,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+apartments,new apartment building (5+ units),6,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),6,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),6,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,1,1,,,,,true
+apartments,new apartment building (5+ units),6,2,"100,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),6,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),6,2,"100,000 sf and up",two_years_before,2023-12,2024-11,2,9,,,,,true
+apartments,new apartment building (5+ units),7,any,any size,last_12_months,2025-12,2026-11,4,31,,,,,true
+apartments,new apartment building (5+ units),7,any,any size,prior_12_months,2024-12,2025-11,3,10,,,,,true
+apartments,new apartment building (5+ units),7,any,any size,two_years_before,2023-12,2024-11,3,8,,,,,true
+apartments,new apartment building (5+ units),7,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),7,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),7,0,"under 25,000 sf",two_years_before,2023-12,2024-11,1,1,,,,,true
+apartments,new apartment building (5+ units),7,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),7,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),7,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+apartments,new apartment building (5+ units),7,2,"100,000 sf and up",last_12_months,2025-12,2026-11,4,31,,,,,true
+apartments,new apartment building (5+ units),7,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,3,10,,,,,true
+apartments,new apartment building (5+ units),7,2,"100,000 sf and up",two_years_before,2023-12,2024-11,2,7,,,,,true
+apartments,new apartment building (5+ units),8,any,any size,last_12_months,2025-12,2026-11,2,37,,,,,true
+apartments,new apartment building (5+ units),8,any,any size,prior_12_months,2024-12,2025-11,1,9,,,,,true
+apartments,new apartment building (5+ units),8,any,any size,two_years_before,2023-12,2024-11,1,9,,,,,true
+apartments,new apartment building (5+ units),8,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),8,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),8,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+apartments,new apartment building (5+ units),8,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),8,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),8,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+apartments,new apartment building (5+ units),8,2,"100,000 sf and up",last_12_months,2025-12,2026-11,2,37,,,,,true
+apartments,new apartment building (5+ units),8,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,1,9,,,,,true
+apartments,new apartment building (5+ units),8,2,"100,000 sf and up",two_years_before,2023-12,2024-11,1,9,,,,,true
+apartments,new apartment building (5+ units),9,any,any size,last_12_months,2025-12,2026-11,4,61,,,,,true
+apartments,new apartment building (5+ units),9,any,any size,prior_12_months,2024-12,2025-11,3,65,,,,,true
+apartments,new apartment building (5+ units),9,any,any size,two_years_before,2023-12,2024-11,8,51,,,,,true
+apartments,new apartment building (5+ units),9,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),9,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,1,1,,,,,true
+apartments,new apartment building (5+ units),9,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+apartments,new apartment building (5+ units),9,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),9,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),9,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,3,3,,,,,true
+apartments,new apartment building (5+ units),9,2,"100,000 sf and up",last_12_months,2025-12,2026-11,4,61,,,,,true
+apartments,new apartment building (5+ units),9,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,2,64,,,,,true
+apartments,new apartment building (5+ units),9,2,"100,000 sf and up",two_years_before,2023-12,2024-11,5,48,,,,,true
+apartments,new apartment building (5+ units),10,any,any size,last_12_months,2025-12,2026-11,1,25,,,,,true
+apartments,new apartment building (5+ units),10,any,any size,prior_12_months,2024-12,2025-11,2,7,,,,,true
+apartments,new apartment building (5+ units),10,any,any size,two_years_before,2023-12,2024-11,5,26,,,,,true
+apartments,new apartment building (5+ units),10,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),10,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),10,0,"under 25,000 sf",two_years_before,2023-12,2024-11,2,10,,,,,true
+apartments,new apartment building (5+ units),10,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+apartments,new apartment building (5+ units),10,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+apartments,new apartment building (5+ units),10,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,1,6,,,,,true
+apartments,new apartment building (5+ units),10,2,"100,000 sf and up",last_12_months,2025-12,2026-11,1,25,,,,,true
+apartments,new apartment building (5+ units),10,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,2,7,,,,,true
+apartments,new apartment building (5+ units),10,2,"100,000 sf and up",two_years_before,2023-12,2024-11,2,10,,,,,true
+mixed,new mixed-use building,all,any,any size,last_12_months,2025-12,2026-11,4,11,,,,,true
+mixed,new mixed-use building,all,any,any size,prior_12_months,2024-12,2025-11,2,2,,,,,true
+mixed,new mixed-use building,all,any,any size,two_years_before,2023-12,2024-11,1,1,,,,,true
+mixed,new mixed-use building,all,0,"under 25,000 sf",last_12_months,2025-12,2026-11,3,3,,,,,true
+mixed,new mixed-use building,all,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,1,1,,,,,true
+mixed,new mixed-use building,all,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,all,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,all,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,all,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,1,1,,,,,true
+mixed,new mixed-use building,all,2,"100,000 sf and up",last_12_months,2025-12,2026-11,1,8,,,,,true
+mixed,new mixed-use building,all,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,1,1,,,,,true
+mixed,new mixed-use building,all,2,"100,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,1,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,1,any,any size,prior_12_months,2024-12,2025-11,1,1,,,,,true
+mixed,new mixed-use building,1,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,1,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,1,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,1,1,,,,,true
+mixed,new mixed-use building,1,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,1,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,1,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,1,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,1,2,"100,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,1,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,1,2,"100,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,2,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,2,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,2,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,2,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,2,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,2,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,2,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,2,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,2,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,2,2,"100,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,2,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,2,2,"100,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,3,any,any size,last_12_months,2025-12,2026-11,3,3,,,,,true
+mixed,new mixed-use building,3,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,3,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,3,0,"under 25,000 sf",last_12_months,2025-12,2026-11,3,3,,,,,true
+mixed,new mixed-use building,3,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,3,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,3,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,3,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,3,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,3,2,"100,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,3,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,3,2,"100,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,4,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,4,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,4,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,4,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,4,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,4,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,4,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,4,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,4,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,4,2,"100,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,4,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,4,2,"100,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,5,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,5,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,5,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,5,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,5,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,5,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,5,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,5,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,5,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,5,2,"100,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,5,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,5,2,"100,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,6,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,6,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,6,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,6,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,6,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,6,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,6,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,6,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,6,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,6,2,"100,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,6,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,6,2,"100,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,7,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,7,any,any size,prior_12_months,2024-12,2025-11,1,1,,,,,true
+mixed,new mixed-use building,7,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,7,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,7,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,7,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,7,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,7,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,7,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,7,2,"100,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,7,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,1,1,,,,,true
+mixed,new mixed-use building,7,2,"100,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,8,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,8,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,8,any,any size,two_years_before,2023-12,2024-11,1,1,,,,,true
+mixed,new mixed-use building,8,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,8,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,8,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,8,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,8,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,8,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,1,1,,,,,true
+mixed,new mixed-use building,8,2,"100,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,8,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,8,2,"100,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,9,any,any size,last_12_months,2025-12,2026-11,1,8,,,,,true
+mixed,new mixed-use building,9,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,9,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,9,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,9,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,9,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,9,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,9,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,9,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,9,2,"100,000 sf and up",last_12_months,2025-12,2026-11,1,8,,,,,true
+mixed,new mixed-use building,9,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,9,2,"100,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,10,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,10,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,10,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,10,0,"under 25,000 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,10,0,"under 25,000 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,10,0,"under 25,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,10,1,"25,000 - 99,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,10,1,"25,000 - 99,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,10,1,"25,000 - 99,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+mixed,new mixed-use building,10,2,"100,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+mixed,new mixed-use building,10,2,"100,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+mixed,new mixed-use building,10,2,"100,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+commercial,new commercial building,all,any,any size,last_12_months,2025-12,2026-11,118,216,210,102,445,0.0,false
+commercial,new commercial building,all,any,any size,prior_12_months,2024-12,2025-11,96,150,188,96,418,0.0,false
+commercial,new commercial building,all,any,any size,two_years_before,2023-12,2024-11,139,250,190,105,385,0.007,false
+commercial,new commercial building,all,0,"under 10,000 sf",last_12_months,2025-12,2026-11,58,69,218,108,518,0.0,false
+commercial,new commercial building,all,0,"under 10,000 sf",prior_12_months,2024-12,2025-11,53,71,136,73,329,0.0,false
+commercial,new commercial building,all,0,"under 10,000 sf",two_years_before,2023-12,2024-11,85,130,133,73,280,0.012,false
+commercial,new commercial building,all,1,"10,000 - 49,999 sf",last_12_months,2025-12,2026-11,35,68,202,125,352,0.0,false
+commercial,new commercial building,all,1,"10,000 - 49,999 sf",prior_12_months,2024-12,2025-11,20,28,260,194,431,0.0,false
+commercial,new commercial building,all,1,"10,000 - 49,999 sf",two_years_before,2023-12,2024-11,24,31,310,166,482,0.0,false
+commercial,new commercial building,all,2,"50,000 sf and up",last_12_months,2025-12,2026-11,25,79,235,92,401,0.0,false
+commercial,new commercial building,all,2,"50,000 sf and up",prior_12_months,2024-12,2025-11,22,50,204,142,612,0.0,false
+commercial,new commercial building,all,2,"50,000 sf and up",two_years_before,2023-12,2024-11,30,89,362,215,405,0.0,false
+commercial,new commercial building,1,any,any size,last_12_months,2025-12,2026-11,28,36,147,87,415,0.0,false
+commercial,new commercial building,1,any,any size,prior_12_months,2024-12,2025-11,20,38,230,154,390,0.0,false
+commercial,new commercial building,1,any,any size,two_years_before,2023-12,2024-11,44,48,244,113,394,0.0,false
+commercial,new commercial building,1,0,"under 10,000 sf",last_12_months,2025-12,2026-11,14,16,129,87,317,0.0,false
+commercial,new commercial building,1,0,"under 10,000 sf",prior_12_months,2024-12,2025-11,10,14,242,83,405,0.0,false
+commercial,new commercial building,1,0,"under 10,000 sf",two_years_before,2023-12,2024-11,20,24,159,67,254,0.0,false
+commercial,new commercial building,1,1,"10,000 - 49,999 sf",last_12_months,2025-12,2026-11,6,9,,,,,true
+commercial,new commercial building,1,1,"10,000 - 49,999 sf",prior_12_months,2024-12,2025-11,4,6,,,,,true
+commercial,new commercial building,1,1,"10,000 - 49,999 sf",two_years_before,2023-12,2024-11,8,8,,,,,true
+commercial,new commercial building,1,2,"50,000 sf and up",last_12_months,2025-12,2026-11,8,11,,,,,true
+commercial,new commercial building,1,2,"50,000 sf and up",prior_12_months,2024-12,2025-11,6,18,,,,,true
+commercial,new commercial building,1,2,"50,000 sf and up",two_years_before,2023-12,2024-11,16,16,371,218,385,0.0,false
+commercial,new commercial building,2,any,any size,last_12_months,2025-12,2026-11,29,36,260,92,379,0.0,false
+commercial,new commercial building,2,any,any size,prior_12_months,2024-12,2025-11,24,42,270,176,517,0.0,false
+commercial,new commercial building,2,any,any size,two_years_before,2023-12,2024-11,24,52,184,110,350,0.0,false
+commercial,new commercial building,2,0,"under 10,000 sf",last_12_months,2025-12,2026-11,11,13,376,116,538,0.0,false
+commercial,new commercial building,2,0,"under 10,000 sf",prior_12_months,2024-12,2025-11,12,14,188,94,289,0.0,false
+commercial,new commercial building,2,0,"under 10,000 sf",two_years_before,2023-12,2024-11,17,38,110,106,391,0.0,false
+commercial,new commercial building,2,1,"10,000 - 49,999 sf",last_12_months,2025-12,2026-11,11,13,322,228,842,0.0,false
+commercial,new commercial building,2,1,"10,000 - 49,999 sf",prior_12_months,2024-12,2025-11,7,7,,,,,true
+commercial,new commercial building,2,1,"10,000 - 49,999 sf",two_years_before,2023-12,2024-11,5,9,,,,,true
+commercial,new commercial building,2,2,"50,000 sf and up",last_12_months,2025-12,2026-11,7,10,,,,,true
+commercial,new commercial building,2,2,"50,000 sf and up",prior_12_months,2024-12,2025-11,5,21,,,,,true
+commercial,new commercial building,2,2,"50,000 sf and up",two_years_before,2023-12,2024-11,2,5,,,,,true
+commercial,new commercial building,3,any,any size,last_12_months,2025-12,2026-11,9,9,,,,,true
+commercial,new commercial building,3,any,any size,prior_12_months,2024-12,2025-11,15,26,123,88,324,0.0,false
+commercial,new commercial building,3,any,any size,two_years_before,2023-12,2024-11,12,18,186,59,238,0.083,false
+commercial,new commercial building,3,0,"under 10,000 sf",last_12_months,2025-12,2026-11,7,7,,,,,true
+commercial,new commercial building,3,0,"under 10,000 sf",prior_12_months,2024-12,2025-11,6,13,,,,,true
+commercial,new commercial building,3,0,"under 10,000 sf",two_years_before,2023-12,2024-11,7,12,,,,,true
+commercial,new commercial building,3,1,"10,000 - 49,999 sf",last_12_months,2025-12,2026-11,1,1,,,,,true
+commercial,new commercial building,3,1,"10,000 - 49,999 sf",prior_12_months,2024-12,2025-11,3,7,,,,,true
+commercial,new commercial building,3,1,"10,000 - 49,999 sf",two_years_before,2023-12,2024-11,3,4,,,,,true
+commercial,new commercial building,3,2,"50,000 sf and up",last_12_months,2025-12,2026-11,1,1,,,,,true
+commercial,new commercial building,3,2,"50,000 sf and up",prior_12_months,2024-12,2025-11,6,6,,,,,true
+commercial,new commercial building,3,2,"50,000 sf and up",two_years_before,2023-12,2024-11,2,2,,,,,true
+commercial,new commercial building,4,any,any size,last_12_months,2025-12,2026-11,7,16,,,,,true
+commercial,new commercial building,4,any,any size,prior_12_months,2024-12,2025-11,5,7,,,,,true
+commercial,new commercial building,4,any,any size,two_years_before,2023-12,2024-11,20,33,98,81,148,0.0,false
+commercial,new commercial building,4,0,"under 10,000 sf",last_12_months,2025-12,2026-11,2,2,,,,,true
+commercial,new commercial building,4,0,"under 10,000 sf",prior_12_months,2024-12,2025-11,2,2,,,,,true
+commercial,new commercial building,4,0,"under 10,000 sf",two_years_before,2023-12,2024-11,19,31,91,81,146,0.0,false
+commercial,new commercial building,4,1,"10,000 - 49,999 sf",last_12_months,2025-12,2026-11,3,9,,,,,true
+commercial,new commercial building,4,1,"10,000 - 49,999 sf",prior_12_months,2024-12,2025-11,1,3,,,,,true
+commercial,new commercial building,4,1,"10,000 - 49,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+commercial,new commercial building,4,2,"50,000 sf and up",last_12_months,2025-12,2026-11,2,5,,,,,true
+commercial,new commercial building,4,2,"50,000 sf and up",prior_12_months,2024-12,2025-11,2,2,,,,,true
+commercial,new commercial building,4,2,"50,000 sf and up",two_years_before,2023-12,2024-11,1,2,,,,,true
+commercial,new commercial building,5,any,any size,last_12_months,2025-12,2026-11,8,28,,,,,true
+commercial,new commercial building,5,any,any size,prior_12_months,2024-12,2025-11,4,5,,,,,true
+commercial,new commercial building,5,any,any size,two_years_before,2023-12,2024-11,7,7,,,,,true
+commercial,new commercial building,5,0,"under 10,000 sf",last_12_months,2025-12,2026-11,4,5,,,,,true
+commercial,new commercial building,5,0,"under 10,000 sf",prior_12_months,2024-12,2025-11,4,5,,,,,true
+commercial,new commercial building,5,0,"under 10,000 sf",two_years_before,2023-12,2024-11,6,6,,,,,true
+commercial,new commercial building,5,1,"10,000 - 49,999 sf",last_12_months,2025-12,2026-11,3,20,,,,,true
+commercial,new commercial building,5,1,"10,000 - 49,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+commercial,new commercial building,5,1,"10,000 - 49,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+commercial,new commercial building,5,2,"50,000 sf and up",last_12_months,2025-12,2026-11,1,3,,,,,true
+commercial,new commercial building,5,2,"50,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+commercial,new commercial building,5,2,"50,000 sf and up",two_years_before,2023-12,2024-11,1,1,,,,,true
+commercial,new commercial building,6,any,any size,last_12_months,2025-12,2026-11,5,5,,,,,true
+commercial,new commercial building,6,any,any size,prior_12_months,2024-12,2025-11,1,1,,,,,true
+commercial,new commercial building,6,any,any size,two_years_before,2023-12,2024-11,2,4,,,,,true
+commercial,new commercial building,6,0,"under 10,000 sf",last_12_months,2025-12,2026-11,4,4,,,,,true
+commercial,new commercial building,6,0,"under 10,000 sf",prior_12_months,2024-12,2025-11,1,1,,,,,true
+commercial,new commercial building,6,0,"under 10,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+commercial,new commercial building,6,1,"10,000 - 49,999 sf",last_12_months,2025-12,2026-11,1,1,,,,,true
+commercial,new commercial building,6,1,"10,000 - 49,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+commercial,new commercial building,6,1,"10,000 - 49,999 sf",two_years_before,2023-12,2024-11,1,1,,,,,true
+commercial,new commercial building,6,2,"50,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+commercial,new commercial building,6,2,"50,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+commercial,new commercial building,6,2,"50,000 sf and up",two_years_before,2023-12,2024-11,1,3,,,,,true
+commercial,new commercial building,7,any,any size,last_12_months,2025-12,2026-11,14,17,336,204,2587,0.0,false
+commercial,new commercial building,7,any,any size,prior_12_months,2024-12,2025-11,14,14,458,151,929,0.0,false
+commercial,new commercial building,7,any,any size,two_years_before,2023-12,2024-11,10,13,372,179,520,0.0,false
+commercial,new commercial building,7,0,"under 10,000 sf",last_12_months,2025-12,2026-11,10,10,2586,259,2621,0.0,false
+commercial,new commercial building,7,0,"under 10,000 sf",prior_12_months,2024-12,2025-11,9,9,,,,,true
+commercial,new commercial building,7,0,"under 10,000 sf",two_years_before,2023-12,2024-11,6,8,,,,,true
+commercial,new commercial building,7,1,"10,000 - 49,999 sf",last_12_months,2025-12,2026-11,3,6,,,,,true
+commercial,new commercial building,7,1,"10,000 - 49,999 sf",prior_12_months,2024-12,2025-11,2,2,,,,,true
+commercial,new commercial building,7,1,"10,000 - 49,999 sf",two_years_before,2023-12,2024-11,3,4,,,,,true
+commercial,new commercial building,7,2,"50,000 sf and up",last_12_months,2025-12,2026-11,1,1,,,,,true
+commercial,new commercial building,7,2,"50,000 sf and up",prior_12_months,2024-12,2025-11,3,3,,,,,true
+commercial,new commercial building,7,2,"50,000 sf and up",two_years_before,2023-12,2024-11,1,1,,,,,true
+commercial,new commercial building,8,any,any size,last_12_months,2025-12,2026-11,5,8,,,,,true
+commercial,new commercial building,8,any,any size,prior_12_months,2024-12,2025-11,4,7,,,,,true
+commercial,new commercial building,8,any,any size,two_years_before,2023-12,2024-11,8,9,,,,,true
+commercial,new commercial building,8,0,"under 10,000 sf",last_12_months,2025-12,2026-11,1,1,,,,,true
+commercial,new commercial building,8,0,"under 10,000 sf",prior_12_months,2024-12,2025-11,3,6,,,,,true
+commercial,new commercial building,8,0,"under 10,000 sf",two_years_before,2023-12,2024-11,4,4,,,,,true
+commercial,new commercial building,8,1,"10,000 - 49,999 sf",last_12_months,2025-12,2026-11,3,3,,,,,true
+commercial,new commercial building,8,1,"10,000 - 49,999 sf",prior_12_months,2024-12,2025-11,1,1,,,,,true
+commercial,new commercial building,8,1,"10,000 - 49,999 sf",two_years_before,2023-12,2024-11,2,3,,,,,true
+commercial,new commercial building,8,2,"50,000 sf and up",last_12_months,2025-12,2026-11,1,4,,,,,true
+commercial,new commercial building,8,2,"50,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+commercial,new commercial building,8,2,"50,000 sf and up",two_years_before,2023-12,2024-11,2,2,,,,,true
+commercial,new commercial building,9,any,any size,last_12_months,2025-12,2026-11,6,46,,,,,true
+commercial,new commercial building,9,any,any size,prior_12_months,2024-12,2025-11,4,4,,,,,true
+commercial,new commercial building,9,any,any size,two_years_before,2023-12,2024-11,4,57,,,,,true
+commercial,new commercial building,9,0,"under 10,000 sf",last_12_months,2025-12,2026-11,1,4,,,,,true
+commercial,new commercial building,9,0,"under 10,000 sf",prior_12_months,2024-12,2025-11,3,3,,,,,true
+commercial,new commercial building,9,0,"under 10,000 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+commercial,new commercial building,9,1,"10,000 - 49,999 sf",last_12_months,2025-12,2026-11,2,2,,,,,true
+commercial,new commercial building,9,1,"10,000 - 49,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+commercial,new commercial building,9,1,"10,000 - 49,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+commercial,new commercial building,9,2,"50,000 sf and up",last_12_months,2025-12,2026-11,3,40,,,,,true
+commercial,new commercial building,9,2,"50,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+commercial,new commercial building,9,2,"50,000 sf and up",two_years_before,2023-12,2024-11,4,57,,,,,true
+commercial,new commercial building,10,any,any size,last_12_months,2025-12,2026-11,7,15,,,,,true
+commercial,new commercial building,10,any,any size,prior_12_months,2024-12,2025-11,5,6,,,,,true
+commercial,new commercial building,10,any,any size,two_years_before,2023-12,2024-11,6,7,,,,,true
+commercial,new commercial building,10,0,"under 10,000 sf",last_12_months,2025-12,2026-11,4,7,,,,,true
+commercial,new commercial building,10,0,"under 10,000 sf",prior_12_months,2024-12,2025-11,3,4,,,,,true
+commercial,new commercial building,10,0,"under 10,000 sf",two_years_before,2023-12,2024-11,5,6,,,,,true
+commercial,new commercial building,10,1,"10,000 - 49,999 sf",last_12_months,2025-12,2026-11,2,4,,,,,true
+commercial,new commercial building,10,1,"10,000 - 49,999 sf",prior_12_months,2024-12,2025-11,2,2,,,,,true
+commercial,new commercial building,10,1,"10,000 - 49,999 sf",two_years_before,2023-12,2024-11,1,1,,,,,true
+commercial,new commercial building,10,2,"50,000 sf and up",last_12_months,2025-12,2026-11,1,4,,,,,true
+commercial,new commercial building,10,2,"50,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+commercial,new commercial building,10,2,"50,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+addition,addition to a house,all,any,any size,last_12_months,2025-12,2026-11,1110,1134,65,35,121,0.0,false
+addition,addition to a house,all,any,any size,prior_12_months,2024-12,2025-11,1118,1151,76,42,153,0.0,false
+addition,addition to a house,all,any,any size,two_years_before,2023-12,2024-11,1138,1163,74,39,144,0.0,false
+addition,addition to a house,all,0,under 300 sf,last_12_months,2025-12,2026-11,256,259,74,45,127,0.0,false
+addition,addition to a house,all,0,under 300 sf,prior_12_months,2024-12,2025-11,267,272,87,54,174,0.0,false
+addition,addition to a house,all,0,under 300 sf,two_years_before,2023-12,2024-11,268,277,83,50,140,0.0,false
+addition,addition to a house,all,1,300 - 999 sf,last_12_months,2025-12,2026-11,320,330,81,54,141,0.0,false
+addition,addition to a house,all,1,300 - 999 sf,prior_12_months,2024-12,2025-11,315,323,112,63,210,0.0,false
+addition,addition to a house,all,1,300 - 999 sf,two_years_before,2023-12,2024-11,336,347,96,57,174,0.0,false
+addition,addition to a house,all,2,"1,000 sf and up",last_12_months,2025-12,2026-11,149,159,104,67,206,0.0,false
+addition,addition to a house,all,2,"1,000 sf and up",prior_12_months,2024-12,2025-11,147,155,109,70,215,0.0,false
+addition,addition to a house,all,2,"1,000 sf and up",two_years_before,2023-12,2024-11,157,161,130,77,265,0.0,false
+addition,addition to a house,1,any,any size,last_12_months,2025-12,2026-11,86,87,68,34,121,0.0,false
+addition,addition to a house,1,any,any size,prior_12_months,2024-12,2025-11,86,90,70,46,159,0.0,false
+addition,addition to a house,1,any,any size,two_years_before,2023-12,2024-11,84,87,72,41,120,0.0,false
+addition,addition to a house,1,0,under 300 sf,last_12_months,2025-12,2026-11,25,26,112,42,162,0.0,false
+addition,addition to a house,1,0,under 300 sf,prior_12_months,2024-12,2025-11,19,20,70,48,92,0.0,false
+addition,addition to a house,1,0,under 300 sf,two_years_before,2023-12,2024-11,29,31,82,58,123,0.0,false
+addition,addition to a house,1,1,300 - 999 sf,last_12_months,2025-12,2026-11,25,25,71,36,106,0.0,false
+addition,addition to a house,1,1,300 - 999 sf,prior_12_months,2024-12,2025-11,26,27,143,62,312,0.0,false
+addition,addition to a house,1,1,300 - 999 sf,two_years_before,2023-12,2024-11,26,27,94,58,172,0.0,false
+addition,addition to a house,1,2,"1,000 sf and up",last_12_months,2025-12,2026-11,7,7,,,,,true
+addition,addition to a house,1,2,"1,000 sf and up",prior_12_months,2024-12,2025-11,8,8,,,,,true
+addition,addition to a house,1,2,"1,000 sf and up",two_years_before,2023-12,2024-11,5,5,,,,,true
+addition,addition to a house,2,any,any size,last_12_months,2025-12,2026-11,36,36,78,46,171,0.0,false
+addition,addition to a house,2,any,any size,prior_12_months,2024-12,2025-11,49,49,84,51,260,0.0,false
+addition,addition to a house,2,any,any size,two_years_before,2023-12,2024-11,30,30,82,41,190,0.0,false
+addition,addition to a house,2,0,under 300 sf,last_12_months,2025-12,2026-11,13,13,110,34,208,0.0,false
+addition,addition to a house,2,0,under 300 sf,prior_12_months,2024-12,2025-11,8,8,,,,,true
+addition,addition to a house,2,0,under 300 sf,two_years_before,2023-12,2024-11,10,10,94,38,224,0.0,false
+addition,addition to a house,2,1,300 - 999 sf,last_12_months,2025-12,2026-11,10,10,62,50,131,0.0,false
+addition,addition to a house,2,1,300 - 999 sf,prior_12_months,2024-12,2025-11,18,18,94,61,264,0.0,false
+addition,addition to a house,2,1,300 - 999 sf,two_years_before,2023-12,2024-11,11,11,125,58,428,0.0,false
+addition,addition to a house,2,2,"1,000 sf and up",last_12_months,2025-12,2026-11,2,2,,,,,true
+addition,addition to a house,2,2,"1,000 sf and up",prior_12_months,2024-12,2025-11,2,2,,,,,true
+addition,addition to a house,2,2,"1,000 sf and up",two_years_before,2023-12,2024-11,1,1,,,,,true
+addition,addition to a house,3,any,any size,last_12_months,2025-12,2026-11,62,63,70,44,116,0.0,false
+addition,addition to a house,3,any,any size,prior_12_months,2024-12,2025-11,70,74,98,61,188,0.0,false
+addition,addition to a house,3,any,any size,two_years_before,2023-12,2024-11,75,77,75,46,126,0.0,false
+addition,addition to a house,3,0,under 300 sf,last_12_months,2025-12,2026-11,19,19,75,58,170,0.0,false
+addition,addition to a house,3,0,under 300 sf,prior_12_months,2024-12,2025-11,20,20,62,44,106,0.0,false
+addition,addition to a house,3,0,under 300 sf,two_years_before,2023-12,2024-11,22,23,96,62,124,0.0,false
+addition,addition to a house,3,1,300 - 999 sf,last_12_months,2025-12,2026-11,20,21,80,63,172,0.0,false
+addition,addition to a house,3,1,300 - 999 sf,prior_12_months,2024-12,2025-11,27,29,110,85,248,0.0,false
+addition,addition to a house,3,1,300 - 999 sf,two_years_before,2023-12,2024-11,25,26,73,55,138,0.0,false
+addition,addition to a house,3,2,"1,000 sf and up",last_12_months,2025-12,2026-11,5,5,,,,,true
+addition,addition to a house,3,2,"1,000 sf and up",prior_12_months,2024-12,2025-11,10,11,96,81,140,0.0,false
+addition,addition to a house,3,2,"1,000 sf and up",two_years_before,2023-12,2024-11,9,9,,,,,true
+addition,addition to a house,4,any,any size,last_12_months,2025-12,2026-11,61,61,58,35,88,0.0,false
+addition,addition to a house,4,any,any size,prior_12_months,2024-12,2025-11,87,88,68,42,130,0.0,false
+addition,addition to a house,4,any,any size,two_years_before,2023-12,2024-11,82,83,55,35,146,0.0,false
+addition,addition to a house,4,0,under 300 sf,last_12_months,2025-12,2026-11,8,8,,,,,true
+addition,addition to a house,4,0,under 300 sf,prior_12_months,2024-12,2025-11,26,26,80,42,147,0.0,false
+addition,addition to a house,4,0,under 300 sf,two_years_before,2023-12,2024-11,18,18,48,32,97,0.0,false
+addition,addition to a house,4,1,300 - 999 sf,last_12_months,2025-12,2026-11,18,18,69,58,96,0.0,false
+addition,addition to a house,4,1,300 - 999 sf,prior_12_months,2024-12,2025-11,28,28,76,54,98,0.0,false
+addition,addition to a house,4,1,300 - 999 sf,two_years_before,2023-12,2024-11,29,30,107,53,235,0.0,false
+addition,addition to a house,4,2,"1,000 sf and up",last_12_months,2025-12,2026-11,10,10,116,78,166,0.0,false
+addition,addition to a house,4,2,"1,000 sf and up",prior_12_months,2024-12,2025-11,9,9,,,,,true
+addition,addition to a house,4,2,"1,000 sf and up",two_years_before,2023-12,2024-11,6,6,,,,,true
+addition,addition to a house,5,any,any size,last_12_months,2025-12,2026-11,118,118,64,34,119,0.0,false
+addition,addition to a house,5,any,any size,prior_12_months,2024-12,2025-11,106,107,70,36,163,0.0,false
+addition,addition to a house,5,any,any size,two_years_before,2023-12,2024-11,95,96,81,47,186,0.0,false
+addition,addition to a house,5,0,under 300 sf,last_12_months,2025-12,2026-11,31,31,62,42,110,0.0,false
+addition,addition to a house,5,0,under 300 sf,prior_12_months,2024-12,2025-11,31,31,81,36,172,0.0,false
+addition,addition to a house,5,0,under 300 sf,two_years_before,2023-12,2024-11,27,28,105,50,318,0.0,false
+addition,addition to a house,5,1,300 - 999 sf,last_12_months,2025-12,2026-11,41,41,92,54,136,0.0,false
+addition,addition to a house,5,1,300 - 999 sf,prior_12_months,2024-12,2025-11,22,23,84,59,142,0.0,false
+addition,addition to a house,5,1,300 - 999 sf,two_years_before,2023-12,2024-11,17,17,96,74,169,0.0,false
+addition,addition to a house,5,2,"1,000 sf and up",last_12_months,2025-12,2026-11,8,8,,,,,true
+addition,addition to a house,5,2,"1,000 sf and up",prior_12_months,2024-12,2025-11,16,16,176,102,327,0.0,false
+addition,addition to a house,5,2,"1,000 sf and up",two_years_before,2023-12,2024-11,17,17,126,94,189,0.0,false
+addition,addition to a house,6,any,any size,last_12_months,2025-12,2026-11,87,88,64,34,106,0.0,false
+addition,addition to a house,6,any,any size,prior_12_months,2024-12,2025-11,93,93,64,35,146,0.0,false
+addition,addition to a house,6,any,any size,two_years_before,2023-12,2024-11,71,71,63,39,107,0.0,false
+addition,addition to a house,6,0,under 300 sf,last_12_months,2025-12,2026-11,19,19,87,69,126,0.0,false
+addition,addition to a house,6,0,under 300 sf,prior_12_months,2024-12,2025-11,22,22,106,71,220,0.0,false
+addition,addition to a house,6,0,under 300 sf,two_years_before,2023-12,2024-11,17,17,66,47,106,0.0,false
+addition,addition to a house,6,1,300 - 999 sf,last_12_months,2025-12,2026-11,26,26,77,51,127,0.0,false
+addition,addition to a house,6,1,300 - 999 sf,prior_12_months,2024-12,2025-11,24,24,114,56,174,0.0,false
+addition,addition to a house,6,1,300 - 999 sf,two_years_before,2023-12,2024-11,19,19,67,52,93,0.0,false
+addition,addition to a house,6,2,"1,000 sf and up",last_12_months,2025-12,2026-11,10,11,76,65,171,0.0,false
+addition,addition to a house,6,2,"1,000 sf and up",prior_12_months,2024-12,2025-11,7,7,,,,,true
+addition,addition to a house,6,2,"1,000 sf and up",two_years_before,2023-12,2024-11,13,13,111,91,155,0.0,false
+addition,addition to a house,7,any,any size,last_12_months,2025-12,2026-11,125,125,65,42,118,0.0,false
+addition,addition to a house,7,any,any size,prior_12_months,2024-12,2025-11,124,127,69,36,114,0.0,false
+addition,addition to a house,7,any,any size,two_years_before,2023-12,2024-11,140,141,73,33,136,0.0,false
+addition,addition to a house,7,0,under 300 sf,last_12_months,2025-12,2026-11,37,37,87,43,118,0.0,false
+addition,addition to a house,7,0,under 300 sf,prior_12_months,2024-12,2025-11,33,34,82,58,129,0.0,false
+addition,addition to a house,7,0,under 300 sf,two_years_before,2023-12,2024-11,26,26,71,45,159,0.0,false
+addition,addition to a house,7,1,300 - 999 sf,last_12_months,2025-12,2026-11,34,34,70,50,116,0.0,false
+addition,addition to a house,7,1,300 - 999 sf,prior_12_months,2024-12,2025-11,30,30,94,68,134,0.0,false
+addition,addition to a house,7,1,300 - 999 sf,two_years_before,2023-12,2024-11,47,48,88,52,139,0.0,false
+addition,addition to a house,7,2,"1,000 sf and up",last_12_months,2025-12,2026-11,16,16,137,75,180,0.0,false
+addition,addition to a house,7,2,"1,000 sf and up",prior_12_months,2024-12,2025-11,17,17,74,48,105,0.0,false
+addition,addition to a house,7,2,"1,000 sf and up",two_years_before,2023-12,2024-11,27,27,127,67,268,0.0,false
+addition,addition to a house,8,any,any size,last_12_months,2025-12,2026-11,132,133,60,33,97,0.0,false
+addition,addition to a house,8,any,any size,prior_12_months,2024-12,2025-11,115,115,75,42,135,0.0,false
+addition,addition to a house,8,any,any size,two_years_before,2023-12,2024-11,139,140,75,44,130,0.0,false
+addition,addition to a house,8,0,under 300 sf,last_12_months,2025-12,2026-11,28,28,68,44,96,0.0,false
+addition,addition to a house,8,0,under 300 sf,prior_12_months,2024-12,2025-11,26,26,82,45,135,0.0,false
+addition,addition to a house,8,0,under 300 sf,two_years_before,2023-12,2024-11,30,30,78,59,172,0.0,false
+addition,addition to a house,8,1,300 - 999 sf,last_12_months,2025-12,2026-11,44,44,64,54,104,0.0,false
+addition,addition to a house,8,1,300 - 999 sf,prior_12_months,2024-12,2025-11,34,34,115,74,155,0.0,false
+addition,addition to a house,8,1,300 - 999 sf,two_years_before,2023-12,2024-11,44,45,112,73,156,0.0,false
+addition,addition to a house,8,2,"1,000 sf and up",last_12_months,2025-12,2026-11,18,19,73,57,158,0.0,false
+addition,addition to a house,8,2,"1,000 sf and up",prior_12_months,2024-12,2025-11,16,16,105,63,242,0.0,false
+addition,addition to a house,8,2,"1,000 sf and up",two_years_before,2023-12,2024-11,17,17,104,59,322,0.0,false
+addition,addition to a house,9,any,any size,last_12_months,2025-12,2026-11,109,119,84,48,157,0.0,false
+addition,addition to a house,9,any,any size,prior_12_months,2024-12,2025-11,133,144,78,43,146,0.0,false
+addition,addition to a house,9,any,any size,two_years_before,2023-12,2024-11,111,118,94,48,190,0.0,false
+addition,addition to a house,9,0,under 300 sf,last_12_months,2025-12,2026-11,27,27,64,50,140,0.0,false
+addition,addition to a house,9,0,under 300 sf,prior_12_months,2024-12,2025-11,33,34,68,61,144,0.0,false
+addition,addition to a house,9,0,under 300 sf,two_years_before,2023-12,2024-11,24,26,86,62,125,0.0,false
+addition,addition to a house,9,1,300 - 999 sf,last_12_months,2025-12,2026-11,28,32,140,70,269,0.0,false
+addition,addition to a house,9,1,300 - 999 sf,prior_12_months,2024-12,2025-11,38,40,112,72,250,0.0,false
+addition,addition to a house,9,1,300 - 999 sf,two_years_before,2023-12,2024-11,34,37,120,62,254,0.0,false
+addition,addition to a house,9,2,"1,000 sf and up",last_12_months,2025-12,2026-11,22,27,136,75,260,0.0,false
+addition,addition to a house,9,2,"1,000 sf and up",prior_12_months,2024-12,2025-11,23,25,106,78,154,0.0,false
+addition,addition to a house,9,2,"1,000 sf and up",two_years_before,2023-12,2024-11,16,18,288,132,369,0.0,false
+addition,addition to a house,10,any,any size,last_12_months,2025-12,2026-11,293,303,62,32,118,0.0,false
+addition,addition to a house,10,any,any size,prior_12_months,2024-12,2025-11,254,263,82,41,174,0.0,false
+addition,addition to a house,10,any,any size,two_years_before,2023-12,2024-11,310,319,74,35,152,0.0,false
+addition,addition to a house,10,0,under 300 sf,last_12_months,2025-12,2026-11,49,51,75,51,118,0.0,false
+addition,addition to a house,10,0,under 300 sf,prior_12_months,2024-12,2025-11,49,51,120,73,194,0.0,false
+addition,addition to a house,10,0,under 300 sf,two_years_before,2023-12,2024-11,64,67,88,60,152,0.0,false
+addition,addition to a house,10,1,300 - 999 sf,last_12_months,2025-12,2026-11,74,79,94,56,166,0.0,false
+addition,addition to a house,10,1,300 - 999 sf,prior_12_months,2024-12,2025-11,67,69,144,64,236,0.0,false
+addition,addition to a house,10,1,300 - 999 sf,two_years_before,2023-12,2024-11,84,87,104,60,178,0.0,false
+addition,addition to a house,10,2,"1,000 sf and up",last_12_months,2025-12,2026-11,50,53,100,64,251,0.0,false
+addition,addition to a house,10,2,"1,000 sf and up",prior_12_months,2024-12,2025-11,39,44,133,81,250,0.0,false
+addition,addition to a house,10,2,"1,000 sf and up",two_years_before,2023-12,2024-11,46,48,140,81,201,0.0,false
+remodel,house remodel or repair (no addition),all,any,any size,last_12_months,2025-12,2026-11,2720,2720,3,0,8,0.257,false
+remodel,house remodel or repair (no addition),all,any,any size,prior_12_months,2024-12,2025-11,2418,2418,3,0,13,0.261,false
+remodel,house remodel or repair (no addition),all,any,any size,two_years_before,2023-12,2024-11,2186,2189,2,0,8,0.319,false
+remodel,house remodel or repair (no addition),1,any,any size,last_12_months,2025-12,2026-11,428,428,2,0,6,0.285,false
+remodel,house remodel or repair (no addition),1,any,any size,prior_12_months,2024-12,2025-11,408,408,2,0,8,0.311,false
+remodel,house remodel or repair (no addition),1,any,any size,two_years_before,2023-12,2024-11,312,315,1,0,7,0.333,false
+remodel,house remodel or repair (no addition),2,any,any size,last_12_months,2025-12,2026-11,338,338,2,0,6,0.311,false
+remodel,house remodel or repair (no addition),2,any,any size,prior_12_months,2024-12,2025-11,281,281,2,0,7,0.317,false
+remodel,house remodel or repair (no addition),2,any,any size,two_years_before,2023-12,2024-11,221,221,2,0,6,0.348,false
+remodel,house remodel or repair (no addition),3,any,any size,last_12_months,2025-12,2026-11,178,178,4,1,9,0.208,false
+remodel,house remodel or repair (no addition),3,any,any size,prior_12_months,2024-12,2025-11,153,153,4,1,11,0.216,false
+remodel,house remodel or repair (no addition),3,any,any size,two_years_before,2023-12,2024-11,122,122,2,0,9,0.32,false
+remodel,house remodel or repair (no addition),4,any,any size,last_12_months,2025-12,2026-11,159,159,4,1,8,0.245,false
+remodel,house remodel or repair (no addition),4,any,any size,prior_12_months,2024-12,2025-11,151,151,5,1,14,0.225,false
+remodel,house remodel or repair (no addition),4,any,any size,two_years_before,2023-12,2024-11,156,156,2,0,8,0.378,false
+remodel,house remodel or repair (no addition),5,any,any size,last_12_months,2025-12,2026-11,385,385,4,1,11,0.247,false
+remodel,house remodel or repair (no addition),5,any,any size,prior_12_months,2024-12,2025-11,292,292,3,0,9,0.291,false
+remodel,house remodel or repair (no addition),5,any,any size,two_years_before,2023-12,2024-11,293,293,2,0,6,0.307,false
+remodel,house remodel or repair (no addition),6,any,any size,last_12_months,2025-12,2026-11,195,195,3,1,8,0.215,false
+remodel,house remodel or repair (no addition),6,any,any size,prior_12_months,2024-12,2025-11,158,158,4,0,21,0.266,false
+remodel,house remodel or repair (no addition),6,any,any size,two_years_before,2023-12,2024-11,168,168,2,0,8,0.286,false
+remodel,house remodel or repair (no addition),7,any,any size,last_12_months,2025-12,2026-11,244,244,4,1,8,0.238,false
+remodel,house remodel or repair (no addition),7,any,any size,prior_12_months,2024-12,2025-11,248,248,7,1,34,0.177,false
+remodel,house remodel or repair (no addition),7,any,any size,two_years_before,2023-12,2024-11,258,258,2,0,13,0.337,false
+remodel,house remodel or repair (no addition),8,any,any size,last_12_months,2025-12,2026-11,330,330,2,1,7,0.239,false
+remodel,house remodel or repair (no addition),8,any,any size,prior_12_months,2024-12,2025-11,271,271,4,1,20,0.244,false
+remodel,house remodel or repair (no addition),8,any,any size,two_years_before,2023-12,2024-11,240,240,2,0,8,0.317,false
+remodel,house remodel or repair (no addition),9,any,any size,last_12_months,2025-12,2026-11,149,149,2,0,9,0.315,false
+remodel,house remodel or repair (no addition),9,any,any size,prior_12_months,2024-12,2025-11,130,130,4,1,17,0.185,false
+remodel,house remodel or repair (no addition),9,any,any size,two_years_before,2023-12,2024-11,162,162,5,1,13,0.21,false
+remodel,house remodel or repair (no addition),10,any,any size,last_12_months,2025-12,2026-11,311,311,4,1,19,0.241,false
+remodel,house remodel or repair (no addition),10,any,any size,prior_12_months,2024-12,2025-11,325,325,4,0,22,0.262,false
+remodel,house remodel or repair (no addition),10,any,any size,two_years_before,2023-12,2024-11,248,248,2,0,10,0.319,false
+com_remodel,commercial remodel or tenant finish-out,all,any,any size,last_12_months,2025-12,2026-11,2156,2649,43,15,85,0.032,false
+com_remodel,commercial remodel or tenant finish-out,all,any,any size,prior_12_months,2024-12,2025-11,2365,2751,44,17,88,0.018,false
+com_remodel,commercial remodel or tenant finish-out,all,any,any size,two_years_before,2023-12,2024-11,2344,2695,53,20,117,0.007,false
+com_remodel,commercial remodel or tenant finish-out,all,0,"under 2,500 sf",last_12_months,2025-12,2026-11,993,1053,44,18,84,0.002,false
+com_remodel,commercial remodel or tenant finish-out,all,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,1223,1267,42,20,87,0.002,false
+com_remodel,commercial remodel or tenant finish-out,all,0,"under 2,500 sf",two_years_before,2023-12,2024-11,1181,1227,58,26,145,0.003,false
+com_remodel,commercial remodel or tenant finish-out,all,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,755,897,38,9,80,0.068,false
+com_remodel,commercial remodel or tenant finish-out,all,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,782,926,40,14,83,0.046,false
+com_remodel,commercial remodel or tenant finish-out,all,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,793,871,44,16,93,0.015,false
+com_remodel,commercial remodel or tenant finish-out,all,2,"10,000 sf and up",last_12_months,2025-12,2026-11,408,699,53,20,91,0.037,false
+com_remodel,commercial remodel or tenant finish-out,all,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,360,558,57,22,99,0.014,false
+com_remodel,commercial remodel or tenant finish-out,all,2,"10,000 sf and up",two_years_before,2023-12,2024-11,369,596,49,12,105,0.003,false
+com_remodel,commercial remodel or tenant finish-out,1,any,any size,last_12_months,2025-12,2026-11,174,208,55,27,104,0.006,false
+com_remodel,commercial remodel or tenant finish-out,1,any,any size,prior_12_months,2024-12,2025-11,187,192,49,19,100,0.005,false
+com_remodel,commercial remodel or tenant finish-out,1,any,any size,two_years_before,2023-12,2024-11,164,195,76,28,133,0.012,false
+com_remodel,commercial remodel or tenant finish-out,1,0,"under 2,500 sf",last_12_months,2025-12,2026-11,100,103,55,22,98,0.0,false
+com_remodel,commercial remodel or tenant finish-out,1,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,93,93,51,25,106,0.0,false
+com_remodel,commercial remodel or tenant finish-out,1,0,"under 2,500 sf",two_years_before,2023-12,2024-11,75,76,73,30,158,0.013,false
+com_remodel,commercial remodel or tenant finish-out,1,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,48,62,58,36,132,0.0,false
+com_remodel,commercial remodel or tenant finish-out,1,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,46,49,38,15,70,0.022,false
+com_remodel,commercial remodel or tenant finish-out,1,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,53,72,89,35,172,0.019,false
+com_remodel,commercial remodel or tenant finish-out,1,2,"10,000 sf and up",last_12_months,2025-12,2026-11,26,43,49,23,124,0.038,false
+com_remodel,commercial remodel or tenant finish-out,1,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,48,50,50,6,105,0.0,false
+com_remodel,commercial remodel or tenant finish-out,1,2,"10,000 sf and up",two_years_before,2023-12,2024-11,36,47,58,27,88,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,any,any size,last_12_months,2025-12,2026-11,165,195,44,18,87,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,any,any size,prior_12_months,2024-12,2025-11,189,211,46,17,111,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,any,any size,two_years_before,2023-12,2024-11,160,165,74,37,113,0.006,false
+com_remodel,commercial remodel or tenant finish-out,2,0,"under 2,500 sf",last_12_months,2025-12,2026-11,70,70,40,13,103,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,107,107,34,18,93,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,0,"under 2,500 sf",two_years_before,2023-12,2024-11,81,83,70,29,120,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,42,45,42,27,64,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,48,63,39,9,100,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,52,52,74,44,76,0.019,false
+com_remodel,commercial remodel or tenant finish-out,2,2,"10,000 sf and up",last_12_months,2025-12,2026-11,53,80,60,20,79,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,34,41,69,47,152,0.0,false
+com_remodel,commercial remodel or tenant finish-out,2,2,"10,000 sf and up",two_years_before,2023-12,2024-11,27,30,80,46,174,0.0,false
+com_remodel,commercial remodel or tenant finish-out,3,any,any size,last_12_months,2025-12,2026-11,199,232,50,22,104,0.015,false
+com_remodel,commercial remodel or tenant finish-out,3,any,any size,prior_12_months,2024-12,2025-11,214,251,54,24,98,0.0,false
+com_remodel,commercial remodel or tenant finish-out,3,any,any size,two_years_before,2023-12,2024-11,282,324,45,8,124,0.032,false
+com_remodel,commercial remodel or tenant finish-out,3,0,"under 2,500 sf",last_12_months,2025-12,2026-11,111,113,49,21,104,0.009,false
+com_remodel,commercial remodel or tenant finish-out,3,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,117,121,46,21,85,0.0,false
+com_remodel,commercial remodel or tenant finish-out,3,0,"under 2,500 sf",two_years_before,2023-12,2024-11,133,135,53,15,119,0.008,false
+com_remodel,commercial remodel or tenant finish-out,3,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,56,73,41,21,91,0.0,false
+com_remodel,commercial remodel or tenant finish-out,3,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,68,82,68,25,123,0.0,false
+com_remodel,commercial remodel or tenant finish-out,3,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,113,121,19,5,90,0.062,false
+com_remodel,commercial remodel or tenant finish-out,3,2,"10,000 sf and up",last_12_months,2025-12,2026-11,32,46,68,30,142,0.062,false
+com_remodel,commercial remodel or tenant finish-out,3,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,29,48,62,43,91,0.0,false
+com_remodel,commercial remodel or tenant finish-out,3,2,"10,000 sf and up",two_years_before,2023-12,2024-11,36,68,96,40,178,0.028,false
+com_remodel,commercial remodel or tenant finish-out,4,any,any size,last_12_months,2025-12,2026-11,212,298,46,10,96,0.108,false
+com_remodel,commercial remodel or tenant finish-out,4,any,any size,prior_12_months,2024-12,2025-11,275,323,27,9,62,0.0,false
+com_remodel,commercial remodel or tenant finish-out,4,any,any size,two_years_before,2023-12,2024-11,276,316,28,8,99,0.011,false
+com_remodel,commercial remodel or tenant finish-out,4,0,"under 2,500 sf",last_12_months,2025-12,2026-11,97,125,42,18,93,0.01,false
+com_remodel,commercial remodel or tenant finish-out,4,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,116,116,29,10,64,0.0,false
+com_remodel,commercial remodel or tenant finish-out,4,0,"under 2,500 sf",two_years_before,2023-12,2024-11,98,106,81,25,128,0.01,false
+com_remodel,commercial remodel or tenant finish-out,4,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,75,117,47,0,146,0.28,false
+com_remodel,commercial remodel or tenant finish-out,4,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,121,161,18,5,42,0.0,false
+com_remodel,commercial remodel or tenant finish-out,4,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,121,131,18,8,61,0.017,false
+com_remodel,commercial remodel or tenant finish-out,4,2,"10,000 sf and up",last_12_months,2025-12,2026-11,40,56,50,14,90,0.025,false
+com_remodel,commercial remodel or tenant finish-out,4,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,38,46,59,15,110,0.0,false
+com_remodel,commercial remodel or tenant finish-out,4,2,"10,000 sf and up",two_years_before,2023-12,2024-11,57,79,13,6,64,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,any,any size,last_12_months,2025-12,2026-11,118,129,45,7,77,0.017,false
+com_remodel,commercial remodel or tenant finish-out,5,any,any size,prior_12_months,2024-12,2025-11,149,161,42,16,91,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,any,any size,two_years_before,2023-12,2024-11,122,127,42,22,120,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,0,"under 2,500 sf",last_12_months,2025-12,2026-11,63,63,49,16,72,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,99,106,33,12,88,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,0,"under 2,500 sf",two_years_before,2023-12,2024-11,79,83,41,30,108,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,35,42,45,12,90,0.029,false
+com_remodel,commercial remodel or tenant finish-out,5,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,36,40,56,16,86,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,35,36,57,4,162,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,2,"10,000 sf and up",last_12_months,2025-12,2026-11,20,24,4,4,69,0.05,false
+com_remodel,commercial remodel or tenant finish-out,5,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,14,15,86,16,138,0.0,false
+com_remodel,commercial remodel or tenant finish-out,5,2,"10,000 sf and up",two_years_before,2023-12,2024-11,8,8,,,,,true
+com_remodel,commercial remodel or tenant finish-out,6,any,any size,last_12_months,2025-12,2026-11,161,167,23,3,61,0.161,false
+com_remodel,commercial remodel or tenant finish-out,6,any,any size,prior_12_months,2024-12,2025-11,133,141,53,31,87,0.0,false
+com_remodel,commercial remodel or tenant finish-out,6,any,any size,two_years_before,2023-12,2024-11,142,180,42,26,115,0.014,false
+com_remodel,commercial remodel or tenant finish-out,6,0,"under 2,500 sf",last_12_months,2025-12,2026-11,42,42,34,18,53,0.0,false
+com_remodel,commercial remodel or tenant finish-out,6,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,79,79,44,25,85,0.0,false
+com_remodel,commercial remodel or tenant finish-out,6,0,"under 2,500 sf",two_years_before,2023-12,2024-11,63,67,51,22,162,0.016,false
+com_remodel,commercial remodel or tenant finish-out,6,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,93,96,5,0,43,0.269,false
+com_remodel,commercial remodel or tenant finish-out,6,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,38,42,64,39,114,0.0,false
+com_remodel,commercial remodel or tenant finish-out,6,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,57,60,36,34,86,0.018,false
+com_remodel,commercial remodel or tenant finish-out,6,2,"10,000 sf and up",last_12_months,2025-12,2026-11,26,29,65,24,102,0.038,false
+com_remodel,commercial remodel or tenant finish-out,6,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,16,20,64,56,80,0.0,false
+com_remodel,commercial remodel or tenant finish-out,6,2,"10,000 sf and up",two_years_before,2023-12,2024-11,22,53,34,11,66,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,any,any size,last_12_months,2025-12,2026-11,297,374,47,20,86,0.02,false
+com_remodel,commercial remodel or tenant finish-out,7,any,any size,prior_12_months,2024-12,2025-11,279,332,53,29,98,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,any,any size,two_years_before,2023-12,2024-11,280,315,55,23,121,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,0,"under 2,500 sf",last_12_months,2025-12,2026-11,122,125,48,21,92,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,143,160,51,30,92,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,0,"under 2,500 sf",two_years_before,2023-12,2024-11,134,144,54,26,132,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,104,115,43,13,78,0.019,false
+com_remodel,commercial remodel or tenant finish-out,7,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,85,91,57,34,116,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,90,96,61,31,156,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,2,"10,000 sf and up",last_12_months,2025-12,2026-11,71,134,52,32,78,0.056,false
+com_remodel,commercial remodel or tenant finish-out,7,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,51,81,57,6,95,0.0,false
+com_remodel,commercial remodel or tenant finish-out,7,2,"10,000 sf and up",two_years_before,2023-12,2024-11,56,75,50,6,89,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,any,any size,last_12_months,2025-12,2026-11,183,203,44,25,78,0.027,false
+com_remodel,commercial remodel or tenant finish-out,8,any,any size,prior_12_months,2024-12,2025-11,187,212,43,22,98,0.005,false
+com_remodel,commercial remodel or tenant finish-out,8,any,any size,two_years_before,2023-12,2024-11,144,154,58,29,124,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,0,"under 2,500 sf",last_12_months,2025-12,2026-11,69,72,47,27,77,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,96,96,42,20,107,0.01,false
+com_remodel,commercial remodel or tenant finish-out,8,0,"under 2,500 sf",two_years_before,2023-12,2024-11,77,79,63,33,152,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,58,68,42,29,79,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,63,76,48,26,105,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,47,52,54,26,94,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,2,"10,000 sf and up",last_12_months,2025-12,2026-11,56,63,46,20,74,0.089,false
+com_remodel,commercial remodel or tenant finish-out,8,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,28,40,40,6,63,0.0,false
+com_remodel,commercial remodel or tenant finish-out,8,2,"10,000 sf and up",two_years_before,2023-12,2024-11,20,23,60,32,256,0.0,false
+com_remodel,commercial remodel or tenant finish-out,9,any,any size,last_12_months,2025-12,2026-11,415,552,48,22,86,0.005,false
+com_remodel,commercial remodel or tenant finish-out,9,any,any size,prior_12_months,2024-12,2025-11,476,615,47,21,83,0.004,false
+com_remodel,commercial remodel or tenant finish-out,9,any,any size,two_years_before,2023-12,2024-11,532,631,48,26,107,0.0,false
+com_remodel,commercial remodel or tenant finish-out,9,0,"under 2,500 sf",last_12_months,2025-12,2026-11,218,233,42,19,76,0.0,false
+com_remodel,commercial remodel or tenant finish-out,9,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,262,266,41,21,77,0.0,false
+com_remodel,commercial remodel or tenant finish-out,9,0,"under 2,500 sf",two_years_before,2023-12,2024-11,306,318,48,24,116,0.0,false
+com_remodel,commercial remodel or tenant finish-out,9,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,137,158,48,28,101,0.015,false
+com_remodel,commercial remodel or tenant finish-out,9,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,139,172,51,24,85,0.014,false
+com_remodel,commercial remodel or tenant finish-out,9,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,154,176,48,26,92,0.0,false
+com_remodel,commercial remodel or tenant finish-out,9,2,"10,000 sf and up",last_12_months,2025-12,2026-11,60,161,59,38,93,0.0,false
+com_remodel,commercial remodel or tenant finish-out,9,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,75,177,57,34,90,0.0,false
+com_remodel,commercial remodel or tenant finish-out,9,2,"10,000 sf and up",two_years_before,2023-12,2024-11,72,137,60,28,106,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,any,any size,last_12_months,2025-12,2026-11,229,288,27,5,58,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,any,any size,prior_12_months,2024-12,2025-11,272,309,20,2,61,0.143,false
+com_remodel,commercial remodel or tenant finish-out,10,any,any size,two_years_before,2023-12,2024-11,237,283,57,20,203,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,0,"under 2,500 sf",last_12_months,2025-12,2026-11,99,105,31,14,64,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,108,120,40,13,77,0.009,false
+com_remodel,commercial remodel or tenant finish-out,10,0,"under 2,500 sf",two_years_before,2023-12,2024-11,132,133,84,42,590,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,106,120,9,3,52,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,137,149,4,1,40,0.241,false
+com_remodel,commercial remodel or tenant finish-out,10,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,69,73,35,10,61,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,2,"10,000 sf and up",last_12_months,2025-12,2026-11,24,63,56,27,77,0.0,false
+com_remodel,commercial remodel or tenant finish-out,10,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,27,40,40,2,95,0.185,false
+com_remodel,commercial remodel or tenant finish-out,10,2,"10,000 sf and up",two_years_before,2023-12,2024-11,35,76,21,2,76,0.0,false
+com_addition,commercial addition,all,any,any size,last_12_months,2025-12,2026-11,61,81,85,4,170,0.049,false
+com_addition,commercial addition,all,any,any size,prior_12_months,2024-12,2025-11,50,61,118,50,283,0.04,false
+com_addition,commercial addition,all,any,any size,two_years_before,2023-12,2024-11,41,53,97,61,218,0.122,false
+com_addition,commercial addition,all,0,"under 2,500 sf",last_12_months,2025-12,2026-11,40,42,47,3,165,0.05,false
+com_addition,commercial addition,all,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,23,25,75,20,251,0.087,false
+com_addition,commercial addition,all,0,"under 2,500 sf",two_years_before,2023-12,2024-11,24,28,74,12,186,0.208,false
+com_addition,commercial addition,all,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,14,16,116,84,169,0.071,false
+com_addition,commercial addition,all,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,17,22,110,83,182,0.0,false
+com_addition,commercial addition,all,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,9,15,,,,,true
+com_addition,commercial addition,all,2,"10,000 sf and up",last_12_months,2025-12,2026-11,7,23,,,,,true
+com_addition,commercial addition,all,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,9,13,,,,,true
+com_addition,commercial addition,all,2,"10,000 sf and up",two_years_before,2023-12,2024-11,8,10,,,,,true
+com_addition,commercial addition,1,any,any size,last_12_months,2025-12,2026-11,7,7,,,,,true
+com_addition,commercial addition,1,any,any size,prior_12_months,2024-12,2025-11,3,3,,,,,true
+com_addition,commercial addition,1,any,any size,two_years_before,2023-12,2024-11,2,4,,,,,true
+com_addition,commercial addition,1,0,"under 2,500 sf",last_12_months,2025-12,2026-11,1,1,,,,,true
+com_addition,commercial addition,1,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,2,2,,,,,true
+com_addition,commercial addition,1,0,"under 2,500 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+com_addition,commercial addition,1,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,4,4,,,,,true
+com_addition,commercial addition,1,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+com_addition,commercial addition,1,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,2,4,,,,,true
+com_addition,commercial addition,1,2,"10,000 sf and up",last_12_months,2025-12,2026-11,2,2,,,,,true
+com_addition,commercial addition,1,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,1,1,,,,,true
+com_addition,commercial addition,1,2,"10,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+com_addition,commercial addition,2,any,any size,last_12_months,2025-12,2026-11,14,15,3,1,7,0.143,false
+com_addition,commercial addition,2,any,any size,prior_12_months,2024-12,2025-11,10,10,20,4,99,0.2,false
+com_addition,commercial addition,2,any,any size,two_years_before,2023-12,2024-11,8,8,,,,,true
+com_addition,commercial addition,2,0,"under 2,500 sf",last_12_months,2025-12,2026-11,13,13,3,1,6,0.154,false
+com_addition,commercial addition,2,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,9,9,,,,,true
+com_addition,commercial addition,2,0,"under 2,500 sf",two_years_before,2023-12,2024-11,6,6,,,,,true
+com_addition,commercial addition,2,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+com_addition,commercial addition,2,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,1,1,,,,,true
+com_addition,commercial addition,2,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+com_addition,commercial addition,2,2,"10,000 sf and up",last_12_months,2025-12,2026-11,1,2,,,,,true
+com_addition,commercial addition,2,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+com_addition,commercial addition,2,2,"10,000 sf and up",two_years_before,2023-12,2024-11,2,2,,,,,true
+com_addition,commercial addition,3,any,any size,last_12_months,2025-12,2026-11,6,11,,,,,true
+com_addition,commercial addition,3,any,any size,prior_12_months,2024-12,2025-11,8,9,,,,,true
+com_addition,commercial addition,3,any,any size,two_years_before,2023-12,2024-11,5,6,,,,,true
+com_addition,commercial addition,3,0,"under 2,500 sf",last_12_months,2025-12,2026-11,4,4,,,,,true
+com_addition,commercial addition,3,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,2,2,,,,,true
+com_addition,commercial addition,3,0,"under 2,500 sf",two_years_before,2023-12,2024-11,4,4,,,,,true
+com_addition,commercial addition,3,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,1,1,,,,,true
+com_addition,commercial addition,3,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,4,4,,,,,true
+com_addition,commercial addition,3,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,1,2,,,,,true
+com_addition,commercial addition,3,2,"10,000 sf and up",last_12_months,2025-12,2026-11,1,6,,,,,true
+com_addition,commercial addition,3,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,2,3,,,,,true
+com_addition,commercial addition,3,2,"10,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+com_addition,commercial addition,4,any,any size,last_12_months,2025-12,2026-11,4,4,,,,,true
+com_addition,commercial addition,4,any,any size,prior_12_months,2024-12,2025-11,2,2,,,,,true
+com_addition,commercial addition,4,any,any size,two_years_before,2023-12,2024-11,3,5,,,,,true
+com_addition,commercial addition,4,0,"under 2,500 sf",last_12_months,2025-12,2026-11,3,3,,,,,true
+com_addition,commercial addition,4,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+com_addition,commercial addition,4,0,"under 2,500 sf",two_years_before,2023-12,2024-11,2,4,,,,,true
+com_addition,commercial addition,4,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,1,1,,,,,true
+com_addition,commercial addition,4,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,2,2,,,,,true
+com_addition,commercial addition,4,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+com_addition,commercial addition,4,2,"10,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+com_addition,commercial addition,4,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+com_addition,commercial addition,4,2,"10,000 sf and up",two_years_before,2023-12,2024-11,1,1,,,,,true
+com_addition,commercial addition,5,any,any size,last_12_months,2025-12,2026-11,2,3,,,,,true
+com_addition,commercial addition,5,any,any size,prior_12_months,2024-12,2025-11,1,1,,,,,true
+com_addition,commercial addition,5,any,any size,two_years_before,2023-12,2024-11,3,4,,,,,true
+com_addition,commercial addition,5,0,"under 2,500 sf",last_12_months,2025-12,2026-11,1,1,,,,,true
+com_addition,commercial addition,5,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+com_addition,commercial addition,5,0,"under 2,500 sf",two_years_before,2023-12,2024-11,2,3,,,,,true
+com_addition,commercial addition,5,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,1,2,,,,,true
+com_addition,commercial addition,5,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+com_addition,commercial addition,5,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,1,1,,,,,true
+com_addition,commercial addition,5,2,"10,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+com_addition,commercial addition,5,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,1,1,,,,,true
+com_addition,commercial addition,5,2,"10,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+com_addition,commercial addition,6,any,any size,last_12_months,2025-12,2026-11,0,,,,,,true
+com_addition,commercial addition,6,any,any size,prior_12_months,2024-12,2025-11,0,,,,,,true
+com_addition,commercial addition,6,any,any size,two_years_before,2023-12,2024-11,1,1,,,,,true
+com_addition,commercial addition,6,0,"under 2,500 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+com_addition,commercial addition,6,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+com_addition,commercial addition,6,0,"under 2,500 sf",two_years_before,2023-12,2024-11,1,1,,,,,true
+com_addition,commercial addition,6,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+com_addition,commercial addition,6,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+com_addition,commercial addition,6,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+com_addition,commercial addition,6,2,"10,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+com_addition,commercial addition,6,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+com_addition,commercial addition,6,2,"10,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+com_addition,commercial addition,7,any,any size,last_12_months,2025-12,2026-11,5,12,,,,,true
+com_addition,commercial addition,7,any,any size,prior_12_months,2024-12,2025-11,9,12,,,,,true
+com_addition,commercial addition,7,any,any size,two_years_before,2023-12,2024-11,4,6,,,,,true
+com_addition,commercial addition,7,0,"under 2,500 sf",last_12_months,2025-12,2026-11,3,3,,,,,true
+com_addition,commercial addition,7,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,2,2,,,,,true
+com_addition,commercial addition,7,0,"under 2,500 sf",two_years_before,2023-12,2024-11,1,1,,,,,true
+com_addition,commercial addition,7,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,1,1,,,,,true
+com_addition,commercial addition,7,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,2,2,,,,,true
+com_addition,commercial addition,7,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,2,3,,,,,true
+com_addition,commercial addition,7,2,"10,000 sf and up",last_12_months,2025-12,2026-11,1,8,,,,,true
+com_addition,commercial addition,7,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,4,7,,,,,true
+com_addition,commercial addition,7,2,"10,000 sf and up",two_years_before,2023-12,2024-11,1,2,,,,,true
+com_addition,commercial addition,8,any,any size,last_12_months,2025-12,2026-11,4,5,,,,,true
+com_addition,commercial addition,8,any,any size,prior_12_months,2024-12,2025-11,4,4,,,,,true
+com_addition,commercial addition,8,any,any size,two_years_before,2023-12,2024-11,0,,,,,,true
+com_addition,commercial addition,8,0,"under 2,500 sf",last_12_months,2025-12,2026-11,4,5,,,,,true
+com_addition,commercial addition,8,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,3,3,,,,,true
+com_addition,commercial addition,8,0,"under 2,500 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+com_addition,commercial addition,8,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,0,,,,,,true
+com_addition,commercial addition,8,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,1,1,,,,,true
+com_addition,commercial addition,8,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,0,,,,,,true
+com_addition,commercial addition,8,2,"10,000 sf and up",last_12_months,2025-12,2026-11,0,,,,,,true
+com_addition,commercial addition,8,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+com_addition,commercial addition,8,2,"10,000 sf and up",two_years_before,2023-12,2024-11,0,,,,,,true
+com_addition,commercial addition,9,any,any size,last_12_months,2025-12,2026-11,14,19,134,84,189,0.0,false
+com_addition,commercial addition,9,any,any size,prior_12_months,2024-12,2025-11,9,15,,,,,true
+com_addition,commercial addition,9,any,any size,two_years_before,2023-12,2024-11,7,8,,,,,true
+com_addition,commercial addition,9,0,"under 2,500 sf",last_12_months,2025-12,2026-11,8,9,,,,,true
+com_addition,commercial addition,9,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,5,7,,,,,true
+com_addition,commercial addition,9,0,"under 2,500 sf",two_years_before,2023-12,2024-11,3,3,,,,,true
+com_addition,commercial addition,9,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,5,6,,,,,true
+com_addition,commercial addition,9,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,4,8,,,,,true
+com_addition,commercial addition,9,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,1,1,,,,,true
+com_addition,commercial addition,9,2,"10,000 sf and up",last_12_months,2025-12,2026-11,1,4,,,,,true
+com_addition,commercial addition,9,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,0,,,,,,true
+com_addition,commercial addition,9,2,"10,000 sf and up",two_years_before,2023-12,2024-11,3,4,,,,,true
+com_addition,commercial addition,10,any,any size,last_12_months,2025-12,2026-11,5,5,,,,,true
+com_addition,commercial addition,10,any,any size,prior_12_months,2024-12,2025-11,4,5,,,,,true
+com_addition,commercial addition,10,any,any size,two_years_before,2023-12,2024-11,7,10,,,,,true
+com_addition,commercial addition,10,0,"under 2,500 sf",last_12_months,2025-12,2026-11,3,3,,,,,true
+com_addition,commercial addition,10,0,"under 2,500 sf",prior_12_months,2024-12,2025-11,0,,,,,,true
+com_addition,commercial addition,10,0,"under 2,500 sf",two_years_before,2023-12,2024-11,4,5,,,,,true
+com_addition,commercial addition,10,1,"2,500 - 9,999 sf",last_12_months,2025-12,2026-11,1,1,,,,,true
+com_addition,commercial addition,10,1,"2,500 - 9,999 sf",prior_12_months,2024-12,2025-11,3,4,,,,,true
+com_addition,commercial addition,10,1,"2,500 - 9,999 sf",two_years_before,2023-12,2024-11,2,4,,,,,true
+com_addition,commercial addition,10,2,"10,000 sf and up",last_12_months,2025-12,2026-11,1,1,,,,,true
+com_addition,commercial addition,10,2,"10,000 sf and up",prior_12_months,2024-12,2025-11,1,1,,,,,true
+com_addition,commercial addition,10,2,"10,000 sf and up",two_years_before,2023-12,2024-11,1,1,,,,,true

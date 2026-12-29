@@ -1,0 +1,388 @@
+metro,place_id,place,kind,outside_census_metro_corridor_place,window_start_month,window_end_month,single_family_units_last_12_months,single_family_units_prior_12_months,single_family_change,trend,units_in_2_plus_unit_buildings_last_12_months,months_reported_last_12,months_reported_prior_12
+the austin area,033000,Austin,city,false,2025-11,2026-10,2188,2169,19,steady,5528,12,12
+the austin area,708000,Travis County (unincorporated),county,false,2025-11,2026-10,1869,1415,454,rising,1096,12,10
+the austin area,259000,Georgetown,city,false,2025-11,2026-10,1579,1509,70,steady,308,12,12
+the austin area,303500,Hays County (unincorporated),county,false,2025-11,2026-10,1261,1474,-213,steady,157,1,0
+the austin area,495000,New Braunfels,city,true,2025-11,2026-10,1127,918,209,rising,346,12,12
+the austin area,046000,Bastrop County (unincorporated),county,false,2025-11,2026-10,903,1129,-226,falling,10,12,12
+the austin area,376500,Kyle,city,false,2025-11,2026-10,811,905,-94,steady,386,12,12
+the austin area,399000,Leander,city,false,2025-11,2026-10,797,1054,-257,falling,4,12,12
+the austin area,143000,Comal County (unincorporated),county,true,2025-11,2026-10,687,783,-96,steady,110,12,12
+the austin area,548000,Pflugerville,city,false,2025-11,2026-10,677,558,119,rising,184,12,11
+the austin area,640000,Seguin,city,true,2025-11,2026-10,635,887,-252,falling,36,12,12
+the austin area,624500,San Marcos,city,false,2025-11,2026-10,577,549,28,steady,262,1,0
+the austin area,333500,Hutto,city,false,2025-11,2026-10,562,585,-23,steady,0,12,12
+the austin area,197500,Dripping Springs,city,false,2025-11,2026-10,509,559,-50,steady,42,12,12
+the austin area,632500,Schertz,city,true,2025-11,2026-10,436,453,-17,steady,0,12,12
+the austin area,609000,Round Rock,city,false,2025-11,2026-10,414,655,-241,falling,0,12,12
+the austin area,433500,Manor,city,false,2025-11,2026-10,399,564,-165,falling,399,0,0
+the austin area,127000,Cibolo,city,true,2025-11,2026-10,274,297,-23,steady,111,0,0
+the austin area,214500,Elgin,city,false,2025-11,2026-10,243,219,24,steady,537,12,12
+the austin area,343800,Jarrell,city,false,2025-11,2026-10,242,261,-19,steady,0,7,8
+the austin area,045500,Bastrop,city,false,2025-11,2026-10,219,136,83,rising,12,11,12
+the austin area,503000,Niederwald,city,false,2025-11,2026-10,217,88,129,rising,0,2,0
+the austin area,101500,Caldwell County (unincorporated),county,false,2025-11,2026-10,210,229,-19,steady,0,0,0
+the austin area,406200,Liberty Hill,city,false,2025-11,2026-10,190,319,-129,falling,61,0,0
+the austin area,092000,Buda,city,false,2025-11,2026-10,172,66,106,rising,6,12,12
+the austin area,383500,Lago Vista,city,false,2025-11,2026-10,144,153,-9,steady,18,1,1
+the austin area,414500,Lockhart,city,false,2025-11,2026-10,131,221,-90,falling,32,4,7
+the austin area,717000,Uhland,city,false,2025-11,2026-10,127,14,113,rising,0,1,0
+the austin area,094200,Bulverde,city,true,2025-11,2026-10,118,76,42,rising,0,12,12
+the austin area,688000,Taylor,city,false,2025-11,2026-10,69,140,-71,falling,2,1,0
+the austin area,390500,Lakeway,city,false,2025-11,2026-10,51,57,-6,steady,0,0,0
+the austin area,116500,Cedar Park,city,false,2025-11,2026-10,29,0,29,rising,0,12,12
+the austin area,426500,Luling,city,false,2025-11,2026-10,23,63,-40,falling,2,12,12
+the austin area,655000,Smithville,city,false,2025-11,2026-10,22,26,-4,steady,4,12,12
+the austin area,352000,Jonestown,city,false,2025-11,2026-10,17,24,-7,falling,0,11,12
+the austin area,602000,Rollingwood,city,false,2025-11,2026-10,12,13,-1,steady,0,0,0
+the austin area,494000,New Berlin,city,true,2025-11,2026-10,12,10,2,steady,0,0,0
+the austin area,623500,San Leanna,city,false,2025-11,2026-10,9,5,4,steady,0,0,0
+the austin area,744000,West Lake Hills,city,false,2025-11,2026-10,8,15,-7,falling,0,3,4
+the austin area,740500,Weir,city,false,2025-11,2026-10,7,7,0,steady,0,0,0
+the austin area,762400,Wimberley,city,false,2025-11,2026-10,7,9,-2,steady,7,11,7
+the austin area,629700,Santa Clara,city,true,2025-11,2026-10,4,3,1,steady,0,0,0
+the austin area,557700,Point Venture,city,false,2025-11,2026-10,3,4,-1,steady,0,12,12
+the austin area,080500,Briarcliff,city,false,2025-11,2026-10,3,,,none,12,10,3
+the austin area,044500,Bartlett,city,false,2025-11,2026-10,2,2,0,steady,0,0,0
+the austin area,052500,Bee Cave,city,false,2025-11,2026-10,2,4,-2,steady,0,0,0
+the austin area,233000,Florence,city,false,2025-11,2026-10,2,1,1,steady,0,0,0
+the austin area,441500,Martindale,city,false,2025-11,2026-10,2,2,0,steady,0,0,0
+the austin area,437500,Marion,city,true,2025-11,2026-10,2,5,-3,steady,0,12,12
+the austin area,481500,Mountain City,city,false,2025-11,2026-10,1,0,1,steady,0,0,0
+the austin area,698500,Thrall,city,false,2025-11,2026-10,1,4,-3,steady,0,12,12
+the austin area,771000,Woodcreek,city,false,2025-11,2026-10,1,5,-4,steady,0,12,12
+the austin area,729700,Volente,city,false,2025-11,2026-10,0,7,-7,falling,0,0,0
+dallas-fort worth,240500,Fort Worth,city,false,2025-11,2026-10,5976,5670,306,steady,6182,12,11
+dallas-fort worth,117500,Celina,city,false,2025-11,2026-10,2379,2542,-163,steady,402,4,8
+dallas-fort worth,174000,Dallas,city,false,2025-11,2026-10,1967,1946,21,steady,4560,11,7
+dallas-fort worth,186500,Denton County (unincorporated),county,false,2025-11,2026-10,1837,2023,-186,steady,308,0,0
+dallas-fort worth,569000,Princeton,city,false,2025-11,2026-10,1660,1639,21,steady,0,12,12
+dallas-fort worth,448000,McKinney,city,false,2025-11,2026-10,1416,1853,-437,falling,1384,12,12
+dallas-fort worth,186000,Denton,city,false,2025-11,2026-10,1185,919,266,rising,1342,12,12
+dallas-fort worth,019000,Anna,city,false,2025-11,2026-10,944,856,88,steady,0,10,12
+dallas-fort worth,246500,Frisco,city,false,2025-11,2026-10,856,1092,-236,falling,917,12,12
+dallas-fort worth,737500,Waxahachie,city,false,2025-11,2026-10,710,521,189,rising,0,2,0
+dallas-fort worth,028000,Arlington,city,false,2025-11,2026-10,673,485,188,rising,704,12,12
+dallas-fort worth,461000,Midlothian,city,false,2025-11,2026-10,673,767,-94,steady,17,12,12
+dallas-fort worth,215500,Ellis County (unincorporated),county,false,2025-11,2026-10,577,570,7,steady,44,12,12
+dallas-fort worth,350000,Johnson County (unincorporated),county,false,2025-11,2026-10,563,573,-10,steady,3,2,5
+dallas-fort worth,549000,Pilot Point,city,false,2025-11,2026-10,550,640,-90,steady,0,8,12
+dallas-fort worth,612000,Royse City,city,false,2025-11,2026-10,504,553,-49,steady,0,12,11
+dallas-fort worth,131500,Cleburne,city,false,2025-11,2026-10,446,400,46,steady,79,1,0
+dallas-fort worth,435000,Mansfield,city,false,2025-11,2026-10,439,861,-422,falling,0,11,7
+dallas-fort worth,458000,Mesquite,city,false,2025-11,2026-10,431,568,-137,falling,0,12,11
+dallas-fort worth,570300,Providence Village,city,false,2025-11,2026-10,429,483,-54,steady,100,12,12
+dallas-fort worth,396000,Lavon,city,false,2025-11,2026-10,425,588,-163,falling,157,10,12
+dallas-fort worth,510000,Northlake,city,false,2025-11,2026-10,404,515,-111,falling,0,12,7
+dallas-fort worth,352500,Josephine,city,false,2025-11,2026-10,377,476,-99,falling,0,12,11
+dallas-fort worth,599500,Rockwall,city,false,2025-11,2026-10,367,521,-154,falling,0,12,12
+dallas-fort worth,410000,Little Elm,city,false,2025-11,2026-10,355,408,-53,steady,0,12,12
+dallas-fort worth,638000,Seagoville,city,false,2025-11,2026-10,349,323,26,steady,0,8,11
+dallas-fort worth,453000,Melissa,city,false,2025-11,2026-10,304,599,-295,falling,0,12,12
+dallas-fort worth,273000,Grand Prairie,city,false,2025-11,2026-10,301,384,-83,falling,891,12,12
+dallas-fort worth,160000,Crandall,city,false,2025-11,2026-10,299,320,-21,steady,0,11,12
+dallas-fort worth,237500,Forney,city,false,2025-11,2026-10,296,460,-164,falling,0,5,5
+dallas-fort worth,230000,Fate,city,false,2025-11,2026-10,293,492,-199,falling,0,6,6
+dallas-fort worth,032000,Aubrey,city,false,2025-11,2026-10,284,148,136,rising,0,1,7
+dallas-fort worth,012000,Alvarado,city,false,2025-11,2026-10,254,111,143,rising,0,12,12
+dallas-fort worth,219000,Ennis,city,false,2025-11,2026-10,251,475,-224,falling,2,12,12
+dallas-fort worth,229000,Farmersville,city,false,2025-11,2026-10,230,461,-231,falling,0,12,11
+dallas-fort worth,301500,Haslet,city,false,2025-11,2026-10,224,188,36,rising,0,6,12
+dallas-fort worth,358500,Kaufman County (unincorporated),county,false,2025-11,2026-10,224,121,103,rising,30,1,0
+dallas-fort worth,570000,Prosper,city,false,2025-11,2026-10,221,470,-249,falling,94,0,0
+dallas-fort worth,220500,Euless,city,false,2025-11,2026-10,220,53,167,rising,5,12,12
+dallas-fort worth,355000,Justin,city,false,2025-11,2026-10,218,418,-200,falling,0,12,12
+dallas-fort worth,580000,Red Oak,city,false,2025-11,2026-10,215,349,-134,falling,0,12,12
+dallas-fort worth,281000,Greenville,city,false,2025-11,2026-10,202,303,-101,falling,6,12,12
+dallas-fort worth,727000,Venus,city,false,2025-11,2026-10,202,71,131,rising,8,11,0
+dallas-fort worth,774500,Wylie,city,false,2025-11,2026-10,198,231,-33,steady,0,12,12
+dallas-fort worth,404500,Lewisville,city,false,2025-11,2026-10,195,177,18,steady,360,12,12
+dallas-fort worth,514000,Oak Point,city,false,2025-11,2026-10,194,117,77,rising,0,7,12
+dallas-fort worth,264500,Godley,city,false,2025-11,2026-10,192,242,-50,falling,0,12,10
+dallas-fort worth,009500,Allen,city,false,2025-11,2026-10,180,294,-114,falling,835,12,12
+dallas-fort worth,691500,Terrell,city,false,2025-11,2026-10,172,137,35,rising,0,12,12
+dallas-fort worth,153000,Corinth,city,false,2025-11,2026-10,168,114,54,rising,352,12,12
+dallas-fort worth,610000,Rowlett,city,false,2025-11,2026-10,168,99,69,rising,10,12,9
+dallas-fort worth,304500,Heath,city,false,2025-11,2026-10,165,138,27,rising,0,10,12
+dallas-fort worth,082000,Bridgeport,city,false,2025-11,2026-10,158,10,148,rising,4,12,12
+dallas-fort worth,039000,Balch Springs,city,false,2025-11,2026-10,157,100,57,rising,0,6,5
+dallas-fort worth,263500,Glenn Heights,city,false,2025-11,2026-10,153,224,-71,falling,0,12,0
+dallas-fort worth,167000,Crowley,city,false,2025-11,2026-10,148,275,-127,falling,172,12,12
+dallas-fort worth,587500,Richardson,city,false,2025-11,2026-10,144,51,93,rising,1453,12,12
+dallas-fort worth,359000,Keene,city,false,2025-11,2026-10,143,62,81,rising,0,12,9
+dallas-fort worth,115000,Cedar Hill,city,false,2025-11,2026-10,141,177,-36,falling,0,12,7
+dallas-fort worth,181000,DeSoto,city,false,2025-11,2026-10,135,164,-29,falling,0,12,10
+dallas-fort worth,553500,Plano,city,false,2025-11,2026-10,130,169,-39,falling,362,12,12
+dallas-fort worth,738000,Weatherford,city,false,2025-11,2026-10,126,104,22,rising,5,3,6
+dallas-fort worth,449000,McLendon-Chisholm,city,false,2025-11,2026-10,117,149,-32,falling,0,11,12
+dallas-fort worth,422500,Lowry Crossing,city,false,2025-11,2026-10,114,158,-44,falling,0,8,0
+dallas-fort worth,234000,Flower Mound,city,false,2025-11,2026-10,113,117,-4,steady,524,12,12
+dallas-fort worth,075500,Boyd,city,false,2025-11,2026-10,112,235,-123,falling,0,11,12
+dallas-fort worth,096000,Burleson,city,false,2025-11,2026-10,111,171,-60,falling,0,11,12
+dallas-fort worth,666000,Springtown,city,false,2025-11,2026-10,103,135,-32,falling,0,0,0
+dallas-fort worth,332500,Hutchins,city,false,2025-11,2026-10,100,58,42,rising,0,10,8
+dallas-fort worth,761000,Wilmer,city,false,2025-11,2026-10,90,16,74,rising,0,3,2
+dallas-fort worth,176000,Dallas County (unincorporated),county,false,2025-11,2026-10,86,,,none,0,12,8
+dallas-fort worth,695500,The Colony,city,false,2025-11,2026-10,84,188,-104,falling,0,2,1
+dallas-fort worth,628500,Sanger,city,false,2025-11,2026-10,81,72,9,steady,149,0,1
+dallas-fort worth,748000,Weston,city,false,2025-11,2026-10,81,71,10,steady,0,6,0
+dallas-fort worth,100500,Caddo Mills,city,false,2025-11,2026-10,79,212,-133,falling,0,12,8
+dallas-fort worth,291500,Haltom City,city,false,2025-11,2026-10,79,94,-15,falling,0,3,5
+dallas-fort worth,008500,Aledo,city,false,2025-11,2026-10,77,83,-6,steady,0,12,2
+dallas-fort worth,618000,Saginaw,city,false,2025-11,2026-10,77,175,-98,falling,0,12,12
+dallas-fort worth,339500,Irving,city,false,2025-11,2026-10,70,71,-1,steady,901,12,12
+dallas-fort worth,536500,Parker,city,false,2025-11,2026-10,70,53,17,rising,0,12,12
+dallas-fort worth,391000,Lakewood Village,city,false,2025-11,2026-10,70,,,none,0,0,0
+dallas-fort worth,183000,Decatur,city,false,2025-11,2026-10,69,83,-14,falling,0,12,12
+dallas-fort worth,359500,Keller,city,false,2025-11,2026-10,65,63,2,steady,0,12,12
+dallas-fort worth,228500,Farmers Branch,city,false,2025-11,2026-10,63,97,-34,falling,53,5,3
+dallas-fort worth,225400,New Fairview,city,false,2025-11,2026-10,61,,,none,0,0,0
+dallas-fort worth,662000,Southlake,city,false,2025-11,2026-10,58,51,7,steady,0,11,11
+dallas-fort worth,680500,Sunnyvale,city,false,2025-11,2026-10,57,73,-16,falling,0,0,2
+dallas-fort worth,509000,North Richland Hills,city,false,2025-11,2026-10,56,89,-33,falling,0,12,12
+dallas-fort worth,484500,Murphy,city,false,2025-11,2026-10,55,23,32,rising,0,3,7
+dallas-fort worth,275500,Grandview,city,false,2025-11,2026-10,52,22,30,rising,8,0,0
+dallas-fort worth,719000,University Park,city,false,2025-11,2026-10,52,53,-1,steady,6,12,12
+dallas-fort worth,353500,Joshua,city,false,2025-11,2026-10,50,54,-4,steady,0,11,12
+dallas-fort worth,332000,Hurst,city,false,2025-11,2026-10,46,30,16,rising,0,9,10
+dallas-fort worth,588000,Richland Hills,city,false,2025-11,2026-10,44,52,-8,falling,0,0,0
+dallas-fort worth,058000,Benbrook,city,false,2025-11,2026-10,40,30,10,rising,0,12,12
+dallas-fort worth,424000,Lucas,city,false,2025-11,2026-10,40,49,-9,falling,0,12,9
+dallas-fort worth,430500,Mabank,city,false,2025-11,2026-10,39,97,-58,falling,4,12,12
+dallas-fort worth,036500,Azle,city,false,2025-11,2026-10,37,265,-228,falling,0,12,12
+dallas-fort worth,004500,Addison,city,false,2025-11,2026-10,36,42,-6,steady,0,4,5
+dallas-fort worth,226000,Fairview,city,false,2025-11,2026-10,34,30,4,steady,0,1,10
+dallas-fort worth,313500,Highland Park,city,false,2025-11,2026-10,34,18,16,rising,0,10,10
+dallas-fort worth,223000,Everman,city,false,2025-11,2026-10,33,98,-65,falling,0,0,0
+dallas-fort worth,231500,Ferris,city,false,2025-11,2026-10,31,167,-136,falling,0,11,6
+dallas-fort worth,394000,Lancaster,city,false,2025-11,2026-10,30,29,1,steady,0,10,11
+dallas-fort worth,760000,Willow Park,city,false,2025-11,2026-10,30,31,-1,steady,0,11,12
+dallas-fort worth,528000,Ovilla,city,false,2025-11,2026-10,27,20,7,rising,0,12,12
+dallas-fort worth,139000,Colleyville,city,false,2025-11,2026-10,26,25,1,steady,0,11,12
+dallas-fort worth,358000,Kaufman,city,false,2025-11,2026-10,26,35,-9,falling,0,12,12
+dallas-fort worth,749000,Westworth Village,city,false,2025-11,2026-10,25,21,4,steady,0,0,0
+dallas-fort worth,255000,Garland,city,false,2025-11,2026-10,24,453,-429,falling,498,12,12
+dallas-fort worth,278500,Grapevine,city,false,2025-11,2026-10,24,44,-20,falling,0,12,12
+dallas-fort worth,584500,Reno,city,false,2025-11,2026-10,24,33,-9,falling,0,4,0
+dallas-fort worth,045000,Bartonville,city,false,2025-11,2026-10,21,17,4,steady,0,12,12
+dallas-fort worth,747000,Westlake,city,false,2025-11,2026-10,21,25,-4,steady,0,2,0
+dallas-fort worth,613000,Runaway Bay,city,false,2025-11,2026-10,19,26,-7,falling,0,1,3
+dallas-fort worth,745000,West Tawakoni,city,false,2025-11,2026-10,19,21,-2,steady,0,0,0
+dallas-fort worth,752500,White Settlement,city,false,2025-11,2026-10,17,24,-7,falling,0,12,12
+dallas-fort worth,111000,Carrollton,city,false,2025-11,2026-10,16,15,1,steady,0,12,12
+dallas-fort worth,531500,Palmer,city,false,2025-11,2026-10,16,9,7,rising,4,0,0
+dallas-fort worth,645000,Shady Shores,city,false,2025-11,2026-10,16,6,10,rising,0,10,12
+dallas-fort worth,151500,Copper Canyon,city,false,2025-11,2026-10,15,49,-34,falling,0,10,5
+dallas-fort worth,128200,DISH,city,false,2025-11,2026-10,15,13,2,steady,0,0,0
+dallas-fort worth,387000,Lake Worth,city,false,2025-11,2026-10,15,13,2,steady,0,12,12
+dallas-fort worth,737000,Watauga,city,false,2025-11,2026-10,15,55,-40,falling,23,12,12
+dallas-fort worth,052000,Bedford,city,false,2025-11,2026-10,14,16,-2,steady,78,0,0
+dallas-fort worth,146000,Commerce,city,false,2025-11,2026-10,13,14,-1,steady,10,12,12
+dallas-fort worth,150500,Coppell,city,false,2025-11,2026-10,13,12,1,steady,0,12,12
+dallas-fort worth,027500,Argyle,city,false,2025-11,2026-10,12,36,-24,falling,0,9,9
+dallas-fort worth,629000,Sansom Park,city,false,2025-11,2026-10,12,12,0,steady,0,12,12
+dallas-fort worth,013000,Alvord,city,false,2025-11,2026-10,11,41,-30,falling,0,11,12
+dallas-fort worth,207500,Edgecliff Village,city,false,2025-11,2026-10,11,9,2,steady,0,0,0
+dallas-fort worth,340000,Italy,city,false,2025-11,2026-10,11,9,2,steady,0,12,12
+dallas-fort worth,593500,Roanoke,city,false,2025-11,2026-10,11,13,-2,steady,0,12,12
+dallas-fort worth,364000,Kennedale,city,false,2025-11,2026-10,8,9,-1,steady,0,10,12
+dallas-fort worth,493500,Nevada,city,false,2025-11,2026-10,8,14,-6,falling,0,11,6
+dallas-fort worth,145500,Combine,city,false,2025-11,2026-10,7,2,5,rising,0,12,12
+dallas-fort worth,165700,Cross Timber,city,false,2025-11,2026-10,7,2,5,rising,0,0,0
+dallas-fort worth,375500,Krugerville,city,false,2025-11,2026-10,7,11,-4,steady,0,11,11
+dallas-fort worth,591500,Rio Vista,city,false,2025-11,2026-10,7,8,-1,steady,0,0,0
+dallas-fort worth,500000,Newark,city,false,2025-11,2026-10,6,1,5,rising,0,0,0
+dallas-fort worth,515500,Oak Ridge,city,false,2025-11,2026-10,6,47,-41,falling,0,10,7
+dallas-fort worth,068500,Blue Ridge,city,false,2025-11,2026-10,5,13,-8,falling,0,0,0
+dallas-fort worth,535700,Paradise,city,false,2025-11,2026-10,5,6,-1,steady,0,12,12
+dallas-fort worth,464000,Milford,city,false,2025-11,2026-10,4,3,1,steady,0,0,0
+dallas-fort worth,513500,Oak Leaf,city,false,2025-11,2026-10,4,3,1,steady,0,12,12
+dallas-fort worth,544000,Pelican Bay,city,false,2025-11,2026-10,4,9,-5,falling,0,0,1
+dallas-fort worth,563000,Post Oak Bend,city,false,2025-11,2026-10,4,7,-3,steady,0,1,1
+dallas-fort worth,592500,River Oaks,city,false,2025-11,2026-10,4,11,-7,falling,0,12,12
+dallas-fort worth,718200,Union Valley,city,false,2025-11,2026-10,4,5,-1,steady,0,12,3
+dallas-fort worth,165500,Cross Roads,city,false,2025-11,2026-10,3,1,2,steady,0,11,12
+dallas-fort worth,196500,Double Oak,city,false,2025-11,2026-10,3,3,0,steady,0,0,0
+dallas-fort worth,237000,Forest Hill,city,false,2025-11,2026-10,3,8,-5,falling,0,8,8
+dallas-fort worth,301700,Hawk Cove,city,false,2025-11,2026-10,3,5,-2,steady,0,0,0
+dallas-fort worth,311000,Hickory Creek,city,false,2025-11,2026-10,3,0,3,steady,0,12,12
+dallas-fort worth,360500,Kemp,city,false,2025-11,2026-10,3,3,0,steady,0,0,0
+dallas-fort worth,572500,Quinlan,city,false,2025-11,2026-10,3,5,-2,steady,0,12,12
+dallas-fort worth,617000,Sachse,city,false,2025-11,2026-10,3,5,-2,steady,0,12,12
+dallas-fort worth,711000,Trophy Club,city,false,2025-11,2026-10,3,30,-27,falling,0,12,12
+dallas-fort worth,748500,Westover Hills,city,false,2025-11,2026-10,3,6,-3,steady,0,0,0
+dallas-fort worth,117000,Celeste,city,false,2025-11,2026-10,2,5,-3,steady,0,0,0
+dallas-fort worth,199500,Duncanville,city,false,2025-11,2026-10,2,1,1,steady,0,10,1
+dallas-fort worth,385500,Lake Dallas,city,false,2025-11,2026-10,2,7,-5,falling,0,4,1
+dallas-fort worth,020500,Annetta,city,false,2025-11,2026-10,1,1,0,steady,0,0,0
+dallas-fort worth,032500,Aurora,city,false,2025-11,2026-10,1,0,1,steady,0,0,0
+dallas-fort worth,157500,Cottonwood,city,false,2025-11,2026-10,1,2,-1,steady,0,0,0
+dallas-fort worth,256000,Garrett,city,false,2025-11,2026-10,1,0,1,steady,0,0,0
+dallas-fort worth,314000,Highland Village,city,false,2025-11,2026-10,1,1,0,steady,0,12,12
+dallas-fort worth,327500,Hudson Oaks,city,false,2025-11,2026-10,1,1,0,steady,0,12,12
+dallas-fort worth,384500,Lake Bridgeport,city,false,2025-11,2026-10,1,2,-1,steady,0,0,0
+dallas-fort worth,389500,Lakeside,city,false,2025-11,2026-10,1,2,-1,steady,0,0,0
+dallas-fort worth,445500,Maypearl,city,false,2025-11,2026-10,1,1,0,steady,0,0,0
+dallas-fort worth,558500,Ponder,city,false,2025-11,2026-10,1,0,1,steady,0,11,12
+dallas-fort worth,668000,St. Paul,city,false,2025-11,2026-10,1,4,-3,steady,0,0,0
+dallas-fort worth,135500,Cockrell Hill,city,false,2025-11,2026-10,0,2,-2,steady,0,12,12
+dallas-fort worth,176500,Dalworthington Gardens,city,false,2025-11,2026-10,0,4,-4,steady,0,0,0
+dallas-fort worth,376000,Krum,city,false,2025-11,2026-10,0,1,-1,steady,0,12,12
+dallas-fort worth,416500,Lone Oak,city,false,2025-11,2026-10,0,3,-3,steady,0,10,10
+dallas-fort worth,497500,New Hope,city,false,2025-11,2026-10,0,1,-1,steady,0,0,0
+dallas-fort worth,513000,Oak Grove,city,false,2025-11,2026-10,0,2,-2,steady,0,0,0
+dallas-fort worth,585500,Rhome,city,false,2025-11,2026-10,0,1,-1,steady,0,0,0
+greater houston,298000,Harris County (unincorporated),county,false,2025-11,2026-10,10689,11154,-465,steady,3774,12,12
+greater houston,473500,Montgomery County (unincorporated),county,false,2025-11,2026-10,9101,9245,-144,steady,393,12,12
+greater houston,238500,Fort Bend County (unincorporated),county,false,2025-11,2026-10,6245,5871,374,steady,1532,12,11
+greater houston,323500,Houston,city,false,2025-11,2026-10,4164,5129,-965,falling,6633,12,12
+greater houston,249500,Fulshear,city,false,2025-11,2026-10,1921,3496,-1575,falling,0,12,12
+greater houston,147500,Conroe,city,false,2025-11,2026-10,924,1939,-1015,falling,63,12,11
+greater houston,397000,League City,city,false,2025-11,2026-10,856,833,23,steady,0,4,0
+greater houston,077500,Brazoria County (unincorporated),county,false,2025-11,2026-10,831,1035,-204,falling,204,12,7
+greater houston,406000,Liberty County (unincorporated),county,false,2025-11,2026-10,788,964,-176,falling,0,12,12
+greater houston,435500,Manvel,city,false,2025-11,2026-10,782,737,45,steady,0,12,12
+greater houston,694000,Texas City,city,false,2025-11,2026-10,694,685,9,steady,0,12,12
+greater houston,337000,Iowa Colony,city,false,2025-11,2026-10,559,873,-314,falling,0,12,12
+greater houston,622500,San Jacinto County (unincorporated),county,false,2025-11,2026-10,484,524,-40,steady,0,0,0
+greater houston,606000,Rosenberg,city,false,2025-11,2026-10,345,322,23,steady,0,0,0
+greater houston,630000,Santa Fe,city,false,2025-11,2026-10,272,215,57,rising,0,0,0
+greater houston,252500,Galveston,city,false,2025-11,2026-10,241,262,-21,steady,0,0,0
+greater houston,732500,Waller,city,false,2025-11,2026-10,234,310,-76,falling,0,10,12
+greater houston,432000,Magnolia,city,false,2025-11,2026-10,213,270,-57,falling,0,12,12
+greater houston,706000,Tomball,city,false,2025-11,2026-10,209,319,-110,falling,0,7,0
+greater houston,473000,Montgomery,city,false,2025-11,2026-10,207,228,-21,steady,0,2,11
+greater houston,119000,Chambers County (unincorporated),county,false,2025-11,2026-10,198,374,-176,falling,0,12,12
+greater houston,034000,Austin County (unincorporated),county,false,2025-11,2026-10,179,207,-28,steady,0,0,2
+greater houston,471500,Mont Belvieu,city,false,2025-11,2026-10,160,171,-11,steady,0,0,0
+greater houston,012500,Alvin,city,false,2025-11,2026-10,149,303,-154,falling,0,11,12
+greater houston,253000,Galveston County (unincorporated),county,false,2025-11,2026-10,137,173,-36,falling,0,12,12
+greater houston,357000,Katy,city,false,2025-11,2026-10,136,119,17,steady,0,12,12
+greater houston,018000,Angleton,city,false,2025-11,2026-10,135,225,-90,falling,0,4,0
+greater houston,468500,Missouri City,city,false,2025-11,2026-10,134,48,86,rising,0,12,12
+greater houston,759500,Willis,city,false,2025-11,2026-10,131,125,6,steady,48,0,0
+greater houston,049000,Baytown,city,false,2025-11,2026-10,125,224,-99,falling,8,12,11
+greater houston,379000,La Marque,city,false,2025-11,2026-10,112,165,-53,falling,0,0,0
+greater houston,379500,La Porte,city,false,2025-11,2026-10,98,91,7,steady,0,12,10
+greater houston,179000,Dayton,city,false,2025-11,2026-10,92,157,-65,falling,0,12,12
+greater houston,639500,Sealy,city,false,2025-11,2026-10,88,126,-38,falling,0,1,2
+greater houston,492500,Needville,city,false,2025-11,2026-10,81,29,52,rising,0,10,6
+greater houston,540000,Pearland,city,false,2025-11,2026-10,70,109,-39,falling,0,11,12
+greater houston,244500,Friendswood,city,false,2025-11,2026-10,56,114,-58,falling,0,12,12
+greater houston,745500,West University Place,city,false,2025-11,2026-10,56,41,15,rising,0,12,12
+greater houston,027000,Arcola,city,false,2025-11,2026-10,54,,,none,0,0,0
+greater houston,054500,Bellaire,city,false,2025-11,2026-10,43,44,-1,steady,0,0,0
+greater houston,308000,Hempstead,city,false,2025-11,2026-10,43,47,-4,steady,0,0,0
+greater houston,191500,Dickinson,city,false,2025-11,2026-10,40,46,-6,steady,2,0,0
+greater houston,360000,Kemah,city,false,2025-11,2026-10,39,114,-75,falling,0,12,12
+greater houston,538000,Pasadena,city,false,2025-11,2026-10,39,93,-54,falling,0,12,12
+greater houston,678500,Sugar Land,city,false,2025-11,2026-10,35,54,-19,falling,74,9,6
+greater houston,183500,Deer Park,city,false,2025-11,2026-10,30,1,29,rising,0,12,12
+greater houston,405500,Liberty,city,false,2025-11,2026-10,30,9,21,rising,0,11,2
+greater houston,637000,Seabrook,city,false,2025-11,2026-10,27,34,-7,falling,60,12,12
+greater houston,133500,Clute,city,false,2025-11,2026-10,26,29,-3,steady,0,1,0
+greater houston,050500,Beasley,city,false,2025-11,2026-10,25,45,-20,falling,0,8,12
+greater houston,329500,Humble,city,false,2025-11,2026-10,24,7,17,rising,4,0,0
+greater houston,330500,Hunters Creek Village,city,false,2025-11,2026-10,23,25,-2,steady,0,12,12
+greater houston,665000,Spring Valley Village,city,false,2025-11,2026-10,21,34,-13,falling,0,12,12
+greater houston,668500,Stafford,city,false,2025-11,2026-10,17,22,-5,falling,290,2,0
+greater houston,748200,Weston Lakes,city,false,2025-11,2026-10,15,,,none,0,0,0
+greater houston,682500,Surfside Beach,city,false,2025-11,2026-10,14,11,3,steady,0,12,12
+greater houston,056500,Bellville,city,false,2025-11,2026-10,13,32,-19,falling,0,12,12
+greater houston,590000,Richwood,city,false,2025-11,2026-10,13,17,-4,steady,0,1,11
+greater houston,306000,Hedwig Village,city,false,2025-11,2026-10,12,12,0,steady,0,12,12
+greater houston,566500,Prairie View,city,false,2025-11,2026-10,12,10,2,steady,0,0,2
+greater houston,520000,Old River-Winfree,city,false,2025-11,2026-10,11,22,-11,falling,0,2,0
+greater houston,050000,Beach City,city,false,2025-11,2026-10,8,11,-3,steady,0,12,12
+greater houston,132000,Cleveland,city,false,2025-11,2026-10,8,97,-89,falling,0,2,0
+greater houston,347000,Jersey Village,city,false,2025-11,2026-10,8,0,8,rising,0,0,0
+greater houston,361500,Kendleton,city,false,2025-11,2026-10,8,3,5,rising,0,0,1
+greater houston,535000,Panorama Village,city,false,2025-11,2026-10,8,5,3,steady,0,0,0
+greater houston,663000,Southside Place,city,false,2025-11,2026-10,8,9,-1,steady,0,0,0
+greater houston,551500,Piney Point Village,city,false,2025-11,2026-10,7,9,-2,steady,0,0,0
+greater houston,652000,Simonton,city,false,2025-11,2026-10,7,1,6,rising,0,0,0
+greater houston,660000,South Houston,city,false,2025-11,2026-10,7,18,-11,falling,0,12,12
+greater houston,733500,Wallis,city,false,2025-11,2026-10,7,2,5,rising,0,0,0
+greater houston,316500,Hilshire Village,city,false,2025-11,2026-10,6,2,4,steady,0,0,0
+greater houston,318000,Holiday Lakes,city,false,2025-11,2026-10,6,2,4,steady,0,0,0
+greater houston,341000,Jacinto City,city,false,2025-11,2026-10,6,7,-1,steady,0,9,12
+greater houston,386000,Lake Jackson,city,false,2025-11,2026-10,6,4,2,steady,0,12,12
+greater houston,739000,Webster,city,false,2025-11,2026-10,6,9,-3,steady,0,11,12
+greater houston,648000,Shepherd,city,false,2025-11,2026-10,6,8,-2,steady,0,0,0
+greater houston,094500,Bunker Hill Village,city,false,2025-11,2026-10,5,12,-7,falling,0,5,0
+greater houston,170500,Cut and Shoot,city,false,2025-11,2026-10,5,0,5,rising,0,0,0
+greater houston,528500,Oyster Creek,city,false,2025-11,2026-10,5,4,1,steady,0,0,0
+greater houston,743500,West Columbia,city,false,2025-11,2026-10,5,4,1,steady,0,4,12
+greater houston,077000,Brazoria,city,false,2025-11,2026-10,4,6,-2,steady,0,0,0
+greater houston,015500,Anahuac,city,false,2025-11,2026-10,3,0,3,steady,0,11,12
+greater houston,047500,Bayou Vista,city,false,2025-11,2026-10,3,1,2,steady,0,0,0
+greater houston,243000,Freeport,city,false,2025-11,2026-10,3,3,0,steady,0,12,12
+greater houston,317000,Hitchcock,city,false,2025-11,2026-10,3,12,-9,falling,0,8,3
+greater houston,343500,Jamaica Beach,city,false,2025-11,2026-10,3,2,1,steady,0,0,0
+greater houston,489000,Nassau Bay,city,false,2025-11,2026-10,3,2,1,steady,0,0,0
+greater houston,603000,Roman Forest,city,false,2025-11,2026-10,3,9,-6,falling,0,9,12
+greater houston,622000,San Felipe,city,false,2025-11,2026-10,3,1,2,steady,0,0,0
+greater houston,650500,Shoreacres,city,false,2025-11,2026-10,3,1,2,steady,0,0,0
+greater houston,669500,Stagecoach,city,false,2025-11,2026-10,3,3,0,steady,0,0,0
+greater houston,700500,Tiki Island,city,false,2025-11,2026-10,3,4,-1,steady,0,12,12
+greater houston,177000,Danbury,city,false,2025-11,2026-10,2,2,0,steady,0,12,12
+greater houston,212000,El Lago,city,false,2025-11,2026-10,2,5,-3,steady,0,0,0
+greater houston,689000,Taylor Lake Village,city,false,2025-11,2026-10,2,1,1,steady,0,12,12
+greater houston,770500,Woodbranch,city,false,2025-11,2026-10,2,11,-9,falling,0,11,8
+greater houston,131000,Clear Lake Shores,city,false,2025-11,2026-10,1,4,-3,steady,0,12,12
+greater houston,296500,Hardin,city,false,2025-11,2026-10,1,2,-1,steady,0,0,0
+greater houston,351500,Jones Creek,city,false,2025-11,2026-10,1,0,1,steady,0,0,0
+greater houston,514500,Oak Ridge North,city,false,2025-11,2026-10,1,2,-1,steady,0,0,0
+greater houston,525500,Orchard,city,false,2025-11,2026-10,1,1,0,steady,0,0,0
+greater houston,538500,Pattison,city,false,2025-11,2026-10,1,1,0,steady,0,0,0
+greater houston,589500,Richmond,city,false,2025-11,2026-10,1,14,-13,falling,0,12,12
+greater houston,647500,Shenandoah,city,false,2025-11,2026-10,1,1,0,steady,0,8,10
+greater houston,077800,Brazos Country,city,false,2025-11,2026-10,1,,,none,0,0,0
+greater houston,038000,Baileys Prairie,city,false,2025-11,2026-10,0,2,-2,steady,0,0,0
+greater houston,085000,Brookshire,city,false,2025-11,2026-10,0,4,-4,steady,0,5,5
+greater houston,085500,Brookside Village,city,false,2025-11,2026-10,0,2,-2,steady,0,12,10
+greater houston,251500,Galena Park,city,false,2025-11,2026-10,0,2,-2,steady,0,0,0
+greater houston,476500,Morgans Point,city,false,2025-11,2026-10,0,1,-1,steady,0,0,0
+greater houston,683500,Sweeny,city,false,2025-11,2026-10,0,4,-4,steady,0,12,12
+greater san antonio,619000,San Antonio,city,false,2025-11,2026-10,3642,4072,-430,steady,696,12,12
+greater san antonio,495000,New Braunfels,city,false,2025-11,2026-10,1127,918,209,rising,346,12,12
+greater san antonio,143000,Comal County (unincorporated),county,false,2025-11,2026-10,687,783,-96,steady,110,12,12
+greater san antonio,640000,Seguin,city,false,2025-11,2026-10,635,887,-252,falling,36,12,12
+greater san antonio,632500,Schertz,city,false,2025-11,2026-10,436,453,-17,steady,0,12,12
+greater san antonio,069500,Boerne,city,false,2025-11,2026-10,388,421,-33,steady,0,0,0
+greater san antonio,148000,Converse,city,false,2025-11,2026-10,280,301,-21,steady,0,0,0
+greater san antonio,127000,Cibolo,city,false,2025-11,2026-10,274,297,-23,steady,111,0,0
+greater san antonio,361000,Kendall County (unincorporated),county,false,2025-11,2026-10,205,,,none,0,0,0
+greater san antonio,216000,Elmendorf,city,false,2025-11,2026-10,201,145,56,rising,0,12,12
+greater san antonio,094200,Bulverde,city,false,2025-11,2026-10,118,76,42,rising,0,12,12
+greater san antonio,233500,Floresville,city,false,2025-11,2026-10,105,120,-15,steady,0,0,0
+greater san antonio,555500,Pleasanton,city,false,2025-11,2026-10,93,129,-36,falling,0,11,12
+greater san antonio,428500,Lytle,city,false,2025-11,2026-10,78,55,23,rising,0,12,11
+greater san antonio,114500,Castroville,city,false,2025-11,2026-10,74,55,19,rising,0,12,11
+greater san antonio,401500,Leon Valley,city,false,2025-11,2026-10,57,17,40,rising,0,0,0
+greater san antonio,411500,Live Oak,city,false,2025-11,2026-10,45,48,-3,steady,0,0,0
+greater san antonio,306500,Helotes,city,false,2025-11,2026-10,38,44,-6,steady,0,2,12
+greater san antonio,223500,Fair Oaks Ranch,city,false,2025-11,2026-10,25,39,-14,falling,0,10,10
+greater san antonio,718500,Universal City,city,false,2025-11,2026-10,21,20,1,steady,0,12,12
+greater san antonio,692500,Terrell Hills,city,false,2025-11,2026-10,19,12,7,rising,0,10,12
+greater san antonio,354000,Jourdanton,city,false,2025-11,2026-10,18,66,-48,falling,8,12,12
+greater san antonio,667000,St. Hedwig,city,false,2025-11,2026-10,13,15,-2,steady,0,12,8
+greater san antonio,320000,Hondo,city,false,2025-11,2026-10,12,7,5,rising,0,12,12
+greater san antonio,494000,New Berlin,city,false,2025-11,2026-10,12,10,2,steady,0,0,0
+greater san antonio,640500,Selma,city,false,2025-11,2026-10,11,9,2,steady,0,11,12
+greater san antonio,380500,La Vernia,city,false,2025-11,2026-10,8,8,0,steady,0,9,12
+greater san antonio,646500,Shavano Park,city,false,2025-11,2026-10,6,6,0,steady,0,12,12
+greater san antonio,629700,Santa Clara,city,false,2025-11,2026-10,4,3,1,steady,0,0,0
+greater san antonio,189500,Devine,city,false,2025-11,2026-10,3,3,0,steady,0,0,0
+greater san antonio,564000,Poth,city,false,2025-11,2026-10,3,1,2,steady,0,0,0
+greater san antonio,657500,Somerset,city,false,2025-11,2026-10,3,5,-2,steady,0,7,5
+greater san antonio,113500,Castle Hills,city,false,2025-11,2026-10,2,0,2,steady,0,0,0
+greater san antonio,437500,Marion,city,false,2025-11,2026-10,2,5,-3,steady,0,12,12
+greater san antonio,041000,Bandera,city,false,2025-11,2026-10,1,3,-2,steady,0,0,0
+greater san antonio,314500,Hill Country Village,city,false,2025-11,2026-10,1,3,-2,steady,0,0,0
+greater san antonio,382000,LaCoste,city,false,2025-11,2026-10,1,5,-4,steady,0,0,0
+greater san antonio,521000,Olmos Park,city,false,2025-11,2026-10,1,0,1,steady,0,0,0
+greater san antonio,675000,Stockdale,city,false,2025-11,2026-10,1,0,1,steady,0,0,0
+greater san antonio,729800,Von Ormy,city,false,2025-11,2026-10,1,0,1,steady,0,0,0
+greater san antonio,061000,Bexar County (unincorporated),county,false,2025-11,2026-10,0,0,0,steady,584,12,12
+greater san antonio,282500,Grey Forest,city,false,2025-11,2026-10,0,3,-3,steady,0,0,0

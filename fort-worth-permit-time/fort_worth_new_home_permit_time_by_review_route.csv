@@ -1,0 +1,97 @@
+home_type,home_type_label,zip_code,review_route,window_start_month,window_end_month,permits_n,median_days,p25_days,p75_days,share_within_30_days,share_over_90_days,same_day_share,too_few_under_10
+house,new single-family house,all,third-party review named on permit,2026-08,2026-11,1217,18,14,26,0.818,0.033,0.0,false
+house,new single-family house,all,no third-party review named,2026-08,2026-11,256,70,48,101,0.129,0.27,0.0,false
+house,new single-family house,76179,third-party review named on permit,2026-08,2026-11,258,18,14,21,0.907,0.004,0.0,false
+house,new single-family house,76179,no third-party review named,2026-08,2026-11,1,,,,,,,true
+house,new single-family house,76140,third-party review named on permit,2026-08,2026-11,90,19,14,27,0.911,0.011,0.0,false
+house,new single-family house,76140,no third-party review named,2026-08,2026-11,166,75,63,102,0.0,0.289,0.0,false
+house,new single-family house,76052,third-party review named on permit,2026-08,2026-11,246,18,14,28,0.772,0.028,0.0,false
+house,new single-family house,76052,no third-party review named,2026-08,2026-11,5,,,,,,,true
+house,new single-family house,76247,third-party review named on permit,2026-08,2026-11,149,20,14,26,0.886,0.013,0.0,false
+house,new single-family house,76247,no third-party review named,2026-08,2026-11,0,,,,,,,true
+house,new single-family house,76036,third-party review named on permit,2026-08,2026-11,105,18,14,21,0.867,0.067,0.0,false
+house,new single-family house,76036,no third-party review named,2026-08,2026-11,0,,,,,,,true
+house,new single-family house,76126,third-party review named on permit,2026-08,2026-11,95,22,16,36,0.589,0.032,0.0,false
+house,new single-family house,76126,no third-party review named,2026-08,2026-11,1,,,,,,,true
+house,new single-family house,76008,third-party review named on permit,2026-08,2026-11,71,22,14,38,0.648,0.056,0.0,false
+house,new single-family house,76008,no third-party review named,2026-08,2026-11,3,,,,,,,true
+house,new single-family house,76108,third-party review named on permit,2026-08,2026-11,63,14,13,18,0.937,0.063,0.0,false
+house,new single-family house,76108,no third-party review named,2026-08,2026-11,10,10,10,15,1.0,0.0,0.0,false
+house,new single-family house,76131,third-party review named on permit,2026-08,2026-11,37,16,14,23,0.946,0.027,0.0,false
+house,new single-family house,76131,no third-party review named,2026-08,2026-11,2,,,,,,,true
+house,new single-family house,76105,third-party review named on permit,2026-08,2026-11,8,,,,,,,true
+house,new single-family house,76105,no third-party review named,2026-08,2026-11,14,44,30,121,0.286,0.429,0.0,false
+house,new single-family house,76107,third-party review named on permit,2026-08,2026-11,13,27,26,42,0.538,0.077,0.0,false
+house,new single-family house,76107,no third-party review named,2026-08,2026-11,7,,,,,,,true
+house,new single-family house,76123,third-party review named on permit,2026-08,2026-11,12,21,12,63,0.75,0.25,0.0,false
+house,new single-family house,76123,no third-party review named,2026-08,2026-11,7,,,,,,,true
+house,new single-family house,76244,third-party review named on permit,2026-08,2026-11,15,16,16,20,1.0,0.0,0.0,false
+house,new single-family house,76244,no third-party review named,2026-08,2026-11,0,,,,,,,true
+house,new single-family house,76109,third-party review named on permit,2026-08,2026-11,7,,,,,,,true
+house,new single-family house,76109,no third-party review named,2026-08,2026-11,6,,,,,,,true
+house,new single-family house,76028,third-party review named on permit,2026-08,2026-11,9,,,,,,,true
+house,new single-family house,76028,no third-party review named,2026-08,2026-11,3,,,,,,,true
+house,new single-family house,76104,third-party review named on permit,2026-08,2026-11,3,,,,,,,true
+house,new single-family house,76104,no third-party review named,2026-08,2026-11,5,,,,,,,true
+house,new single-family house,76106,third-party review named on permit,2026-08,2026-11,3,,,,,,,true
+house,new single-family house,76106,no third-party review named,2026-08,2026-11,5,,,,,,,true
+house,new single-family house,76118,third-party review named on permit,2026-08,2026-11,8,,,,,,,true
+house,new single-family house,76118,no third-party review named,2026-08,2026-11,0,,,,,,,true
+house,new single-family house,76119,third-party review named on permit,2026-08,2026-11,3,,,,,,,true
+house,new single-family house,76119,no third-party review named,2026-08,2026-11,4,,,,,,,true
+house,new single-family house,76112,third-party review named on permit,2026-08,2026-11,1,,,,,,,true
+house,new single-family house,76112,no third-party review named,2026-08,2026-11,6,,,,,,,true
+house,new single-family house,76110,third-party review named on permit,2026-08,2026-11,6,,,,,,,true
+house,new single-family house,76110,no third-party review named,2026-08,2026-11,1,,,,,,,true
+house,new single-family house,76116,third-party review named on permit,2026-08,2026-11,2,,,,,,,true
+house,new single-family house,76116,no third-party review named,2026-08,2026-11,3,,,,,,,true
+house,new single-family house,76164,third-party review named on permit,2026-08,2026-11,1,,,,,,,true
+house,new single-family house,76164,no third-party review named,2026-08,2026-11,3,,,,,,,true
+house,new single-family house,76132,third-party review named on permit,2026-08,2026-11,3,,,,,,,true
+house,new single-family house,76132,no third-party review named,2026-08,2026-11,0,,,,,,,true
+house,new single-family house,76111,third-party review named on permit,2026-08,2026-11,1,,,,,,,true
+house,new single-family house,76111,no third-party review named,2026-08,2026-11,2,,,,,,,true
+house,new single-family house,76040,third-party review named on permit,2026-08,2026-11,1,,,,,,,true
+house,new single-family house,76040,no third-party review named,2026-08,2026-11,1,,,,,,,true
+house,new single-family house,76135,third-party review named on permit,2026-08,2026-11,2,,,,,,,true
+house,new single-family house,76135,no third-party review named,2026-08,2026-11,0,,,,,,,true
+house,new single-family house,76137,third-party review named on permit,2026-08,2026-11,0,,,,,,,true
+house,new single-family house,76137,no third-party review named,2026-08,2026-11,1,,,,,,,true
+house,new single-family house,76103,third-party review named on permit,2026-08,2026-11,1,,,,,,,true
+house,new single-family house,76103,no third-party review named,2026-08,2026-11,0,,,,,,,true
+house,new single-family house,76114,third-party review named on permit,2026-08,2026-11,1,,,,,,,true
+house,new single-family house,76114,no third-party review named,2026-08,2026-11,0,,,,,,,true
+townhouse,new townhouse,all,third-party review named on permit,2026-08,2026-11,36,30,20,40,0.5,0.028,0.0,false
+townhouse,new townhouse,all,no third-party review named,2026-08,2026-11,4,,,,,,,true
+townhouse,new townhouse,76106,third-party review named on permit,2026-08,2026-11,29,34,21,40,0.414,0.0,0.0,false
+townhouse,new townhouse,76106,no third-party review named,2026-08,2026-11,0,,,,,,,true
+townhouse,new townhouse,76008,third-party review named on permit,2026-08,2026-11,6,,,,,,,true
+townhouse,new townhouse,76008,no third-party review named,2026-08,2026-11,0,,,,,,,true
+townhouse,new townhouse,76111,third-party review named on permit,2026-08,2026-11,0,,,,,,,true
+townhouse,new townhouse,76111,no third-party review named,2026-08,2026-11,4,,,,,,,true
+townhouse,new townhouse,76120,third-party review named on permit,2026-08,2026-11,1,,,,,,,true
+townhouse,new townhouse,76120,no third-party review named,2026-08,2026-11,0,,,,,,,true
+duplex,new duplex (2 units),all,third-party review named on permit,2026-08,2026-11,7,,,,,,,true
+duplex,new duplex (2 units),all,no third-party review named,2026-08,2026-11,29,84,54,111,0.103,0.448,0.0,false
+duplex,new duplex (2 units),76109,third-party review named on permit,2026-08,2026-11,1,,,,,,,true
+duplex,new duplex (2 units),76109,no third-party review named,2026-08,2026-11,5,,,,,,,true
+duplex,new duplex (2 units),76114,third-party review named on permit,2026-08,2026-11,2,,,,,,,true
+duplex,new duplex (2 units),76114,no third-party review named,2026-08,2026-11,3,,,,,,,true
+duplex,new duplex (2 units),76110,third-party review named on permit,2026-08,2026-11,1,,,,,,,true
+duplex,new duplex (2 units),76110,no third-party review named,2026-08,2026-11,4,,,,,,,true
+duplex,new duplex (2 units),76107,third-party review named on permit,2026-08,2026-11,0,,,,,,,true
+duplex,new duplex (2 units),76107,no third-party review named,2026-08,2026-11,5,,,,,,,true
+duplex,new duplex (2 units),76104,third-party review named on permit,2026-08,2026-11,0,,,,,,,true
+duplex,new duplex (2 units),76104,no third-party review named,2026-08,2026-11,4,,,,,,,true
+duplex,new duplex (2 units),76111,third-party review named on permit,2026-08,2026-11,0,,,,,,,true
+duplex,new duplex (2 units),76111,no third-party review named,2026-08,2026-11,4,,,,,,,true
+duplex,new duplex (2 units),76119,third-party review named on permit,2026-08,2026-11,0,,,,,,,true
+duplex,new duplex (2 units),76119,no third-party review named,2026-08,2026-11,2,,,,,,,true
+duplex,new duplex (2 units),76115,third-party review named on permit,2026-08,2026-11,2,,,,,,,true
+duplex,new duplex (2 units),76115,no third-party review named,2026-08,2026-11,0,,,,,,,true
+duplex,new duplex (2 units),76140,third-party review named on permit,2026-08,2026-11,0,,,,,,,true
+duplex,new duplex (2 units),76140,no third-party review named,2026-08,2026-11,1,,,,,,,true
+duplex,new duplex (2 units),76137,third-party review named on permit,2026-08,2026-11,0,,,,,,,true
+duplex,new duplex (2 units),76137,no third-party review named,2026-08,2026-11,1,,,,,,,true
+duplex,new duplex (2 units),76106,third-party review named on permit,2026-08,2026-11,1,,,,,,,true
+duplex,new duplex (2 units),76106,no third-party review named,2026-08,2026-11,0,,,,,,,true
